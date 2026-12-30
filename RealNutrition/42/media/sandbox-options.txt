@@ -1,0 +1,20 @@
+VERSION = 1,
+
+option RealNutrition.FoodValuesOnly { type = boolean, default = false, page = RealNutrition, translation = RealNutrition_FoodValuesOnly, }
+option RealNutrition.Nutrition { type = boolean, default = true, page = RealNutrition, translation = RealNutrition_Nutrition, }
+option RealNutrition.Thirst { type = boolean, default = true, page = RealNutrition, translation = RealNutrition_Thirst, }
+option RealNutrition.Focus { type = boolean, default = true, page = RealNutrition, translation = RealNutrition_Focus, }
+option RealNutrition.StomachSpeed { type = integer, min = 25, max = 300, default = 100, page = RealNutrition, translation = RealNutrition_StomachSpeed, }
+option RealNutrition.CaloriesBurned { type = integer, min = 50, max = 200, default = 100, page = RealNutrition, translation = RealNutrition_CaloriesBurned, }
+option RealNutrition.WeightSpeed { type = integer, min = 25, max = 500, default = 100, page = RealNutrition, translation = RealNutrition_WeightSpeed, }
+option RealNutrition.ProteinNeed { type = integer, min = 25, max = 200, default = 100, page = RealNutrition, translation = RealNutrition_ProteinNeed, }
+option RealNutrition.WaterLoss { type = integer, min = 25, max = 300, default = 100, page = RealNutrition, translation = RealNutrition_WaterLoss, }
+option RealNutrition.VitaminCLoss { type = integer, min = 0, max = 500, default = 100, page = RealNutrition, translation = RealNutrition_VitaminCLoss, }
+option RealNutrition.Penalties { type = integer, min = 0, max = 200, default = 100, page = RealNutrition, translation = RealNutrition_Penalties, }
+option RealNutrition.HealingBonus { type = integer, min = 0, max = 300, default = 100, page = RealNutrition, translation = RealNutrition_HealingBonus, }
+option RealNutrition.FocusLoss { type = integer, min = 0, max = 200, default = 100, page = RealNutrition, translation = RealNutrition_FocusLoss, }
+option RealNutrition.TrainingXp { type = integer, min = 0, max = 100, default = 100, page = RealNutrition, translation = RealNutrition_TrainingXp, }
+option RealNutrition.SkillLoss { type = integer, min = 0, max = 500, default = 100, page = RealNutrition, translation = RealNutrition_SkillLoss, }
+option RealNutrition.UntrainedDays { type = integer, min = 1, max = 90, default = 7, page = RealNutrition, translation = RealNutrition_UntrainedDays, }
+option RealNutrition.Recovery { type = integer, min = 1, max = 20, default = 10, page = RealNutrition, translation = RealNutrition_Recovery, }
+option RealNutrition.WeightLimit { type = boolean, default = true, page = RealNutrition, translation = RealNutrition_WeightLimit, }

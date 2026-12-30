@@ -1,0 +1,33 @@
+# Drinks. The game counts drinks by the litre, so every value here ends up per litre.
+# U: fluid ids = name | USDA entry (pattern) | kg per litre, from USDA's own cup or fl oz weights | U
+# E: fluid ids = name | how it was estimated | kcal, carbs, fat, protein per litre | E
+# Left alone: water, diet cola (0 kcal, real about 20) and vermouth (1,110 kcal and 33 g of carbs is plausible).
+CowMilk AnimalMilk = Whole milk | ^Milk, whole, 3.25% milkfat, with added vitamin D$ | 1.031 | U
+SheepMilk = Sheep milk | ^Milk, sheep, fluid$ | 1.036 | U
+MilkChocolate = Chocolate milk, whole | ^Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D | 1.057 | U
+Beer = Beer | ^Alcoholic beverage, beer, regular, all$ | 1.004 | U
+Wine Champagne = Table wine | ^Alcoholic beverage, wine, table, all$ | 0.997 | U
+Port = Sweet dessert wine | ^Alcoholic beverage, wine, dessert, sweet$ | 0.997 | U
+Sherry = Dry dessert wine | ^Alcoholic beverage, wine, dessert, dry$ | 0.997 | U
+Cider = Hard cider | ^Beverages, AMBER, hard cider$ | 1.000 | U
+Brandy Gin Rum Scotch Tequila Vodka Whiskey = Spirits, 40% alcohol | ^Alcoholic beverage, distilled, all .* 80 proof$ | 0.940 | U
+CoffeeLiqueur = Coffee liqueur with cream | ^Alcoholic beverage, liqueur, coffee with cream, 34 proof$ | 1.052 | U
+Grenadine = Grenadine | ^Syrups, grenadine$ | 1.353 | U
+Cola = Cola | ^Beverages, carbonated, cola, regular$ | 1.038 | U
+GingerAle = Ginger ale | ^Beverages, carbonated, ginger ale$ | 1.031 | U
+SodaLime SodaPop = Lemon-lime soda | ^Beverages, carbonated, lemon-lime soda, no caffeine$ | 1.041 | U
+SodaGrape = Grape soda | ^Beverages, carbonated, grape soda$ | 1.048 | U
+SodaBlueberry SodaBubblegum SodaPineapple SodaStrewberry = Fruit soda (orange soda) | ^Beverages, carbonated, orange$ | 1.048 | U
+Coffee = Brewed coffee | ^Beverages, coffee, brewed, prepared with tap water$ | 1.001 | U
+Tea = Brewed tea | ^Beverages, tea, black, brewed, prepared with tap water$ | 1.001 | U
+Honey = Honey | ^Honey$ | 1.433 | U
+JuiceApple = Apple juice | ^Apple juice, canned or bottled, unsweetened, without added ascorbic acid$ | 1.048 | U
+JuiceCranberry = Cranberry juice cocktail | ^Cranberry juice cocktail, bottled$ | 1.069 | U
+JuiceFruitpunch SpiffoJuice = Fruit punch drink | ^Beverages, fruit punch drink, without added nutrients, canned$ | 1.048 | U
+JuiceGrape = Grape juice | ^Grape juice, canned or bottled, unsweetened, without added ascorbic acid$ | 1.069 | U
+JuiceLemon = Lemon juice | ^Lemon juice, raw$ | 1.031 | U
+JuiceOrange = Orange juice | ^Orange juice, raw | 1.048 | U
+JuiceTomato = Tomato juice | ^Tomato juice, canned, with salt added$ | 1.027 | U
+Curacao = Orange liqueur, 40% alcohol | 316 g of alcohol at 6.93 kcal/g + the game's 236 g of sugar at 4 kcal/g | 3130 236 0 0 | E
+Mead = Mead, 6% alcohol | 47 g of alcohol at 6.93 kcal/g + 40 g of sugar left after brewing | 490 40 0 0 | E
+SimpleSyrup = Sugar syrup, half sugar by weight | 615 g of sugar per litre at 3.87 kcal/g | 2380 615 0 0 | E

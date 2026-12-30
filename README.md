@@ -1,0 +1,40 @@
+# Real Nutrition for Project Zomboid (Build 42)
+
+Food that weighs and feeds what it should, and a body that notices how you eat. Not published yet.
+
+| Folder | What it is |
+|---|---|
+| `RealWeightsNutrition` | **Real Weights and Nutrition**: realistic food and drinks. Works on its own. |
+| `RealNutrition` | **Real Nutrition: Fullness and Diet**: the diet system. Needs the first one. |
+| `mod-source`, `nutrition-system-source` | The tables and scripts that the two mods are built from. |
+
+## What it does
+
+- 1 weight = 1 kg. Calories, carbohydrates, fat and protein are based on USDA data where a matching food exists, and on estimates elsewhere.
+- Cooked dishes hold what you put in them, and each portion gets its fair share.
+- **Fullness** is what is in your stomach. **Nutrition** is how well you have been eating, and is what the Hungry moodle shows.
+- Diet affects tiredness, endurance, healing, body weight, Strength and Fitness. Thirst, vitamin C (scurvy) and focus are tracked too.
+- Press **F7** for the panel. The sandbox options switch each part off or make it gentler or harsher.
+
+## Install for testing
+
+Copy `RealWeightsNutrition` and `RealNutrition` into `Zomboid\mods` in your user folder, then switch both on in the game's mod list.
+
+Made for single player and tested on 42.23. Multiplayer has not been tested. Do not use it with Real Calories or other mods that replace hunger, thirst or nutrition.
+
+## Supported mods
+
+Isolated Isle and Lost Province, with permission from their author, Oppolla. None of their files are included. Please report weight or nutrition problems here, not to them.
+
+## Build
+
+Needs Python 3, the game, and a subscription to Isolated Isle. Paths are at the top of each script.
+
+```
+python mod-source/make_mod.py
+python nutrition-system-source/make_system.py
+```
+
+## Permissions
+
+See [LICENSE.md](LICENSE.md): ask for permission, with one exception.

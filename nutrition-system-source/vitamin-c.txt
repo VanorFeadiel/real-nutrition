@@ -1,0 +1,39 @@
+# Vitamin C where the food's own USDA entry (vitamin-c.tsv) is missing or not what the game means. mg per 100 g | raw or - | why
+# raw: cooking the item in the game costs it a third. Foods in neither file have none.
+# USDA entries that are raw count as raw by themselves. Home-canned jars get half of their raw value.
+#
+# corrections
+Salmon = 0 | - | caught in the wild: USDA has 0 for wild and 3.9 for farmed salmon
+RefriedBeans = 0.9 | - | the entry's 6 stands alone beside 0.9 and 0.8 for the other refried beans
+ChickenWhole = 0 | - | USDA has 0 to 0.2 for every part of it
+Rosehips = 426 | raw | their USDA entry doesn't say raw
+#
+# dried herbs, seasonings and powders: a pinch in a dish, and drying costs most of it
+ChivesDried CilantroDried ParsleyDried BasilDried OreganoDried ThymeDried RosemaryDried SageDried MintHerbDried = 0 | - | dried herb
+Seasoning_Chives Seasoning_Cilantro Seasoning_Parsley Seasoning_Basil Seasoning_Oregano Seasoning_Thyme Seasoning_Rosemary Seasoning_Sage = 0 | - | dried herb
+PowderedOnion PowderedGarlic = 0 | - | powder
+#
+# estimates
+BeautyBerry HollyBerry WinterBerry BerryGeneric1 BerryGeneric2 BerryGeneric3 BerryGeneric4 BerryGeneric5 BerryPoisonIvy = 15 | raw | between blueberries (9.7) and blackberries (21)
+Nettles CommonMallow Violets Plantain FourLeafClover = 35 | raw | wild leaves, like dandelion greens (35)
+WildGarlic2 = 31 | raw | like garlic
+Sage = 32 | raw | like rosemary and dried sage
+Seaweed = 39 | - | USDA's raw laver, the seaweed nori is made of
+SugarBeet = 4.9 | raw | like beets
+Salad SaladClay = 12 | raw | lettuce (9.2), tomato (13.7) and some pepper
+FruitSalad FruitSaladClay = 15 | raw | apple, banana, berries, some orange
+PanFriedVegetables PanFriedVegetables2 PanFriedVegetablesForged GriddlePanFriedVegetables = 15 | - | already fried
+CabbageRoll = 7 | - | an eighth of a cabbage each, cooked
+Guacamole = 10 | raw | avocado
+CerealBowl = 8.1 | - | 42.5 g of corn flakes (65) in 343 g
+CakeStrawberryShortcake = 12 | - | a fifth strawberries
+CandiedApple = 3.5 | - | apple
+TVDinner = 3 | - | a small portion of vegetables
+LemonBar PieKeyLime = 2 | - | juice
+#
+# Isolated Isle and Lost Province: berries and seaweed without a USDA figure of their own.
+Base.Juneberry = 4 | raw | estimate
+Base.Crowberry Base.Bearberry Base.Bunchberry Base.TwistedStalk Base.Hawberry Base.Sumac = 15 | raw | estimate, as the game's wild berries
+Base.SeaLettuce = 10 | raw | estimate
+Base.SeaGrapes = 2 | raw | estimate
+Base.lp_BoletusEdulis Base.lp_PleurotusLevis Base.lp_CraterellusCornucopioides Base.lp_LaetiporusSulphureus Base.lp_CantharellusCibarius Base.lp_MorchellaElata = 0 | - | the wild mushrooms USDA has measured have 0

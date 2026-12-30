@@ -1,0 +1,5808 @@
+module Base
+{
+	item Acorn
+	{
+		Weight = 0.035,
+		Calories = 84,
+		Carbohydrates = 8.85,
+		Lipids = 5.19,
+		Proteins = 1.33,
+	}
+
+	item AligatorGar
+	{
+		Calories = 166,
+		Carbohydrates = 0,
+		Lipids = 4,
+		Proteins = 30.4,
+	}
+
+	item Allsorts
+	{
+		Calories = 730,
+		Carbohydrates = 170,
+		Lipids = 6,
+		Proteins = 4,
+	}
+
+	item AmericanLadyCaterpillar
+	{
+		Weight = 0.002,
+		Calories = 2.3,
+		Carbohydrates = 0.08,
+		Lipids = 0.12,
+		Proteins = 0.22,
+	}
+
+	item Animal_Brain
+	{
+		Calories = 143,
+		Carbohydrates = 1.05,
+		Lipids = 10.3,
+		Proteins = 10.9,
+	}
+
+	item Animal_Brain_Small
+	{
+		Calories = 143,
+		Carbohydrates = 1.05,
+		Lipids = 10.3,
+		Proteins = 10.9,
+	}
+
+	item Apple
+	{
+		Calories = 93.6,
+		Carbohydrates = 24.8,
+		Lipids = 0.31,
+		Proteins = 0.47,
+	}
+
+	item Avocado
+	{
+		Weight = 0.2,
+		Calories = 237,
+		Carbohydrates = 12.6,
+		Lipids = 21.8,
+		Proteins = 2.96,
+	}
+
+	item BBQSauce
+	{
+		Calories = 344,
+		Carbohydrates = 81.5,
+		Lipids = 1.26,
+		Proteins = 1.64,
+	}
+
+	item Bacon
+	{
+		Calories = 1179,
+		Carbohydrates = 0,
+		Lipids = 111,
+		Proteins = 41,
+	}
+
+	item BaconBits
+	{
+		Weight = 0.019,
+		Calories = 74.7,
+		Carbohydrates = 0,
+		Lipids = 7.05,
+		Proteins = 2.6,
+	}
+
+	item BaconRashers
+	{
+		Weight = 0.075,
+		Calories = 295,
+		Carbohydrates = 0,
+		Lipids = 27.8,
+		Proteins = 10.2,
+	}
+
+	item BagelPlain
+	{
+		Calories = 264,
+		Carbohydrates = 52.4,
+		Lipids = 1.32,
+		Proteins = 10.6,
+	}
+
+	item BagelPoppy
+	{
+		Calories = 264,
+		Carbohydrates = 52.4,
+		Lipids = 1.32,
+		Proteins = 10.6,
+	}
+
+	item BagelSesame
+	{
+		Calories = 264,
+		Carbohydrates = 52.4,
+		Lipids = 1.32,
+		Proteins = 10.6,
+	}
+
+	item Baguette
+	{
+		Calories = 816,
+		Carbohydrates = 156,
+		Lipids = 7.26,
+		Proteins = 32.2,
+	}
+
+	item BaguetteDough
+	{
+		Calories = 735,
+		Carbohydrates = 138,
+		Lipids = 9,
+		Proteins = 24,
+	}
+
+	item BaguetteSandwich
+	{
+		Calories = 426,
+		Carbohydrates = 40.9,
+		Lipids = 20.1,
+		Proteins = 21,
+	}
+
+	item BaitFish
+	{
+		Calories = 77.6,
+		Carbohydrates = 0,
+		Lipids = 1.94,
+		Proteins = 14.1,
+	}
+
+	item BakingTray_Muffin
+	{
+		Weight = 1.6,
+		Calories = 1980,
+		Carbohydrates = 279,
+		Lipids = 65.8,
+		Proteins = 66.6,
+	}
+
+	item BakingTray_Muffin_Recipe
+	{
+		Weight = 1.6,
+		Calories = 1980,
+		Carbohydrates = 279,
+		Lipids = 65.8,
+		Proteins = 66.6,
+	}
+
+	item Baloney
+	{
+		Calories = 616,
+		Carbohydrates = 11,
+		Lipids = 49.2,
+		Proteins = 30.4,
+	}
+
+	item BaloneySlice
+	{
+		Weight = 0.033,
+		Calories = 102,
+		Carbohydrates = 1.81,
+		Lipids = 8.11,
+		Proteins = 5.02,
+	}
+
+	item BalsamicVinegar
+	{
+		Calories = 176,
+		Carbohydrates = 34,
+		Lipids = 0,
+		Proteins = 0.98,
+	}
+
+	item Banana
+	{
+		Weight = 0.18,
+		Calories = 103,
+		Carbohydrates = 26.3,
+		Lipids = 0.38,
+		Proteins = 1.26,
+	}
+
+	item BandedWoolyBearCaterpillar
+	{
+		Weight = 0.002,
+		Calories = 2.3,
+		Carbohydrates = 0.08,
+		Lipids = 0.12,
+		Proteins = 0.22,
+	}
+
+	item BarleySeed
+	{
+		Calories = 70.8,
+		Carbohydrates = 14.7,
+		Lipids = 0.46,
+		Proteins = 2.5,
+	}
+
+	item Basil
+	{
+		Weight = 0.021,
+		Calories = 4.83,
+		Carbohydrates = 0.56,
+		Lipids = 0.13,
+		Proteins = 0.66,
+	}
+
+	item BasilDried
+	{
+		Weight = 0.003,
+		Calories = 6.99,
+		Carbohydrates = 1.43,
+		Lipids = 0.12,
+		Proteins = 0.69,
+	}
+
+	item BeanBowl
+	{
+		Calories = 282,
+		Carbohydrates = 63.3,
+		Lipids = 1.11,
+		Proteins = 14.2,
+	}
+
+	item BeautyBerry
+	{
+		Calories = 50,
+		Carbohydrates = 12,
+		Lipids = 0.4,
+		Proteins = 0.9,
+	}
+
+	item Beef
+	{
+		Calories = 1245,
+		Carbohydrates = 0,
+		Lipids = 92.8,
+		Proteins = 95.7,
+	}
+
+	item BeefJerky
+	{
+		Weight = 0.085,
+		Calories = 348,
+		Carbohydrates = 9.35,
+		Lipids = 21.8,
+		Proteins = 28.2,
+	}
+
+	item BeerBottle
+	{
+		Weight = 0.2,
+	}
+
+	item BeerCan
+	{
+		Weight = 0.015,
+	}
+
+	item BeerCanEmpty
+	{
+		Weight = 0.015,
+	}
+
+	item BeerCanPack
+	{
+		Weight = 1.9,
+	}
+
+	item BeerEmpty
+	{
+		Weight = 0.2,
+	}
+
+	item BeerImported
+	{
+		Weight = 0.2,
+	}
+
+	item BeerPack
+	{
+		Weight = 3.1,
+	}
+
+	item BellPepper
+	{
+		Weight = 0.15,
+		Calories = 32,
+		Carbohydrates = 7.42,
+		Lipids = 0.37,
+		Proteins = 1.22,
+	}
+
+	item BerryBlack
+	{
+		Calories = 43,
+		Carbohydrates = 9.61,
+		Lipids = 0.49,
+		Proteins = 1.39,
+	}
+
+	item BerryBlue
+	{
+		Calories = 57,
+		Carbohydrates = 14.5,
+		Lipids = 0.33,
+		Proteins = 0.74,
+	}
+
+	item BerryGeneric1
+	{
+		Calories = 50,
+		Carbohydrates = 12,
+		Lipids = 0.4,
+		Proteins = 0.9,
+	}
+
+	item BerryGeneric2
+	{
+		Calories = 50,
+		Carbohydrates = 12,
+		Lipids = 0.4,
+		Proteins = 0.9,
+	}
+
+	item BerryGeneric3
+	{
+		Calories = 50,
+		Carbohydrates = 12,
+		Lipids = 0.4,
+		Proteins = 0.9,
+	}
+
+	item BerryGeneric4
+	{
+		Calories = 50,
+		Carbohydrates = 12,
+		Lipids = 0.4,
+		Proteins = 0.9,
+	}
+
+	item BerryGeneric5
+	{
+		Calories = 50,
+		Carbohydrates = 12,
+		Lipids = 0.4,
+		Proteins = 0.9,
+	}
+
+	item BerryPoisonIvy
+	{
+		Calories = 50,
+		Carbohydrates = 12,
+		Lipids = 0.4,
+		Proteins = 0.9,
+	}
+
+	item Biscuit
+	{
+		Weight = 0.06,
+		Calories = 212,
+		Carbohydrates = 26.8,
+		Lipids = 9.78,
+		Proteins = 4.2,
+	}
+
+	item BlackCrappie
+	{
+		Calories = 142,
+		Carbohydrates = 0,
+		Lipids = 1.12,
+		Proteins = 31,
+	}
+
+	item BlackSage
+	{
+		Weight = 0.05,
+		Calories = 20,
+		Carbohydrates = 3.75,
+		Lipids = 0.3,
+		Proteins = 1.4,
+	}
+
+	item BlackSageDried
+	{
+		Weight = 0.0075,
+		Calories = 21.8,
+		Carbohydrates = 4.5,
+		Lipids = 0.3,
+		Proteins = 1.05,
+	}
+
+	item Blackbeans
+	{
+		Calories = 341,
+		Carbohydrates = 62.4,
+		Lipids = 1.42,
+		Proteins = 21.6,
+	}
+
+	item BlueCatfish
+	{
+		Calories = 152,
+		Carbohydrates = 0,
+		Lipids = 4.51,
+		Proteins = 26.2,
+	}
+
+	item Bluegill
+	{
+		Calories = 142,
+		Carbohydrates = 0,
+		Lipids = 1.12,
+		Proteins = 31,
+	}
+
+	item BottleCrafted
+	{
+		Weight = 0.5,
+	}
+
+	item BouillonCube
+	{
+		Weight = 0.005,
+		Calories = 8.5,
+		Carbohydrates = 0.81,
+		Lipids = 0.2,
+		Proteins = 0.87,
+	}
+
+	item Brandy
+	{
+		Weight = 0.6,
+	}
+
+	item Bread
+	{
+		Weight = 0.45,
+		Calories = 1197,
+		Carbohydrates = 222,
+		Lipids = 15,
+		Proteins = 39.8,
+	}
+
+	item BreadDough
+	{
+		Weight = 0.5,
+		Calories = 1225,
+		Carbohydrates = 230,
+		Lipids = 15,
+		Proteins = 40,
+	}
+
+	item BreadSlices
+	{
+		Weight = 0.15,
+		Calories = 399,
+		Carbohydrates = 74.1,
+		Lipids = 5,
+		Proteins = 13.3,
+	}
+
+	item Broccoli
+	{
+		Weight = 0.5,
+		Calories = 136,
+		Carbohydrates = 26.6,
+		Lipids = 1.48,
+		Proteins = 11.3,
+	}
+
+	item BrusselSprouts
+	{
+		Calories = 232,
+		Carbohydrates = 48.3,
+		Lipids = 1.62,
+		Proteins = 18.3,
+	}
+
+	item BucketOfSoup
+	{
+		Calories = 780,
+		Carbohydrates = 158,
+		Lipids = 7.2,
+		Proteins = 22.8,
+	}
+
+	item BucketOfStew
+	{
+		Calories = 1980,
+		Carbohydrates = 157,
+		Lipids = 111,
+		Proteins = 88.2,
+	}
+
+	item BunsHamburger
+	{
+		Weight = 0.2,
+		Calories = 558,
+		Carbohydrates = 100,
+		Lipids = 7.82,
+		Proteins = 19.5,
+	}
+
+	item BunsHamburger_single
+	{
+		Weight = 0.05,
+		Calories = 140,
+		Carbohydrates = 25.1,
+		Lipids = 1.96,
+		Proteins = 4.88,
+	}
+
+	item BunsHotdog
+	{
+		Weight = 0.2,
+		Calories = 558,
+		Carbohydrates = 100,
+		Lipids = 7.82,
+		Proteins = 19.5,
+	}
+
+	item BunsHotdog_single
+	{
+		Weight = 0.05,
+		Calories = 140,
+		Carbohydrates = 25.1,
+		Lipids = 1.96,
+		Proteins = 4.88,
+	}
+
+	item Burger
+	{
+		Calories = 789,
+		Carbohydrates = 88.7,
+		Lipids = 30.5,
+		Proteins = 39.9,
+	}
+
+	item BurgerRecipe
+	{
+		Calories = 789,
+		Carbohydrates = 88.7,
+		Lipids = 30.5,
+		Proteins = 39.9,
+	}
+
+	item Burrito
+	{
+		Calories = 573,
+		Carbohydrates = 58.6,
+		Lipids = 22.4,
+		Proteins = 34.6,
+	}
+
+	item BurritoRecipe
+	{
+		Calories = 191,
+		Carbohydrates = 19.5,
+		Lipids = 7.47,
+		Proteins = 11.5,
+	}
+
+	item Butter
+	{
+		Calories = 2151,
+		Carbohydrates = 0.18,
+		Lipids = 243,
+		Proteins = 2.55,
+	}
+
+	item Cabbage
+	{
+		Weight = 0.9,
+		Calories = 180,
+		Carbohydrates = 41.8,
+		Lipids = 0.72,
+		Proteins = 9.22,
+	}
+
+	item CabbageRoll
+	{
+		Calories = 294,
+		Carbohydrates = 29.8,
+		Lipids = 13.2,
+		Proteins = 13.9,
+	}
+
+	item CakeBatter
+	{
+		Weight = 0.95,
+		Calories = 2699,
+		Carbohydrates = 398,
+		Lipids = 102,
+		Proteins = 49.8,
+	}
+
+	item CakeBlackForest
+	{
+		Weight = 0.12,
+		Calories = 317,
+		Carbohydrates = 45.6,
+		Lipids = 15,
+		Proteins = 2.88,
+	}
+
+	item CakeCarrot
+	{
+		Weight = 0.12,
+		Calories = 490,
+		Carbohydrates = 56.4,
+		Lipids = 27.6,
+		Proteins = 5.16,
+	}
+
+	item CakeCheeseCake
+	{
+		Weight = 0.12,
+		Calories = 385,
+		Carbohydrates = 30.6,
+		Lipids = 27,
+		Proteins = 6.6,
+	}
+
+	item CakeChocolate
+	{
+		Weight = 0.12,
+		Calories = 467,
+		Carbohydrates = 63.4,
+		Lipids = 24.1,
+		Proteins = 4.18,
+	}
+
+	item CakePrep
+	{
+		Weight = 1.95,
+		Calories = 2699,
+		Carbohydrates = 398,
+		Lipids = 102,
+		Proteins = 49.8,
+	}
+
+	item CakeRaw
+	{
+		Weight = 1.95,
+		Calories = 2699,
+		Carbohydrates = 398,
+		Lipids = 102,
+		Proteins = 49.8,
+	}
+
+	item CakeRedVelvet
+	{
+		Weight = 0.12,
+		Calories = 444,
+		Carbohydrates = 58.8,
+		Lipids = 21.6,
+		Proteins = 4.8,
+	}
+
+	item CakeSlice
+	{
+		Weight = 0.18,
+		Calories = 704,
+		Carbohydrates = 101,
+		Lipids = 32.2,
+		Proteins = 5.38,
+	}
+
+	item CakeStrawberryShortcake
+	{
+		Weight = 0.12,
+		Calories = 348,
+		Carbohydrates = 50.4,
+		Lipids = 14.4,
+		Proteins = 4.8,
+	}
+
+	item CandiedApple
+	{
+		Calories = 256,
+		Carbohydrates = 57,
+		Lipids = 3.8,
+		Proteins = 1.52,
+	}
+
+	item CandyCaramels
+	{
+		Weight = 0.048,
+		Calories = 183,
+		Carbohydrates = 37,
+		Lipids = 3.89,
+		Proteins = 2.21,
+	}
+
+	item CandyCorn
+	{
+		Weight = 0.12,
+		Calories = 444,
+		Carbohydrates = 110,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item CandyFruitSlices
+	{
+		Calories = 370,
+		Carbohydrates = 92,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item CandyGummyfish
+	{
+		Weight = 0.088,
+		Calories = 348,
+		Carbohydrates = 87,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item CandyMolasses
+	{
+		Weight = 0.056,
+		Calories = 222,
+		Carbohydrates = 51.3,
+		Lipids = 1.86,
+		Proteins = 0.02,
+	}
+
+	item CandyNovapops
+	{
+		Weight = 0.032,
+		Calories = 126,
+		Carbohydrates = 31.4,
+		Lipids = 0.06,
+		Proteins = 0,
+	}
+
+	item CandyPackage
+	{
+		Weight = 0.1,
+		Calories = 394,
+		Carbohydrates = 98,
+		Lipids = 0.2,
+		Proteins = 0,
+	}
+
+	item Candycane
+	{
+		Weight = 0.015,
+		Calories = 59.1,
+		Carbohydrates = 14.7,
+		Lipids = 0.03,
+		Proteins = 0,
+	}
+
+	item CannedBellPepper
+	{
+		Calories = 72,
+		Carbohydrates = 16.7,
+		Lipids = 0.61,
+		Proteins = 3.1,
+	}
+
+	item CannedBellPepper_Open
+	{
+		Calories = 72,
+		Carbohydrates = 16.7,
+		Lipids = 0.61,
+		Proteins = 3.1,
+	}
+
+	item CannedBolognese
+	{
+		Weight = 0.35,
+		Calories = 300,
+		Carbohydrates = 34.3,
+		Lipids = 12.3,
+		Proteins = 13.1,
+	}
+
+	item CannedBologneseOpen
+	{
+		Weight = 0.35,
+		Calories = 300,
+		Carbohydrates = 34.3,
+		Lipids = 12.3,
+		Proteins = 13.1,
+	}
+
+	item CannedBolognese_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedBroccoli
+	{
+		Calories = 122,
+		Carbohydrates = 23.9,
+		Lipids = 1.33,
+		Proteins = 10.2,
+	}
+
+	item CannedBroccoli_Open
+	{
+		Calories = 122,
+		Carbohydrates = 23.9,
+		Lipids = 1.33,
+		Proteins = 10.2,
+	}
+
+	item CannedCabbage
+	{
+		Calories = 90,
+		Carbohydrates = 20.9,
+		Lipids = 0.36,
+		Proteins = 4.61,
+	}
+
+	item CannedCabbage_Open
+	{
+		Calories = 90,
+		Carbohydrates = 20.9,
+		Lipids = 0.36,
+		Proteins = 4.61,
+	}
+
+	item CannedCarrots
+	{
+		Calories = 148,
+		Carbohydrates = 34.5,
+		Lipids = 0.86,
+		Proteins = 3.35,
+	}
+
+	item CannedCarrots2
+	{
+		Weight = 0.35,
+		Calories = 69,
+		Carbohydrates = 16.1,
+		Lipids = 0.42,
+		Proteins = 1.74,
+	}
+
+	item CannedCarrotsOpen
+	{
+		Weight = 0.35,
+		Calories = 69,
+		Carbohydrates = 16.1,
+		Lipids = 0.42,
+		Proteins = 1.74,
+	}
+
+	item CannedCarrots_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedCarrots_Open
+	{
+		Calories = 148,
+		Carbohydrates = 34.5,
+		Lipids = 0.86,
+		Proteins = 3.35,
+	}
+
+	item CannedChili
+	{
+		Weight = 0.35,
+		Calories = 309,
+		Carbohydrates = 39.6,
+		Lipids = 11.3,
+		Proteins = 18.4,
+	}
+
+	item CannedChiliOpen
+	{
+		Weight = 0.35,
+		Calories = 309,
+		Carbohydrates = 39.6,
+		Lipids = 11.3,
+		Proteins = 18.4,
+	}
+
+	item CannedChili_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedCorn
+	{
+		Weight = 0.35,
+		Calories = 192,
+		Carbohydrates = 46.2,
+		Lipids = 1.5,
+		Proteins = 5.85,
+	}
+
+	item CannedCornOpen
+	{
+		Weight = 0.35,
+		Calories = 192,
+		Carbohydrates = 46.2,
+		Lipids = 1.5,
+		Proteins = 5.85,
+	}
+
+	item CannedCorn_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedCornedBeef
+	{
+		Weight = 0.35,
+		Calories = 750,
+		Carbohydrates = 0,
+		Lipids = 44.8,
+		Proteins = 81.3,
+	}
+
+	item CannedCornedBeefOpen
+	{
+		Weight = 0.35,
+		Calories = 750,
+		Carbohydrates = 0,
+		Lipids = 44.8,
+		Proteins = 81.3,
+	}
+
+	item CannedCornedBeef_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedEggplant
+	{
+		Calories = 90,
+		Carbohydrates = 21.2,
+		Lipids = 0.65,
+		Proteins = 3.53,
+	}
+
+	item CannedEggplant_Open
+	{
+		Calories = 90,
+		Carbohydrates = 21.2,
+		Lipids = 0.65,
+		Proteins = 3.53,
+	}
+
+	item CannedFruitBeverage
+	{
+		Weight = 0.35,
+		Calories = 144,
+		Carbohydrates = 35.9,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item CannedFruitBeverageOpen
+	{
+		Weight = 0.35,
+		Calories = 144,
+		Carbohydrates = 35.9,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item CannedFruitBeverage_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedFruitCocktail
+	{
+		Weight = 0.35,
+		Calories = 219,
+		Carbohydrates = 56.7,
+		Lipids = 0.21,
+		Proteins = 1.17,
+	}
+
+	item CannedFruitCocktailOpen
+	{
+		Weight = 0.35,
+		Calories = 219,
+		Carbohydrates = 56.7,
+		Lipids = 0.21,
+		Proteins = 1.17,
+	}
+
+	item CannedFruitCocktail_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedLeek
+	{
+		Calories = 220,
+		Carbohydrates = 50.9,
+		Lipids = 1.08,
+		Proteins = 5.4,
+	}
+
+	item CannedLeek_Open
+	{
+		Calories = 220,
+		Carbohydrates = 50.9,
+		Lipids = 1.08,
+		Proteins = 5.4,
+	}
+
+	item CannedMilk
+	{
+		Weight = 0.35,
+		Calories = 402,
+		Carbohydrates = 30,
+		Lipids = 22.7,
+		Proteins = 20.4,
+	}
+
+	item CannedMilkOpen
+	{
+		Weight = 0.35,
+		Calories = 402,
+		Carbohydrates = 30,
+		Lipids = 22.7,
+		Proteins = 20.4,
+	}
+
+	item CannedMilk_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedMushroomSoup
+	{
+		Weight = 0.35,
+		Calories = 237,
+		Carbohydrates = 20.4,
+		Lipids = 15.9,
+		Proteins = 4.05,
+	}
+
+	item CannedMushroomSoupOpen
+	{
+		Weight = 0.35,
+		Calories = 237,
+		Carbohydrates = 20.4,
+		Lipids = 15.9,
+		Proteins = 4.05,
+	}
+
+	item CannedMushroomSoup_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedPeaches
+	{
+		Weight = 0.35,
+		Calories = 222,
+		Carbohydrates = 59.7,
+		Lipids = 0.3,
+		Proteins = 1.35,
+	}
+
+	item CannedPeachesOpen
+	{
+		Weight = 0.35,
+		Calories = 222,
+		Carbohydrates = 59.7,
+		Lipids = 0.3,
+		Proteins = 1.35,
+	}
+
+	item CannedPeaches_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedPeas
+	{
+		Weight = 0.35,
+		Calories = 174,
+		Carbohydrates = 31.8,
+		Lipids = 1.44,
+		Proteins = 9.03,
+	}
+
+	item CannedPeasOpen
+	{
+		Weight = 0.35,
+		Calories = 174,
+		Carbohydrates = 31.8,
+		Lipids = 1.44,
+		Proteins = 9.03,
+	}
+
+	item CannedPeas_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedPineapple
+	{
+		Weight = 0.35,
+		Calories = 234,
+		Carbohydrates = 60.6,
+		Lipids = 0.33,
+		Proteins = 1.05,
+	}
+
+	item CannedPineappleOpen
+	{
+		Weight = 0.35,
+		Calories = 234,
+		Carbohydrates = 60.6,
+		Lipids = 0.33,
+		Proteins = 1.05,
+	}
+
+	item CannedPineapple_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedPotato
+	{
+		Calories = 277,
+		Carbohydrates = 63,
+		Lipids = 0.32,
+		Proteins = 7.38,
+	}
+
+	item CannedPotato2
+	{
+		Weight = 0.35,
+		Calories = 132,
+		Carbohydrates = 29.7,
+		Lipids = 0.33,
+		Proteins = 3.6,
+	}
+
+	item CannedPotatoOpen
+	{
+		Weight = 0.35,
+		Calories = 132,
+		Carbohydrates = 29.7,
+		Lipids = 0.33,
+		Proteins = 3.6,
+	}
+
+	item CannedPotato_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedPotato_Open
+	{
+		Calories = 277,
+		Carbohydrates = 63,
+		Lipids = 0.32,
+		Proteins = 7.38,
+	}
+
+	item CannedRedRadish
+	{
+		Calories = 57.6,
+		Carbohydrates = 12.2,
+		Lipids = 0.36,
+		Proteins = 2.45,
+	}
+
+	item CannedRedRadish_Open
+	{
+		Calories = 57.6,
+		Carbohydrates = 12.2,
+		Lipids = 0.36,
+		Proteins = 2.45,
+	}
+
+	item CannedRoe
+	{
+		Calories = 143,
+		Carbohydrates = 1.5,
+		Lipids = 6.42,
+		Proteins = 22.3,
+	}
+
+	item CannedRoe_Open
+	{
+		Calories = 143,
+		Carbohydrates = 1.5,
+		Lipids = 6.42,
+		Proteins = 22.3,
+	}
+
+	item CannedSardines
+	{
+		Weight = 0.15,
+		Calories = 208,
+		Carbohydrates = 0,
+		Lipids = 11.4,
+		Proteins = 24.6,
+	}
+
+	item CannedSardinesOpen
+	{
+		Weight = 0.15,
+		Calories = 208,
+		Carbohydrates = 0,
+		Lipids = 11.4,
+		Proteins = 24.6,
+	}
+
+	item CannedSardines_Box
+	{
+		Weight = 1.1,
+	}
+
+	item CannedTomato
+	{
+		Calories = 64.8,
+		Carbohydrates = 14,
+		Lipids = 0.72,
+		Proteins = 3.17,
+	}
+
+	item CannedTomato2
+	{
+		Weight = 0.35,
+		Calories = 48,
+		Carbohydrates = 10.4,
+		Lipids = 0.75,
+		Proteins = 2.37,
+	}
+
+	item CannedTomatoOpen
+	{
+		Weight = 0.35,
+		Calories = 48,
+		Carbohydrates = 10.4,
+		Lipids = 0.75,
+		Proteins = 2.37,
+	}
+
+	item CannedTomato_Box
+	{
+		Weight = 2.3,
+	}
+
+	item CannedTomato_Open
+	{
+		Calories = 64.8,
+		Carbohydrates = 14,
+		Lipids = 0.72,
+		Proteins = 3.17,
+	}
+
+	item Capers
+	{
+		Calories = 23,
+		Carbohydrates = 4.89,
+		Lipids = 0.86,
+		Proteins = 2.36,
+	}
+
+	item Carrots
+	{
+		Calories = 73,
+		Carbohydrates = 17.1,
+		Lipids = 0.43,
+		Proteins = 1.66,
+	}
+
+	item CatTreats
+	{
+		Calories = 340,
+		Carbohydrates = 45,
+		Lipids = 9,
+		Proteins = 30,
+	}
+
+	item Cauliflower
+	{
+		Weight = 0.7,
+		Calories = 140,
+		Carbohydrates = 27.8,
+		Lipids = 1.57,
+		Proteins = 10.8,
+	}
+
+	item Caviar
+	{
+		Weight = 0.057,
+		Calories = 150,
+		Carbohydrates = 2.28,
+		Lipids = 10.2,
+		Proteins = 14,
+	}
+
+	item Centipede
+	{
+		Weight = 0.002,
+		Calories = 2.7,
+		Carbohydrates = 0.08,
+		Lipids = 0.13,
+		Proteins = 0.32,
+	}
+
+	item Centipede2
+	{
+		Weight = 0.002,
+		Calories = 2.7,
+		Carbohydrates = 0.08,
+		Lipids = 0.13,
+		Proteins = 0.32,
+	}
+
+	item Cereal
+	{
+		Weight = 0.34,
+		Calories = 1306,
+		Carbohydrates = 299,
+		Lipids = 3.09,
+		Proteins = 20.1,
+	}
+
+	item CerealBowl
+	{
+		Calories = 338,
+		Carbohydrates = 48.6,
+		Lipids = 10.5,
+		Proteins = 12.2,
+	}
+
+	item Chamomile
+	{
+		Weight = 0.021,
+		Calories = 8.4,
+		Carbohydrates = 1.57,
+		Lipids = 0.13,
+		Proteins = 0.59,
+	}
+
+	item ChamomileDried
+	{
+		Weight = 0.003,
+		Calories = 8.7,
+		Carbohydrates = 1.8,
+		Lipids = 0.12,
+		Proteins = 0.42,
+	}
+
+	item ChannelCatfish
+	{
+		Calories = 152,
+		Carbohydrates = 0,
+		Lipids = 4.51,
+		Proteins = 26.2,
+	}
+
+	item Cheese
+	{
+		Calories = 806,
+		Carbohydrates = 6.74,
+		Lipids = 66.6,
+		Proteins = 45.7,
+	}
+
+	item Cherry
+	{
+		Calories = 56.7,
+		Carbohydrates = 14.4,
+		Lipids = 0.18,
+		Proteins = 0.95,
+	}
+
+	item Chicken
+	{
+		Weight = 0.35,
+		Calories = 547,
+		Carbohydrates = 0.43,
+		Lipids = 40.8,
+		Proteins = 41.8,
+	}
+
+	item ChickenFillet
+	{
+		Weight = 0.2,
+		Calories = 240,
+		Carbohydrates = 0,
+		Lipids = 5.24,
+		Proteins = 45,
+	}
+
+	item ChickenFoot
+	{
+		Weight = 0.035,
+		Calories = 52.7,
+		Carbohydrates = 0.05,
+		Lipids = 3.58,
+		Proteins = 4.75,
+	}
+
+	item ChickenFried
+	{
+		Calories = 201,
+		Carbohydrates = 6.21,
+		Lipids = 11.9,
+		Proteins = 16.5,
+	}
+
+	item ChickenNuggets
+	{
+		Calories = 536,
+		Carbohydrates = 32.2,
+		Lipids = 34.6,
+		Proteins = 24,
+	}
+
+	item ChickenWhole
+	{
+		Weight = 1.5,
+		Calories = 2193,
+		Carbohydrates = 0,
+		Lipids = 154,
+		Proteins = 190,
+	}
+
+	item ChickenWings
+	{
+		Weight = 0.1,
+		Calories = 103,
+		Carbohydrates = 0,
+		Lipids = 6.94,
+		Proteins = 9.46,
+	}
+
+	item Chives
+	{
+		Weight = 0.021,
+		Calories = 6.3,
+		Carbohydrates = 0.91,
+		Lipids = 0.15,
+		Proteins = 0.69,
+	}
+
+	item ChivesDried
+	{
+		Weight = 0.003,
+		Calories = 9.33,
+		Carbohydrates = 1.93,
+		Lipids = 0.11,
+		Proteins = 0.64,
+	}
+
+	item ChocoCakes
+	{
+		Weight = 0.08,
+		Calories = 319,
+		Carbohydrates = 48.2,
+		Lipids = 12.7,
+		Proteins = 2.9,
+	}
+
+	item Chocolate
+	{
+		Weight = 0.044,
+		Calories = 235,
+		Carbohydrates = 26.1,
+		Lipids = 13.1,
+		Proteins = 3.37,
+	}
+
+	item ChocolateChips
+	{
+		Calories = 480,
+		Carbohydrates = 63.9,
+		Lipids = 30,
+		Proteins = 4.2,
+	}
+
+	item ChocolateCoveredCoffeeBeans
+	{
+		Weight = 0.043,
+		Calories = 232,
+		Carbohydrates = 25.8,
+		Lipids = 12.9,
+		Proteins = 3.22,
+	}
+
+	item Chocolate_Butterchunkers
+	{
+		Weight = 0.054,
+		Calories = 248,
+		Carbohydrates = 39.4,
+		Lipids = 10.2,
+		Proteins = 2.92,
+	}
+
+	item Chocolate_Candy
+	{
+		Weight = 0.048,
+		Calories = 236,
+		Carbohydrates = 34.2,
+		Lipids = 10.1,
+		Proteins = 2.08,
+	}
+
+	item Chocolate_Crackle
+	{
+		Weight = 0.044,
+		Calories = 230,
+		Carbohydrates = 28.3,
+		Lipids = 11.7,
+		Proteins = 2.91,
+	}
+
+	item Chocolate_Deux
+	{
+		Weight = 0.051,
+		Calories = 256,
+		Carbohydrates = 33,
+		Lipids = 12.7,
+		Proteins = 2.5,
+	}
+
+	item Chocolate_GalacticDairy
+	{
+		Weight = 0.052,
+		Calories = 237,
+		Carbohydrates = 37,
+		Lipids = 8.96,
+		Proteins = 2.09,
+	}
+
+	item Chocolate_HeartBox
+	{
+		Calories = 2400,
+		Carbohydrates = 310,
+		Lipids = 120,
+		Proteins = 20,
+	}
+
+	item Chocolate_RoysPBPucks
+	{
+		Weight = 0.042,
+		Calories = 216,
+		Carbohydrates = 23.3,
+		Lipids = 12.8,
+		Proteins = 4.3,
+	}
+
+	item Chocolate_Smirkers
+	{
+		Weight = 0.053,
+		Calories = 260,
+		Carbohydrates = 32.6,
+		Lipids = 12.6,
+		Proteins = 3.99,
+	}
+
+	item Chocolate_SnikSnak
+	{
+		Weight = 0.042,
+		Calories = 218,
+		Carbohydrates = 27.1,
+		Lipids = 10.9,
+		Proteins = 2.73,
+	}
+
+	item Cider
+	{
+		Weight = 0.55,
+	}
+
+	item Cilantro
+	{
+		Weight = 0.021,
+		Calories = 4.83,
+		Carbohydrates = 0.77,
+		Lipids = 0.11,
+		Proteins = 0.45,
+	}
+
+	item CilantroDried
+	{
+		Weight = 0.003,
+		Calories = 8.37,
+		Carbohydrates = 1.56,
+		Lipids = 0.14,
+		Proteins = 0.66,
+	}
+
+	item CilantroSeed
+	{
+		Calories = 59.6,
+		Carbohydrates = 11,
+		Lipids = 3.56,
+		Proteins = 2.48,
+	}
+
+	item Cinnamon
+	{
+		Weight = 0.067,
+		Calories = 165,
+		Carbohydrates = 54,
+		Lipids = 0.83,
+		Proteins = 2.67,
+	}
+
+	item CinnamonRoll
+	{
+		Weight = 0.08,
+		Calories = 298,
+		Carbohydrates = 40.7,
+		Lipids = 13.1,
+		Proteins = 4.96,
+	}
+
+	item Cockroach
+	{
+		Weight = 0.002,
+		Calories = 2.7,
+		Carbohydrates = 0.08,
+		Lipids = 0.13,
+		Proteins = 0.32,
+	}
+
+	item CocoaPowder
+	{
+		Weight = 0.227,
+		Calories = 518,
+		Carbohydrates = 131,
+		Lipids = 31.1,
+		Proteins = 44.5,
+	}
+
+	item Coffee2
+	{
+		Weight = 0.2,
+		Calories = 706,
+		Carbohydrates = 151,
+		Lipids = 1,
+		Proteins = 24.4,
+	}
+
+	item CoffeeLiquer
+	{
+		Weight = 0.6,
+	}
+
+	item Comfrey
+	{
+		Weight = 0.05,
+		Calories = 20,
+		Carbohydrates = 3.75,
+		Lipids = 0.3,
+		Proteins = 1.4,
+	}
+
+	item ComfreyDried
+	{
+		Weight = 0.0075,
+		Calories = 21.8,
+		Carbohydrates = 4.5,
+		Lipids = 0.3,
+		Proteins = 1.05,
+	}
+
+	item CommonMallow
+	{
+		Weight = 0.05,
+		Calories = 20,
+		Carbohydrates = 3.75,
+		Lipids = 0.3,
+		Proteins = 1.4,
+	}
+
+	item CommonMallowDried
+	{
+		Weight = 0.0075,
+		Calories = 21.8,
+		Carbohydrates = 4.5,
+		Lipids = 0.3,
+		Proteins = 1.05,
+	}
+
+	item Cone
+	{
+		Weight = 0.01,
+		Calories = 41.7,
+		Carbohydrates = 7.9,
+		Lipids = 0.69,
+		Proteins = 0.81,
+	}
+
+	item ConeIcecream
+	{
+		Weight = 0.1,
+		Calories = 225,
+		Carbohydrates = 28,
+		Lipids = 11,
+		Proteins = 4,
+	}
+
+	item ConeIcecreamMelted
+	{
+		Weight = 0.1,
+		Calories = 225,
+		Carbohydrates = 28,
+		Lipids = 11,
+		Proteins = 4,
+	}
+
+	item ConeIcecreamToppings
+	{
+		Weight = 0.12,
+		Calories = 270,
+		Carbohydrates = 33.6,
+		Lipids = 13.2,
+		Proteins = 4.8,
+	}
+
+	item CookieChocolateChip
+	{
+		Weight = 0.06,
+		Calories = 245,
+		Carbohydrates = 36.1,
+		Lipids = 10.2,
+		Proteins = 4.67,
+	}
+
+	item CookieChocolateChipDough
+	{
+		Weight = 1.36,
+		Calories = 1467,
+		Carbohydrates = 217,
+		Lipids = 61.3,
+		Proteins = 28,
+	}
+
+	item CookieJelly
+	{
+		Weight = 0.04,
+		Calories = 160,
+		Carbohydrates = 26.4,
+		Lipids = 5.3,
+		Proteins = 1.74,
+	}
+
+	item CookiesChocolate
+	{
+		Weight = 0.05,
+		Calories = 193,
+		Carbohydrates = 32.8,
+		Lipids = 6.94,
+		Proteins = 6.44,
+	}
+
+	item CookiesChocolateDough
+	{
+		Weight = 1.3,
+		Calories = 1160,
+		Carbohydrates = 197,
+		Lipids = 41.7,
+		Proteins = 38.6,
+	}
+
+	item CookiesOatmeal
+	{
+		Weight = 0.05,
+		Calories = 229,
+		Carbohydrates = 37,
+		Lipids = 6.33,
+		Proteins = 6.2,
+	}
+
+	item CookiesOatmealDough
+	{
+		Weight = 1.3,
+		Calories = 1374,
+		Carbohydrates = 222,
+		Lipids = 38,
+		Proteins = 37.2,
+	}
+
+	item CookiesShortbread
+	{
+		Weight = 0.05,
+		Calories = 218,
+		Carbohydrates = 37.9,
+		Lipids = 6.92,
+		Proteins = 1.79,
+	}
+
+	item CookiesShortbreadDough
+	{
+		Weight = 1.3,
+		Calories = 1308,
+		Carbohydrates = 228,
+		Lipids = 41.5,
+		Proteins = 10.8,
+	}
+
+	item CookiesSugar
+	{
+		Weight = 0.05,
+		Calories = 213,
+		Carbohydrates = 38.1,
+		Lipids = 5.22,
+		Proteins = 3.97,
+	}
+
+	item CookiesSugarDough
+	{
+		Weight = 1.3,
+		Calories = 1280,
+		Carbohydrates = 228,
+		Lipids = 31.3,
+		Proteins = 23.8,
+	}
+
+	item Corn
+	{
+		Calories = 86,
+		Carbohydrates = 18.7,
+		Lipids = 1.35,
+		Proteins = 3.27,
+	}
+
+	item CornFrozen
+	{
+		Calories = 528,
+		Carbohydrates = 124,
+		Lipids = 4.68,
+		Proteins = 18.1,
+	}
+
+	item CornSeed
+	{
+		Calories = 73,
+		Carbohydrates = 14.9,
+		Lipids = 0.95,
+		Proteins = 1.88,
+	}
+
+	item Cornbread
+	{
+		Weight = 0.065,
+		Calories = 173,
+		Carbohydrates = 28.3,
+		Lipids = 4.61,
+		Proteins = 4.36,
+	}
+
+	item Corndog
+	{
+		Calories = 250,
+		Carbohydrates = 27,
+		Lipids = 12,
+		Proteins = 8.57,
+	}
+
+	item Cornflour2
+	{
+		Calories = 7220,
+		Carbohydrates = 1537,
+		Lipids = 77.2,
+		Proteins = 139,
+	}
+
+	item Cornmeal2
+	{
+		Weight = 0.907,
+		Calories = 3283,
+		Carbohydrates = 697,
+		Lipids = 32.6,
+		Proteins = 73.6,
+	}
+
+	item Crackers
+	{
+		Weight = 0.113,
+		Calories = 472,
+		Carbohydrates = 83.7,
+		Lipids = 9.76,
+		Proteins = 10.7,
+	}
+
+	item Crayfish
+	{
+		Weight = 0.05,
+		Calories = 5.78,
+		Carbohydrates = 0,
+		Lipids = 0.07,
+		Proteins = 1.2,
+	}
+
+	item Creamocle
+	{
+		Weight = 0.075,
+		Calories = 124,
+		Carbohydrates = 24.6,
+		Lipids = 2.31,
+		Proteins = 1.15,
+	}
+
+	item Creamocle_Melted
+	{
+		Weight = 0.075,
+		Calories = 124,
+		Carbohydrates = 24.6,
+		Lipids = 2.31,
+		Proteins = 1.15,
+	}
+
+	item Cricket
+	{
+		Weight = 0.001,
+		Calories = 1.45,
+		Carbohydrates = 0.04,
+		Lipids = 0.07,
+		Proteins = 0.18,
+	}
+
+	item Crisps
+	{
+		Weight = 0.17,
+		Calories = 904,
+		Carbohydrates = 91.5,
+		Lipids = 57.8,
+		Proteins = 10.9,
+	}
+
+	item Crisps2
+	{
+		Weight = 0.17,
+		Calories = 904,
+		Carbohydrates = 91.5,
+		Lipids = 57.8,
+		Proteins = 10.9,
+	}
+
+	item Crisps3
+	{
+		Weight = 0.17,
+		Calories = 904,
+		Carbohydrates = 91.5,
+		Lipids = 57.8,
+		Proteins = 10.9,
+	}
+
+	item Crisps4
+	{
+		Weight = 0.17,
+		Calories = 904,
+		Carbohydrates = 91.5,
+		Lipids = 57.8,
+		Proteins = 10.9,
+	}
+
+	item CrispyRiceSquare
+	{
+		Weight = 0.025,
+		Calories = 104,
+		Carbohydrates = 20.1,
+		Lipids = 2.25,
+		Proteins = 0.85,
+	}
+
+	item Croissant
+	{
+		Weight = 0.06,
+		Calories = 244,
+		Carbohydrates = 27.5,
+		Lipids = 12.6,
+		Proteins = 4.92,
+	}
+
+	item Cucumber
+	{
+		Calories = 43.7,
+		Carbohydrates = 10.6,
+		Lipids = 0.32,
+		Proteins = 1.89,
+	}
+
+	item Cupcake
+	{
+		Weight = 0.06,
+		Calories = 228,
+		Carbohydrates = 34.8,
+		Lipids = 9,
+		Proteins = 2.1,
+	}
+
+	item Curacao
+	{
+		Weight = 0.6,
+	}
+
+	item Daikon
+	{
+		Weight = 0.4,
+		Calories = 57.6,
+		Carbohydrates = 13.1,
+		Lipids = 0.32,
+		Proteins = 1.92,
+	}
+
+	item Dandelions
+	{
+		Weight = 0.05,
+		Calories = 22.5,
+		Carbohydrates = 4.6,
+		Lipids = 0.35,
+		Proteins = 1.35,
+	}
+
+	item Danish
+	{
+		Weight = 0.07,
+		Calories = 260,
+		Carbohydrates = 33.5,
+		Lipids = 13,
+		Proteins = 3.78,
+	}
+
+	item DeadBird
+	{
+		Calories = 96,
+		Carbohydrates = 0,
+		Lipids = 6.03,
+		Proteins = 9.82,
+	}
+
+	item DeadMouse
+	{
+		Weight = 0.025,
+		Calories = 20.2,
+		Carbohydrates = 0,
+		Lipids = 1.01,
+		Proteins = 2.6,
+	}
+
+	item DeadMousePups
+	{
+		Weight = 0.01,
+		Calories = 8.1,
+		Carbohydrates = 0,
+		Lipids = 0.41,
+		Proteins = 1.04,
+	}
+
+	item DeadMousePupsSkinned
+	{
+		Weight = 0.01,
+		Calories = 12.2,
+		Carbohydrates = 0,
+		Lipids = 0.61,
+		Proteins = 1.56,
+	}
+
+	item DeadMouseSkinned
+	{
+		Weight = 0.025,
+		Calories = 30.4,
+		Carbohydrates = 0,
+		Lipids = 1.52,
+		Proteins = 3.89,
+	}
+
+	item DeadRabbit
+	{
+		Calories = 680,
+		Carbohydrates = 0,
+		Lipids = 27.8,
+		Proteins = 100,
+	}
+
+	item DeadRat
+	{
+		Calories = 162,
+		Carbohydrates = 0,
+		Lipids = 8.1,
+		Proteins = 20.8,
+	}
+
+	item DeadRatBaby
+	{
+		Calories = 97.2,
+		Carbohydrates = 0,
+		Lipids = 4.86,
+		Proteins = 12.5,
+	}
+
+	item DeadRatBabySkinned
+	{
+		Calories = 146,
+		Carbohydrates = 0,
+		Lipids = 7.29,
+		Proteins = 18.7,
+	}
+
+	item DeadRatSkinned
+	{
+		Calories = 243,
+		Carbohydrates = 0,
+		Lipids = 12.2,
+		Proteins = 31.1,
+	}
+
+	item DeadSquirrel
+	{
+		Calories = 240,
+		Carbohydrates = 0,
+		Lipids = 6.42,
+		Proteins = 42.5,
+	}
+
+	item DehydratedMeatStick
+	{
+		Weight = 0.028,
+		Calories = 154,
+		Carbohydrates = 1.51,
+		Lipids = 13.9,
+		Proteins = 6.02,
+	}
+
+	item DentedCan
+	{
+		Weight = 0.35,
+	}
+
+	item DentedCan_Box
+	{
+		Weight = 2.3,
+	}
+
+	item Dip_NachoCheese
+	{
+		Weight = 0.255,
+		Calories = 444,
+		Carbohydrates = 17.4,
+		Lipids = 33.9,
+		Proteins = 17.1,
+	}
+
+	item Dip_Ranch
+	{
+		Weight = 0.255,
+		Calories = 1096,
+		Carbohydrates = 15,
+		Lipids = 114,
+		Proteins = 3.37,
+	}
+
+	item Dip_Salsa
+	{
+		Calories = 58,
+		Carbohydrates = 13.3,
+		Lipids = 0.34,
+		Proteins = 3.04,
+	}
+
+	item Dogfood
+	{
+		Weight = 0.35,
+		Calories = 330,
+		Carbohydrates = 18,
+		Lipids = 18,
+		Proteins = 25.5,
+	}
+
+	item DogfoodOpen
+	{
+		Weight = 0.35,
+		Calories = 330,
+		Carbohydrates = 18,
+		Lipids = 18,
+		Proteins = 25.5,
+	}
+
+	item Dogfood_Box
+	{
+		Weight = 2.3,
+	}
+
+	item Dough
+	{
+		Calories = 735,
+		Carbohydrates = 138,
+		Lipids = 9,
+		Proteins = 24,
+	}
+
+	item DoughnutChocolate
+	{
+		Weight = 0.055,
+		Calories = 249,
+		Carbohydrates = 28.2,
+		Lipids = 13.9,
+		Proteins = 2.71,
+	}
+
+	item DoughnutFrosted
+	{
+		Weight = 0.06,
+		Calories = 253,
+		Carbohydrates = 28.8,
+		Lipids = 13.6,
+		Proteins = 3.68,
+	}
+
+	item DoughnutJelly
+	{
+		Weight = 0.085,
+		Calories = 289,
+		Carbohydrates = 33.2,
+		Lipids = 15.9,
+		Proteins = 5.02,
+	}
+
+	item DoughnutPlain
+	{
+		Weight = 0.05,
+		Calories = 217,
+		Carbohydrates = 23.5,
+		Lipids = 12.5,
+		Proteins = 2.66,
+	}
+
+	item DriedApricots
+	{
+		Weight = 0.17,
+		Calories = 410,
+		Carbohydrates = 106,
+		Lipids = 0.87,
+		Proteins = 5.76,
+	}
+
+	item DriedBlackBeans
+	{
+		Weight = 0.9,
+		Calories = 3069,
+		Carbohydrates = 562,
+		Lipids = 12.8,
+		Proteins = 194,
+	}
+
+	item DriedChickpeas
+	{
+		Weight = 0.9,
+		Calories = 3402,
+		Carbohydrates = 567,
+		Lipids = 54.4,
+		Proteins = 184,
+	}
+
+	item DriedKidneyBeans
+	{
+		Weight = 0.9,
+		Calories = 2997,
+		Carbohydrates = 540,
+		Lipids = 7.47,
+		Proteins = 212,
+	}
+
+	item DriedLentils
+	{
+		Weight = 0.9,
+		Calories = 3168,
+		Carbohydrates = 571,
+		Lipids = 9.54,
+		Proteins = 221,
+	}
+
+	item DriedSplitPeas
+	{
+		Weight = 0.9,
+		Calories = 3276,
+		Carbohydrates = 555,
+		Lipids = 35,
+		Proteins = 208,
+	}
+
+	item DriedWhiteBeans
+	{
+		Weight = 0.9,
+		Calories = 2997,
+		Carbohydrates = 543,
+		Lipids = 7.65,
+		Proteins = 211,
+	}
+
+	item Edamame
+	{
+		Calories = 121,
+		Carbohydrates = 8.91,
+		Lipids = 5.2,
+		Proteins = 11.9,
+	}
+
+	item Egg
+	{
+		Weight = 0.06,
+		Calories = 75.5,
+		Carbohydrates = 0.38,
+		Lipids = 5.02,
+		Proteins = 6.63,
+	}
+
+	item EggBoiled
+	{
+		Weight = 0.06,
+		Calories = 75.5,
+		Carbohydrates = 0.38,
+		Lipids = 5.02,
+		Proteins = 6.63,
+	}
+
+	item EggCarton
+	{
+		Weight = 0.75,
+	}
+
+	item EggOmelette
+	{
+		Calories = 154,
+		Carbohydrates = 0.64,
+		Lipids = 11.7,
+		Proteins = 10.6,
+	}
+
+	item EggPoached
+	{
+		Weight = 0.05,
+		Calories = 71.5,
+		Carbohydrates = 0.36,
+		Lipids = 4.76,
+		Proteins = 6.28,
+	}
+
+	item EggScrambled
+	{
+		Calories = 149,
+		Carbohydrates = 1.61,
+		Lipids = 11,
+		Proteins = 9.99,
+	}
+
+	item Eggplant
+	{
+		Weight = 0.5,
+		Calories = 101,
+		Carbohydrates = 23.8,
+		Lipids = 0.73,
+		Proteins = 3.97,
+	}
+
+	item FishFillet
+	{
+		Calories = 228,
+		Carbohydrates = 0,
+		Lipids = 7.38,
+		Proteins = 37.7,
+	}
+
+	item FishFingers
+	{
+		Calories = 554,
+		Carbohydrates = 43.4,
+		Lipids = 32.4,
+		Proteins = 22,
+	}
+
+	item FishFried
+	{
+		Calories = 468,
+		Carbohydrates = 34.8,
+		Lipids = 24.3,
+		Proteins = 27.5,
+	}
+
+	item FishRoe
+	{
+		Calories = 143,
+		Carbohydrates = 1.5,
+		Lipids = 6.42,
+		Proteins = 22.3,
+	}
+
+	item FishRoeSac
+	{
+		Calories = 143,
+		Carbohydrates = 1.5,
+		Lipids = 6.42,
+		Proteins = 22.3,
+	}
+
+	item FlatheadCatfish
+	{
+		Calories = 152,
+		Carbohydrates = 0,
+		Lipids = 4.51,
+		Proteins = 26.2,
+	}
+
+	item FlaxSeed
+	{
+		Calories = 107,
+		Carbohydrates = 5.78,
+		Lipids = 8.43,
+		Proteins = 3.66,
+	}
+
+	item Flour2
+	{
+		Calories = 7280,
+		Carbohydrates = 1526,
+		Lipids = 19.6,
+		Proteins = 207,
+	}
+
+	item FountainCup
+	{
+		Weight = 0.01,
+	}
+
+	item FountainCupWater
+	{
+		Weight = 0.01,
+	}
+
+	item FourLeafClover
+	{
+		Weight = 0.001,
+		Calories = 0.4,
+		Carbohydrates = 0.07,
+		Lipids = 0.01,
+		Proteins = 0.03,
+	}
+
+	item FrenchFries
+	{
+		Calories = 336,
+		Carbohydrates = 57.4,
+		Lipids = 10.4,
+		Proteins = 5.32,
+	}
+
+	item FreshwaterDrum
+	{
+		Calories = 190,
+		Carbohydrates = 0,
+		Lipids = 7.89,
+		Proteins = 28,
+	}
+
+	item FriedOnionRings
+	{
+		Calories = 356,
+		Carbohydrates = 40.7,
+		Lipids = 19.3,
+		Proteins = 4.89,
+	}
+
+	item FriedOnionRingsCraft
+	{
+		Calories = 96.7,
+		Carbohydrates = 21.1,
+		Lipids = 0.25,
+		Proteins = 2.71,
+	}
+
+	item Fries
+	{
+		Weight = 0.15,
+		Calories = 468,
+		Carbohydrates = 62.2,
+		Lipids = 22.1,
+		Proteins = 5.14,
+	}
+
+	item FrogMeat
+	{
+		Weight = 0.05,
+		Calories = 36.5,
+		Carbohydrates = 0,
+		Lipids = 0.15,
+		Proteins = 8.2,
+	}
+
+	item Frozen_ChickenNuggets
+	{
+		Weight = 0.6,
+		Calories = 1608,
+		Carbohydrates = 96.5,
+		Lipids = 104,
+		Proteins = 72.1,
+	}
+
+	item Frozen_FishFingers
+	{
+		Weight = 0.6,
+		Calories = 1662,
+		Carbohydrates = 130,
+		Lipids = 97.2,
+		Proteins = 66,
+	}
+
+	item Frozen_FrenchFries
+	{
+		Weight = 0.6,
+		Calories = 1008,
+		Carbohydrates = 172,
+		Lipids = 31.3,
+		Proteins = 16,
+	}
+
+	item Frozen_TatoDots
+	{
+		Weight = 0.6,
+		Calories = 1152,
+		Carbohydrates = 164,
+		Lipids = 54.3,
+		Proteins = 12.8,
+	}
+
+	item FruitSalad
+	{
+		Calories = 100,
+		Carbohydrates = 26,
+		Lipids = 0.4,
+		Proteins = 1.2,
+	}
+
+	item FruitSaladClay
+	{
+		Calories = 100,
+		Carbohydrates = 26,
+		Lipids = 0.4,
+		Proteins = 1.2,
+	}
+
+	item FudgeePop
+	{
+		Weight = 0.075,
+		Calories = 112,
+		Carbohydrates = 18.8,
+		Lipids = 3,
+		Proteins = 2.62,
+	}
+
+	item FudgeePop_Melted
+	{
+		Weight = 0.075,
+		Calories = 112,
+		Carbohydrates = 18.8,
+		Lipids = 3,
+		Proteins = 2.62,
+	}
+
+	item Garlic
+	{
+		Weight = 0.05,
+		Calories = 64.8,
+		Carbohydrates = 14.4,
+		Lipids = 0.22,
+		Proteins = 2.77,
+	}
+
+	item Gin
+	{
+		Weight = 0.6,
+	}
+
+	item GingerPickled
+	{
+		Calories = 20,
+		Carbohydrates = 4.83,
+		Lipids = 0.1,
+		Proteins = 0.33,
+	}
+
+	item GingerRoot
+	{
+		Weight = 0.05,
+		Calories = 37.2,
+		Carbohydrates = 8.28,
+		Lipids = 0.35,
+		Proteins = 0.85,
+	}
+
+	item Gingerbreadman
+	{
+		Weight = 0.04,
+		Calories = 166,
+		Carbohydrates = 30.8,
+		Lipids = 3.92,
+		Proteins = 2.24,
+	}
+
+	item Ginseng
+	{
+		Weight = 0.03,
+		Calories = 24,
+		Carbohydrates = 5.4,
+		Lipids = 0.18,
+		Proteins = 0.6,
+	}
+
+	item GrahamCrackers
+	{
+		Calories = 430,
+		Carbohydrates = 77.7,
+		Lipids = 10.6,
+		Proteins = 6.69,
+	}
+
+	item GranolaBar
+	{
+		Weight = 0.042,
+		Calories = 198,
+		Carbohydrates = 27,
+		Lipids = 8.32,
+		Proteins = 4.24,
+	}
+
+	item GrapeLeaves
+	{
+		Weight = 0.05,
+		Calories = 46.5,
+		Carbohydrates = 8.65,
+		Lipids = 1.06,
+		Proteins = 2.8,
+	}
+
+	item Grapefruit
+	{
+		Weight = 0.5,
+		Calories = 105,
+		Carbohydrates = 26.8,
+		Lipids = 0.35,
+		Proteins = 1.93,
+	}
+
+	item Grapes
+	{
+		Weight = 0.4,
+		Calories = 265,
+		Carbohydrates = 69.5,
+		Lipids = 0.61,
+		Proteins = 2.76,
+	}
+
+	item Grasshopper
+	{
+		Weight = 0.002,
+		Calories = 2.9,
+		Carbohydrates = 0.08,
+		Lipids = 0.13,
+		Proteins = 0.36,
+	}
+
+	item Gravy
+	{
+		Calories = 106,
+		Carbohydrates = 9.62,
+		Lipids = 4.72,
+		Proteins = 7.5,
+	}
+
+	item GravyMix
+	{
+		Weight = 0.025,
+	}
+
+	item GreenOnions
+	{
+		Weight = 0.1,
+		Calories = 30.7,
+		Carbohydrates = 7.05,
+		Lipids = 0.18,
+		Proteins = 1.76,
+	}
+
+	item GreenSunfish
+	{
+		Calories = 142,
+		Carbohydrates = 0,
+		Lipids = 1.12,
+		Proteins = 31,
+	}
+
+	item Greenpeas
+	{
+		Calories = 162,
+		Carbohydrates = 28.8,
+		Lipids = 0.8,
+		Proteins = 10.8,
+	}
+
+	item GreenpeasSeed
+	{
+		Calories = 72.8,
+		Carbohydrates = 12.3,
+		Lipids = 0.78,
+		Proteins = 4.62,
+	}
+
+	item Grenadine
+	{
+		Weight = 0.55,
+	}
+
+	item GriddlePanFriedVegetables
+	{
+		Calories = 350,
+		Carbohydrates = 45,
+		Lipids = 15,
+		Proteins = 12.5,
+	}
+
+	item Guacamole
+	{
+		Weight = 0.12,
+		Calories = 69,
+		Carbohydrates = 7.45,
+		Lipids = 4.47,
+		Proteins = 1.33,
+	}
+
+	item Gum
+	{
+		Weight = 0.015,
+		Calories = 54,
+		Carbohydrates = 14.5,
+		Lipids = 0.04,
+		Proteins = 0,
+	}
+
+	item GummyBears
+	{
+		Calories = 396,
+		Carbohydrates = 98.9,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item GummyWorms
+	{
+		Calories = 396,
+		Carbohydrates = 98.9,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item HalloweenPumpkin
+	{
+		Weight = 3,
+		Calories = 546,
+		Carbohydrates = 136,
+		Lipids = 2.1,
+		Proteins = 21,
+	}
+
+	item Ham
+	{
+		Weight = 3,
+		Calories = 4920,
+		Carbohydrates = 109,
+		Lipids = 264,
+		Proteins = 498,
+		HungerChange = -120,
+	}
+
+	item HamSlice
+	{
+		Weight = 0.25,
+		Calories = 410,
+		Carbohydrates = 9.07,
+		Lipids = 22,
+		Proteins = 41.5,
+	}
+
+	item HardCandies
+	{
+		Weight = 0.04,
+		Calories = 158,
+		Carbohydrates = 39.2,
+		Lipids = 0.08,
+		Proteins = 0,
+	}
+
+	item HiHis
+	{
+		Weight = 0.1,
+		Calories = 370,
+		Carbohydrates = 62,
+		Lipids = 12,
+		Proteins = 3,
+	}
+
+	item HollyBerry
+	{
+		Calories = 50,
+		Carbohydrates = 12,
+		Lipids = 0.4,
+		Proteins = 0.9,
+	}
+
+	item Honey
+	{
+		Weight = 0.34,
+		Calories = 1034,
+		Carbohydrates = 280,
+		Lipids = 0,
+		Proteins = 1.02,
+	}
+
+	item Hotdog
+	{
+		Weight = 0.1,
+		Calories = 290,
+		Carbohydrates = 22,
+		Lipids = 18,
+		Proteins = 11,
+	}
+
+	item HotdogPack
+	{
+		Weight = 0.2,
+		Calories = 580,
+		Carbohydrates = 8.34,
+		Lipids = 51.5,
+		Proteins = 20.5,
+	}
+
+	item Hotdog_single
+	{
+		Weight = 0.05,
+		Calories = 145,
+		Carbohydrates = 2.08,
+		Lipids = 12.9,
+		Proteins = 5.13,
+	}
+
+	item Hotsauce
+	{
+		Weight = 0.15,
+		Calories = 16.5,
+		Carbohydrates = 2.62,
+		Lipids = 0.56,
+		Proteins = 0.77,
+	}
+
+	item Icecream
+	{
+		Weight = 0.265,
+		Calories = 549,
+		Carbohydrates = 62.5,
+		Lipids = 29.1,
+		Proteins = 9.28,
+	}
+
+	item IcecreamMelted
+	{
+		Weight = 0.265,
+		Calories = 549,
+		Carbohydrates = 62.5,
+		Lipids = 29.1,
+		Proteins = 9.28,
+	}
+
+	item IcecreamSandwich
+	{
+		Weight = 0.07,
+		Calories = 166,
+		Carbohydrates = 26,
+		Lipids = 6,
+		Proteins = 3,
+	}
+
+	item IcecreamSandwich_Melted
+	{
+		Weight = 0.07,
+		Calories = 166,
+		Carbohydrates = 26,
+		Lipids = 6,
+		Proteins = 3,
+	}
+
+	item Icing
+	{
+		Weight = 0.12,
+		Calories = 502,
+		Carbohydrates = 81.5,
+		Lipids = 19.5,
+		Proteins = 0,
+	}
+
+	item JamFruit
+	{
+		Weight = 0.34,
+		Calories = 945,
+		Carbohydrates = 234,
+		Lipids = 0.24,
+		Proteins = 1.26,
+	}
+
+	item JamMarmalade
+	{
+		Weight = 0.34,
+		Calories = 836,
+		Carbohydrates = 225,
+		Lipids = 0,
+		Proteins = 1.02,
+	}
+
+	item JellyBeans
+	{
+		Calories = 375,
+		Carbohydrates = 93.6,
+		Lipids = 0.05,
+		Proteins = 0,
+	}
+
+	item JellyRoll
+	{
+		Calories = 290,
+		Carbohydrates = 62,
+		Lipids = 3,
+		Proteins = 5,
+	}
+
+	item JuiceBox
+	{
+		Weight = 0.01,
+	}
+
+	item JuiceBoxApple
+	{
+		Weight = 0.01,
+	}
+
+	item JuiceBoxFruitpunch
+	{
+		Weight = 0.01,
+	}
+
+	item JuiceBoxOrange
+	{
+		Weight = 0.01,
+	}
+
+	item JuiceCranberry
+	{
+		Weight = 0.05,
+	}
+
+	item JuiceFruitpunch
+	{
+		Weight = 0.05,
+	}
+
+	item JuiceGrape
+	{
+		Weight = 0.05,
+	}
+
+	item JuiceLemon
+	{
+		Weight = 0.05,
+	}
+
+	item JuiceOrange
+	{
+		Weight = 0.05,
+	}
+
+	item JuiceTomato
+	{
+		Weight = 0.05,
+	}
+
+	item Jujubes
+	{
+		Weight = 0.156,
+		Calories = 618,
+		Carbohydrates = 154,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item Kale
+	{
+		Calories = 50.4,
+		Carbohydrates = 6.36,
+		Lipids = 2.15,
+		Proteins = 4.2,
+	}
+
+	item Ketchup
+	{
+		Weight = 0.397,
+		Calories = 401,
+		Carbohydrates = 109,
+		Lipids = 0.4,
+		Proteins = 4.13,
+	}
+
+	item Ladybug
+	{
+		Weight = 0.001,
+		Calories = 1.35,
+		Carbohydrates = 0.04,
+		Lipids = 0.07,
+		Proteins = 0.16,
+	}
+
+	item Lard
+	{
+		Calories = 2706,
+		Carbohydrates = 0,
+		Lipids = 300,
+		Proteins = 0,
+	}
+
+	item LargemouthBass
+	{
+		Calories = 182,
+		Carbohydrates = 0,
+		Lipids = 5.9,
+		Proteins = 30.2,
+	}
+
+	item Lavender
+	{
+		Weight = 0.05,
+		Calories = 20,
+		Carbohydrates = 3.75,
+		Lipids = 0.3,
+		Proteins = 1.4,
+	}
+
+	item LavenderPetalsDried
+	{
+		Weight = 0.0075,
+		Calories = 21.8,
+		Carbohydrates = 4.5,
+		Lipids = 0.3,
+		Proteins = 1.05,
+	}
+
+	item Leech
+	{
+		Weight = 0.003,
+		Calories = 1.95,
+		Carbohydrates = 0.06,
+		Lipids = 0.05,
+		Proteins = 0.32,
+	}
+
+	item Leek
+	{
+		Calories = 73.2,
+		Carbohydrates = 17,
+		Lipids = 0.36,
+		Proteins = 1.8,
+	}
+
+	item Lemon
+	{
+		Weight = 0.11,
+		Calories = 16.9,
+		Carbohydrates = 5.43,
+		Lipids = 0.17,
+		Proteins = 0.64,
+	}
+
+	item LemonBar
+	{
+		Weight = 0.05,
+		Calories = 200,
+		Carbohydrates = 28.5,
+		Lipids = 9,
+		Proteins = 2,
+	}
+
+	item LemonGrass
+	{
+		Weight = 0.067,
+		Calories = 66.3,
+		Carbohydrates = 17,
+		Lipids = 0.33,
+		Proteins = 1.22,
+	}
+
+	item Lettuce
+	{
+		Weight = 0.4,
+		Calories = 54,
+		Carbohydrates = 10.3,
+		Lipids = 0.54,
+		Proteins = 4.9,
+	}
+
+	item LicoriceBlack
+	{
+		Weight = 0.07,
+		Calories = 240,
+		Carbohydrates = 54.6,
+		Lipids = 1.4,
+		Proteins = 1.75,
+	}
+
+	item LicoriceRed
+	{
+		Weight = 0.07,
+		Calories = 244,
+		Carbohydrates = 55.4,
+		Lipids = 1.62,
+		Proteins = 1.79,
+	}
+
+	item Lime
+	{
+		Weight = 0.08,
+		Calories = 20.2,
+		Carbohydrates = 7.06,
+		Lipids = 0.13,
+		Proteins = 0.47,
+	}
+
+	item Lobster
+	{
+		Weight = 0.6,
+		Calories = 115,
+		Carbohydrates = 0,
+		Lipids = 1.12,
+		Proteins = 24.8,
+	}
+
+	item Lollipop
+	{
+		Weight = 0.015,
+		Calories = 59.1,
+		Carbohydrates = 14.7,
+		Lipids = 0.03,
+		Proteins = 0,
+	}
+
+	item Macandcheese
+	{
+		Weight = 0.496,
+		Calories = 1880,
+		Carbohydrates = 348,
+		Lipids = 23.9,
+		Proteins = 68.7,
+	}
+
+	item Macandcheese_Box
+	{
+		Weight = 3.2,
+	}
+
+	item Macaroni
+	{
+		Weight = 0.454,
+		Calories = 1684,
+		Carbohydrates = 339,
+		Lipids = 6.86,
+		Proteins = 59.2,
+	}
+
+	item Maggots
+	{
+		Weight = 0.02,
+		Calories = 32,
+		Carbohydrates = 0.6,
+		Lipids = 2,
+		Proteins = 3,
+	}
+
+	item Maki
+	{
+		Calories = 143,
+		Carbohydrates = 20,
+		Lipids = 3.5,
+		Proteins = 7,
+	}
+
+	item Mango
+	{
+		Calories = 124,
+		Carbohydrates = 31,
+		Lipids = 0.79,
+		Proteins = 1.7,
+	}
+
+	item MapleSyrup
+	{
+		Weight = 0.315,
+		Calories = 819,
+		Carbohydrates = 211,
+		Lipids = 0.19,
+		Proteins = 0.13,
+	}
+
+	item Margarine
+	{
+		Weight = 0.227,
+		Calories = 1628,
+		Carbohydrates = 1.59,
+		Lipids = 183,
+		Proteins = 0.36,
+	}
+
+	item Marigold
+	{
+		Weight = 0.021,
+		Calories = 8.4,
+		Carbohydrates = 1.57,
+		Lipids = 0.13,
+		Proteins = 0.59,
+	}
+
+	item MarigoldDried
+	{
+		Weight = 0.003,
+		Calories = 8.7,
+		Carbohydrates = 1.8,
+		Lipids = 0.12,
+		Proteins = 0.42,
+	}
+
+	item Marinara
+	{
+		Weight = 0.397,
+		Calories = 198,
+		Carbohydrates = 29.5,
+		Lipids = 6.39,
+		Proteins = 5.52,
+	}
+
+	item Marshmallows
+	{
+		Weight = 0.056,
+		Calories = 178,
+		Carbohydrates = 45.5,
+		Lipids = 0.11,
+		Proteins = 1.01,
+	}
+
+	item MayonnaiseFull
+	{
+		Calories = 2720,
+		Carbohydrates = 2.28,
+		Lipids = 299,
+		Proteins = 3.84,
+	}
+
+	item MeatDumpling
+	{
+		Calories = 136,
+		Carbohydrates = 13.3,
+		Lipids = 5.52,
+		Proteins = 8.28,
+	}
+
+	item MeatPatty
+	{
+		Weight = 0.454,
+		Calories = 1153,
+		Carbohydrates = 0,
+		Lipids = 90.8,
+		Proteins = 78,
+	}
+
+	item MeatSteamBun
+	{
+		Calories = 240,
+		Carbohydrates = 35,
+		Lipids = 7,
+		Proteins = 9,
+	}
+
+	item Milk
+	{
+		Weight = 0.03,
+	}
+
+	item MilkBottle
+	{
+		Weight = 0.04,
+	}
+
+	item MilkChocolate_Personalsized
+	{
+		Weight = 0.01,
+	}
+
+	item Milk_Personalsized
+	{
+		Weight = 0.01,
+	}
+
+	item Millipede
+	{
+		Weight = 0.002,
+		Calories = 2.7,
+		Carbohydrates = 0.08,
+		Lipids = 0.13,
+		Proteins = 0.32,
+	}
+
+	item Millipede2
+	{
+		Weight = 0.002,
+		Calories = 2.7,
+		Carbohydrates = 0.08,
+		Lipids = 0.13,
+		Proteins = 0.32,
+	}
+
+	item MincedMeat
+	{
+		Weight = 0.454,
+		Calories = 1153,
+		Carbohydrates = 0,
+		Lipids = 90.8,
+		Proteins = 78,
+	}
+
+	item MintCandy
+	{
+		Weight = 0.005,
+		Calories = 19.7,
+		Carbohydrates = 4.9,
+		Lipids = 0.01,
+		Proteins = 0,
+	}
+
+	item MintHerb
+	{
+		Weight = 0.021,
+		Calories = 9.24,
+		Carbohydrates = 1.77,
+		Lipids = 0.15,
+		Proteins = 0.69,
+	}
+
+	item MintHerbDried
+	{
+		Weight = 0.003,
+		Calories = 8.55,
+		Carbohydrates = 1.56,
+		Lipids = 0.18,
+		Proteins = 0.6,
+	}
+
+	item MixedVegetables
+	{
+		Calories = 432,
+		Carbohydrates = 81,
+		Lipids = 3.12,
+		Proteins = 20,
+	}
+
+	item Modjeska
+	{
+		Weight = 0.02,
+		Calories = 78,
+		Carbohydrates = 15.4,
+		Lipids = 1.6,
+		Proteins = 0.6,
+	}
+
+	item MonarchCaterpillar
+	{
+		Weight = 0.002,
+		Calories = 2.3,
+		Carbohydrates = 0.08,
+		Lipids = 0.12,
+		Proteins = 0.22,
+	}
+
+	item MuffinFruit
+	{
+		Weight = 0.08,
+		Calories = 300,
+		Carbohydrates = 42.4,
+		Lipids = 12.9,
+		Proteins = 3.59,
+	}
+
+	item MuffinGeneric
+	{
+		Calories = 330,
+		Carbohydrates = 46.4,
+		Lipids = 11,
+		Proteins = 11.1,
+	}
+
+	item Muffintray_Biscuit
+	{
+		Weight = 1.4,
+		Calories = 1320,
+		Carbohydrates = 176,
+		Lipids = 60,
+		Proteins = 24,
+	}
+
+	item MushroomGeneric1
+	{
+		Calories = 42.7,
+		Carbohydrates = 6.32,
+		Lipids = 0.66,
+		Proteins = 5.99,
+	}
+
+	item MushroomGeneric2
+	{
+		Calories = 42.7,
+		Carbohydrates = 6.32,
+		Lipids = 0.66,
+		Proteins = 5.99,
+	}
+
+	item MushroomGeneric3
+	{
+		Calories = 42.7,
+		Carbohydrates = 6.32,
+		Lipids = 0.66,
+		Proteins = 5.99,
+	}
+
+	item MushroomGeneric4
+	{
+		Calories = 42.7,
+		Carbohydrates = 6.32,
+		Lipids = 0.66,
+		Proteins = 5.99,
+	}
+
+	item MushroomGeneric5
+	{
+		Calories = 42.7,
+		Carbohydrates = 6.32,
+		Lipids = 0.66,
+		Proteins = 5.99,
+	}
+
+	item MushroomGeneric6
+	{
+		Calories = 42.7,
+		Carbohydrates = 6.32,
+		Lipids = 0.66,
+		Proteins = 5.99,
+	}
+
+	item MushroomGeneric7
+	{
+		Calories = 42.7,
+		Carbohydrates = 6.32,
+		Lipids = 0.66,
+		Proteins = 5.99,
+	}
+
+	item MushroomsButton
+	{
+		Calories = 42.7,
+		Carbohydrates = 6.32,
+		Lipids = 0.66,
+		Proteins = 5.99,
+	}
+
+	item Muskellunge
+	{
+		Calories = 141,
+		Carbohydrates = 0,
+		Lipids = 1.1,
+		Proteins = 30.9,
+	}
+
+	item Mussels
+	{
+		Weight = 0.3,
+		Calories = 64.5,
+		Carbohydrates = 2.77,
+		Lipids = 1.68,
+		Proteins = 8.92,
+	}
+
+	item Mustard
+	{
+		Weight = 0.227,
+		Calories = 136,
+		Carbohydrates = 13.2,
+		Lipids = 7.58,
+		Proteins = 8.49,
+	}
+
+	item MuttonChop
+	{
+		Calories = 715,
+		Carbohydrates = 0.53,
+		Lipids = 62.9,
+		Proteins = 37,
+	}
+
+	item MysteryCan
+	{
+		Weight = 0.35,
+	}
+
+	item MysteryCan_Box
+	{
+		Weight = 2.3,
+	}
+
+	item Nettles
+	{
+		Weight = 0.05,
+		Calories = 21,
+		Carbohydrates = 3.75,
+		Lipids = 0.06,
+		Proteins = 1.35,
+	}
+
+	item NoodleSoup
+	{
+		Calories = 205,
+		Carbohydrates = 19.2,
+		Lipids = 6.7,
+		Proteins = 16.4,
+	}
+
+	item Oatmeal
+	{
+		Calories = 387,
+		Carbohydrates = 69.1,
+		Lipids = 6.65,
+		Proteins = 13.4,
+	}
+
+	item OatsRaw
+	{
+		Weight = 0.51,
+		Calories = 1933,
+		Carbohydrates = 345,
+		Lipids = 33.3,
+		Proteins = 67.1,
+	}
+
+	item OilOlive
+	{
+		Weight = 0.45,
+		Calories = 3978,
+		Carbohydrates = 0,
+		Lipids = 450,
+		Proteins = 0,
+	}
+
+	item OilVegetable
+	{
+		Weight = 0.45,
+		Calories = 3978,
+		Carbohydrates = 0,
+		Lipids = 450,
+		Proteins = 0,
+	}
+
+	item Olives
+	{
+		Calories = 116,
+		Carbohydrates = 6.04,
+		Lipids = 10.9,
+		Proteins = 0.84,
+	}
+
+	item OmeletteRecipe
+	{
+		Calories = 151,
+		Carbohydrates = 0.76,
+		Lipids = 10,
+		Proteins = 13.3,
+	}
+
+	item OmeletteRecipeForged
+	{
+		Calories = 151,
+		Carbohydrates = 0.76,
+		Lipids = 10,
+		Proteins = 13.3,
+	}
+
+	item Onigiri
+	{
+		Calories = 165,
+		Carbohydrates = 34,
+		Lipids = 1.5,
+		Proteins = 4.5,
+	}
+
+	item Onion
+	{
+		Calories = 72,
+		Carbohydrates = 16.8,
+		Lipids = 0.18,
+		Proteins = 1.98,
+	}
+
+	item OpenBeans
+	{
+		Weight = 0.35,
+		Calories = 282,
+		Carbohydrates = 63.3,
+		Lipids = 1.11,
+		Proteins = 14.2,
+	}
+
+	item Orange
+	{
+		Weight = 0.18,
+		Calories = 61.8,
+		Carbohydrates = 15.5,
+		Lipids = 0.16,
+		Proteins = 1.24,
+	}
+
+	item Oregano
+	{
+		Weight = 0.021,
+		Calories = 21.2,
+		Carbohydrates = 5.12,
+		Lipids = 0.35,
+		Proteins = 1.17,
+	}
+
+	item OreganoDried
+	{
+		Weight = 0.003,
+		Calories = 7.95,
+		Carbohydrates = 2.07,
+		Lipids = 0.13,
+		Proteins = 0.27,
+	}
+
+	item Oysters
+	{
+		Weight = 0.5,
+		Calories = 25.5,
+		Carbohydrates = 1.36,
+		Lipids = 0.86,
+		Proteins = 2.86,
+	}
+
+	item OystersFried
+	{
+		Calories = 199,
+		Carbohydrates = 11.6,
+		Lipids = 12.6,
+		Proteins = 8.77,
+	}
+
+	item Paddlefish
+	{
+		Calories = 168,
+		Carbohydrates = 0,
+		Lipids = 6.46,
+		Proteins = 25.8,
+	}
+
+	item Painauchocolat
+	{
+		Weight = 0.07,
+		Calories = 290,
+		Carbohydrates = 32.9,
+		Lipids = 15.4,
+		Proteins = 4.9,
+	}
+
+	item PanFriedVegetables
+	{
+		Calories = 350,
+		Carbohydrates = 45,
+		Lipids = 15,
+		Proteins = 12.5,
+	}
+
+	item PanFriedVegetables2
+	{
+		Calories = 450,
+		Carbohydrates = 70,
+		Lipids = 16,
+		Proteins = 10,
+	}
+
+	item PanFriedVegetablesForged
+	{
+		Calories = 350,
+		Carbohydrates = 45,
+		Lipids = 15,
+		Proteins = 12.5,
+	}
+
+	item PancakeMix
+	{
+		Weight = 0.454,
+	}
+
+	item Pancakes
+	{
+		Calories = 681,
+		Carbohydrates = 84.9,
+		Lipids = 29.1,
+		Proteins = 19.2,
+	}
+
+	item PancakesCraft
+	{
+		Calories = 681,
+		Carbohydrates = 84.9,
+		Lipids = 29.1,
+		Proteins = 19.2,
+	}
+
+	item PancakesRecipe
+	{
+		Calories = 681,
+		Carbohydrates = 84.9,
+		Lipids = 29.1,
+		Proteins = 19.2,
+	}
+
+	item Parsley
+	{
+		Weight = 0.021,
+		Calories = 7.56,
+		Carbohydrates = 1.33,
+		Lipids = 0.17,
+		Proteins = 0.62,
+	}
+
+	item ParsleyDried
+	{
+		Weight = 0.003,
+		Calories = 8.76,
+		Carbohydrates = 1.52,
+		Lipids = 0.16,
+		Proteins = 0.8,
+	}
+
+	item Pasta
+	{
+		Weight = 0.454,
+		Calories = 1684,
+		Carbohydrates = 339,
+		Lipids = 6.86,
+		Proteins = 59.2,
+	}
+
+	item PastaBowl
+	{
+		Calories = 790,
+		Carbohydrates = 154,
+		Lipids = 4.65,
+		Proteins = 29,
+	}
+
+	item PastaBowlClay
+	{
+		Calories = 790,
+		Carbohydrates = 154,
+		Lipids = 4.65,
+		Proteins = 29,
+	}
+
+	item PastaPan
+	{
+		Calories = 281,
+		Carbohydrates = 56.5,
+		Lipids = 1.14,
+		Proteins = 9.87,
+	}
+
+	item PastaPanCopper
+	{
+		Calories = 281,
+		Carbohydrates = 56.5,
+		Lipids = 1.14,
+		Proteins = 9.87,
+	}
+
+	item PastaPot
+	{
+		Calories = 281,
+		Carbohydrates = 56.5,
+		Lipids = 1.14,
+		Proteins = 9.87,
+	}
+
+	item PastaPotForged
+	{
+		Calories = 281,
+		Carbohydrates = 56.5,
+		Lipids = 1.14,
+		Proteins = 9.87,
+	}
+
+	item Peach
+	{
+		Weight = 0.155,
+		Calories = 58,
+		Carbohydrates = 14.2,
+		Lipids = 0.37,
+		Proteins = 1.35,
+	}
+
+	item PeanutButter
+	{
+		Weight = 0.34,
+		Calories = 2033,
+		Carbohydrates = 75.9,
+		Lipids = 175,
+		Proteins = 75.5,
+	}
+
+	item Peanuts
+	{
+		Weight = 0.17,
+		Calories = 964,
+		Carbohydrates = 27.4,
+		Lipids = 83.7,
+		Proteins = 43.9,
+	}
+
+	item Pear
+	{
+		Calories = 103,
+		Carbohydrates = 27.4,
+		Lipids = 0.25,
+		Proteins = 0.65,
+	}
+
+	item Peas
+	{
+		Calories = 462,
+		Carbohydrates = 81.6,
+		Lipids = 2.4,
+		Proteins = 31.3,
+	}
+
+	item Pepper
+	{
+		Weight = 0.085,
+		Calories = 213,
+		Carbohydrates = 54.4,
+		Lipids = 2.77,
+		Proteins = 8.84,
+	}
+
+	item PepperHabanero
+	{
+		Weight = 0.008,
+		Calories = 2.88,
+		Carbohydrates = 0.63,
+		Lipids = 0.03,
+		Proteins = 0.13,
+	}
+
+	item PepperHabaneroDried
+	{
+		Weight = 0.001,
+		Calories = 3.24,
+		Carbohydrates = 0.7,
+		Lipids = 0.06,
+		Proteins = 0.11,
+	}
+
+	item PepperJalapeno
+	{
+		Weight = 0.014,
+		Calories = 3.74,
+		Carbohydrates = 0.84,
+		Lipids = 0.05,
+		Proteins = 0.12,
+	}
+
+	item PepperJalapenoDried
+	{
+		Weight = 0.0015,
+		Calories = 4.86,
+		Carbohydrates = 1.05,
+		Lipids = 0.09,
+		Proteins = 0.16,
+	}
+
+	item Peppermint
+	{
+		Weight = 0.005,
+		Calories = 19.7,
+		Carbohydrates = 4.9,
+		Lipids = 0.01,
+		Proteins = 0,
+	}
+
+	item Pepperoni
+	{
+		Calories = 504,
+		Carbohydrates = 1.18,
+		Lipids = 46.3,
+		Proteins = 19.2,
+	}
+
+	item Perogies
+	{
+		Calories = 195,
+		Carbohydrates = 29.6,
+		Lipids = 6.14,
+		Proteins = 5.26,
+	}
+
+	item Pickles
+	{
+		Weight = 0.065,
+		Calories = 7.8,
+		Carbohydrates = 1.57,
+		Lipids = 0.2,
+		Proteins = 0.33,
+	}
+
+	item Pie
+	{
+		Weight = 0.15,
+		Calories = 390,
+		Carbohydrates = 59.7,
+		Lipids = 16.5,
+		Proteins = 3,
+	}
+
+	item PieApple
+	{
+		Weight = 0.15,
+		Calories = 356,
+		Carbohydrates = 51,
+		Lipids = 16.5,
+		Proteins = 2.85,
+	}
+
+	item PieBlueberry
+	{
+		Weight = 0.15,
+		Calories = 348,
+		Carbohydrates = 52.3,
+		Lipids = 15,
+		Proteins = 2.7,
+	}
+
+	item PieDough
+	{
+		Weight = 0.45,
+		Calories = 1303,
+		Carbohydrates = 254,
+		Lipids = 13.4,
+		Proteins = 34.5,
+	}
+
+	item PieKeyLime
+	{
+		Weight = 0.15,
+		Calories = 495,
+		Carbohydrates = 66,
+		Lipids = 22.5,
+		Proteins = 7.5,
+	}
+
+	item PieLemonMeringue
+	{
+		Weight = 0.15,
+		Calories = 402,
+		Carbohydrates = 70.8,
+		Lipids = 13,
+		Proteins = 2.25,
+	}
+
+	item PiePrep
+	{
+		Weight = 1.45,
+		Calories = 1303,
+		Carbohydrates = 254,
+		Lipids = 13.4,
+		Proteins = 34.5,
+	}
+
+	item PiePumpkin
+	{
+		Weight = 0.15,
+		Calories = 364,
+		Carbohydrates = 52.2,
+		Lipids = 14.6,
+		Proteins = 5.85,
+	}
+
+	item PieWholeRaw
+	{
+		Weight = 1.45,
+		Calories = 1303,
+		Carbohydrates = 254,
+		Lipids = 13.4,
+		Proteins = 34.5,
+	}
+
+	item PieWholeRawSweet
+	{
+		Weight = 1.45,
+		Calories = 1303,
+		Carbohydrates = 254,
+		Lipids = 13.4,
+		Proteins = 34.5,
+	}
+
+	item Pillbug
+	{
+		Weight = 0.001,
+		Calories = 1.35,
+		Carbohydrates = 0.04,
+		Lipids = 0.07,
+		Proteins = 0.16,
+	}
+
+	item Pineapple
+	{
+		Weight = 1.5,
+		Calories = 382,
+		Carbohydrates = 100,
+		Lipids = 0.92,
+		Proteins = 4.13,
+	}
+
+	item Pizza
+	{
+		Weight = 0.15,
+		Calories = 399,
+		Carbohydrates = 50,
+		Lipids = 14.5,
+		Proteins = 17.1,
+	}
+
+	item PizzaRecipe
+	{
+		Weight = 0.7,
+		Calories = 1862,
+		Carbohydrates = 233,
+		Lipids = 67.8,
+		Proteins = 79.7,
+	}
+
+	item PizzaWhole
+	{
+		Weight = 0.9,
+		Calories = 2394,
+		Carbohydrates = 300,
+		Lipids = 87.2,
+		Proteins = 103,
+	}
+
+	item Plantain
+	{
+		Weight = 0.05,
+		Calories = 20,
+		Carbohydrates = 3.75,
+		Lipids = 0.3,
+		Proteins = 1.4,
+	}
+
+	item PlantainDried
+	{
+		Weight = 0.0075,
+		Calories = 21.8,
+		Carbohydrates = 4.5,
+		Lipids = 0.3,
+		Proteins = 1.05,
+	}
+
+	item PlasticCup
+	{
+		Weight = 0.01,
+	}
+
+	item Plonkies
+	{
+		Weight = 0.08,
+		Calories = 299,
+		Carbohydrates = 51.2,
+		Lipids = 9.23,
+		Proteins = 2.78,
+	}
+
+	item Pop
+	{
+		Weight = 0.015,
+	}
+
+	item Pop2
+	{
+		Weight = 0.015,
+	}
+
+	item Pop2Empty
+	{
+		Weight = 0.015,
+	}
+
+	item Pop3
+	{
+		Weight = 0.015,
+	}
+
+	item Pop3Empty
+	{
+		Weight = 0.015,
+	}
+
+	item PopBottle
+	{
+		Weight = 0.065,
+	}
+
+	item PopBottleRare
+	{
+		Weight = 0.065,
+	}
+
+	item PopEmpty
+	{
+		Weight = 0.015,
+	}
+
+	item Popcorn
+	{
+		Weight = 0.094,
+		Calories = 364,
+		Carbohydrates = 73.1,
+		Lipids = 4.27,
+		Proteins = 12.2,
+	}
+
+	item Poppies
+	{
+		Weight = 0.05,
+		Calories = 20,
+		Carbohydrates = 3.75,
+		Lipids = 0.3,
+		Proteins = 1.4,
+	}
+
+	item PoppySeed
+	{
+		Weight = 0.02,
+		Calories = 105,
+		Carbohydrates = 5.62,
+		Lipids = 8.32,
+		Proteins = 3.6,
+	}
+
+	item Popsicle
+	{
+		Weight = 0.055,
+		Calories = 43.4,
+		Carbohydrates = 10.6,
+		Lipids = 0.13,
+		Proteins = 0,
+	}
+
+	item Popsicle_Melted
+	{
+		Weight = 0.055,
+		Calories = 43.4,
+		Carbohydrates = 10.6,
+		Lipids = 0.13,
+		Proteins = 0,
+	}
+
+	item Pork
+	{
+		Calories = 990,
+		Carbohydrates = 0,
+		Lipids = 62.9,
+		Proteins = 98.7,
+	}
+
+	item PorkChop
+	{
+		Calories = 408,
+		Carbohydrates = 0,
+		Lipids = 21.7,
+		Proteins = 49.7,
+	}
+
+	item PorkRinds
+	{
+		Weight = 0.085,
+		Calories = 462,
+		Carbohydrates = 0,
+		Lipids = 26.6,
+		Proteins = 52.1,
+	}
+
+	item Port
+	{
+		Weight = 0.55,
+	}
+
+	item PotForgedSoupRecipe
+	{
+		Calories = 780,
+		Carbohydrates = 158,
+		Lipids = 7.2,
+		Proteins = 22.8,
+	}
+
+	item PotForgedStew
+	{
+		Calories = 1980,
+		Carbohydrates = 157,
+		Lipids = 111,
+		Proteins = 88.2,
+	}
+
+	item PotOfSoup
+	{
+		Calories = 780,
+		Carbohydrates = 158,
+		Lipids = 7.2,
+		Proteins = 22.8,
+	}
+
+	item PotOfSoupRecipe
+	{
+		Calories = 780,
+		Carbohydrates = 158,
+		Lipids = 7.2,
+		Proteins = 22.8,
+	}
+
+	item PotOfStew
+	{
+		Calories = 1980,
+		Carbohydrates = 157,
+		Lipids = 111,
+		Proteins = 88.2,
+	}
+
+	item Potato
+	{
+		Calories = 154,
+		Carbohydrates = 35,
+		Lipids = 0.18,
+		Proteins = 4.1,
+	}
+
+	item PotatoPancakes
+	{
+		Calories = 268,
+		Carbohydrates = 27.8,
+		Lipids = 14.8,
+		Proteins = 6.08,
+	}
+
+	item PowderedGarlic
+	{
+		Weight = 0.085,
+		Calories = 281,
+		Carbohydrates = 61.8,
+		Lipids = 0.62,
+		Proteins = 14.1,
+	}
+
+	item PowderedOnion
+	{
+		Weight = 0.085,
+		Calories = 290,
+		Carbohydrates = 67.2,
+		Lipids = 0.88,
+		Proteins = 8.84,
+	}
+
+	item Pretzel
+	{
+		Calories = 384,
+		Carbohydrates = 80.4,
+		Lipids = 2.93,
+		Proteins = 10,
+	}
+
+	item Processedcheese
+	{
+		Weight = 0.021,
+		Calories = 76.9,
+		Carbohydrates = 1,
+		Lipids = 6.45,
+		Proteins = 3.81,
+	}
+
+	item Pumpkin
+	{
+		Weight = 4,
+		Calories = 728,
+		Carbohydrates = 182,
+		Lipids = 2.8,
+		Proteins = 28,
+	}
+
+	item PumpkinSeed
+	{
+		Weight = 0.05,
+		Calories = 280,
+		Carbohydrates = 5.36,
+		Lipids = 24.5,
+		Proteins = 15.1,
+	}
+
+	item PumpkinSliced
+	{
+		Weight = 0.4,
+		Calories = 72.8,
+		Carbohydrates = 18.2,
+		Lipids = 0.28,
+		Proteins = 2.8,
+	}
+
+	item PumpkinSmashed
+	{
+		Weight = 0.8,
+		Calories = 146,
+		Carbohydrates = 36.4,
+		Lipids = 0.56,
+		Proteins = 5.6,
+	}
+
+	item QuaggaCakes
+	{
+		Weight = 0.075,
+		Calories = 338,
+		Carbohydrates = 48,
+		Lipids = 15.8,
+		Proteins = 2.25,
+	}
+
+	item Rabbitmeat
+	{
+		Calories = 326,
+		Carbohydrates = 0,
+		Lipids = 13.3,
+		Proteins = 48.1,
+	}
+
+	item Ramen
+	{
+		Weight = 0.085,
+		Calories = 374,
+		Carbohydrates = 51.2,
+		Lipids = 15,
+		Proteins = 8.64,
+	}
+
+	item RamenBowl
+	{
+		Calories = 374,
+		Carbohydrates = 51.2,
+		Lipids = 15,
+		Proteins = 8.64,
+	}
+
+	item RatKing
+	{
+		Calories = 810,
+		Carbohydrates = 0,
+		Lipids = 40.5,
+		Proteins = 104,
+	}
+
+	item RedRadish
+	{
+		Weight = 0.02,
+		Calories = 2.88,
+		Carbohydrates = 0.61,
+		Lipids = 0.02,
+		Proteins = 0.12,
+	}
+
+	item RedearSunfish
+	{
+		Calories = 142,
+		Carbohydrates = 0,
+		Lipids = 1.12,
+		Proteins = 31,
+	}
+
+	item RefriedBeans
+	{
+		Calories = 180,
+		Carbohydrates = 27.2,
+		Lipids = 4.02,
+		Proteins = 9.96,
+	}
+
+	item RemouladeFull
+	{
+		Calories = 844,
+		Carbohydrates = 53.2,
+		Lipids = 66.8,
+		Proteins = 4,
+	}
+
+	item Rice
+	{
+		Weight = 0.907,
+		Calories = 3311,
+		Carbohydrates = 725,
+		Lipids = 5.99,
+		Proteins = 64.7,
+	}
+
+	item RiceBowl
+	{
+		Calories = 650,
+		Carbohydrates = 141,
+		Lipids = 1.4,
+		Proteins = 13.4,
+	}
+
+	item RiceBowlClay
+	{
+		Calories = 650,
+		Carbohydrates = 141,
+		Lipids = 1.4,
+		Proteins = 13.4,
+	}
+
+	item RicePan
+	{
+		Calories = 552,
+		Carbohydrates = 121,
+		Lipids = 1,
+		Proteins = 10.8,
+	}
+
+	item RicePanCopper
+	{
+		Calories = 552,
+		Carbohydrates = 121,
+		Lipids = 1,
+		Proteins = 10.8,
+	}
+
+	item RicePaper
+	{
+		Weight = 0.01,
+		Calories = 34,
+		Carbohydrates = 8.2,
+		Lipids = 0.03,
+		Proteins = 0.2,
+	}
+
+	item RicePot
+	{
+		Calories = 552,
+		Carbohydrates = 121,
+		Lipids = 1,
+		Proteins = 10.8,
+	}
+
+	item RicePotForged
+	{
+		Calories = 552,
+		Carbohydrates = 121,
+		Lipids = 1,
+		Proteins = 10.8,
+	}
+
+	item RiceVinegar
+	{
+		Calories = 36,
+		Carbohydrates = 0.08,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item RockCandy
+	{
+		Weight = 0.025,
+		Calories = 96.8,
+		Carbohydrates = 25,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item RosePetalsDried
+	{
+		Weight = 0.0075,
+		Calories = 21.8,
+		Carbohydrates = 4.5,
+		Lipids = 0.3,
+		Proteins = 1.05,
+	}
+
+	item Rosehips
+	{
+		Weight = 0.035,
+		Calories = 56.7,
+		Carbohydrates = 13.4,
+		Lipids = 0.12,
+		Proteins = 0.56,
+	}
+
+	item Rosemary
+	{
+		Weight = 0.021,
+		Calories = 27.5,
+		Carbohydrates = 4.35,
+		Lipids = 1.23,
+		Proteins = 0.7,
+	}
+
+	item RosemaryDried
+	{
+		Weight = 0.003,
+		Calories = 9.93,
+		Carbohydrates = 1.92,
+		Lipids = 0.46,
+		Proteins = 0.15,
+	}
+
+	item Roses
+	{
+		Weight = 0.05,
+		Calories = 20,
+		Carbohydrates = 3.75,
+		Lipids = 0.3,
+		Proteins = 1.4,
+	}
+
+	item Rum
+	{
+		Weight = 0.6,
+	}
+
+	item RyeSeed
+	{
+		Calories = 67.6,
+		Carbohydrates = 15.2,
+		Lipids = 0.33,
+		Proteins = 2.07,
+	}
+
+	item Sage
+	{
+		Weight = 0.021,
+		Calories = 12.6,
+		Carbohydrates = 2.31,
+		Lipids = 0.42,
+		Proteins = 0.53,
+	}
+
+	item SageDried
+	{
+		Weight = 0.003,
+		Calories = 9.45,
+		Carbohydrates = 1.82,
+		Lipids = 0.38,
+		Proteins = 0.32,
+	}
+
+	item Salad
+	{
+		Calories = 100,
+		Carbohydrates = 19,
+		Lipids = 1,
+		Proteins = 7,
+	}
+
+	item SaladClay
+	{
+		Calories = 100,
+		Carbohydrates = 19,
+		Lipids = 1,
+		Proteins = 7,
+	}
+
+	item Salami
+	{
+		Calories = 407,
+		Carbohydrates = 1.6,
+		Lipids = 33.7,
+		Proteins = 22.6,
+	}
+
+	item SalamiSlice
+	{
+		Weight = 0.025,
+		Calories = 102,
+		Carbohydrates = 0.4,
+		Lipids = 8.43,
+		Proteins = 5.64,
+	}
+
+	item Salmon
+	{
+		Weight = 2,
+		Calories = 2496,
+		Carbohydrates = 0,
+		Lipids = 161,
+		Proteins = 245,
+	}
+
+	item Salt
+	{
+		Weight = 0.113,
+		Calories = 0,
+		Carbohydrates = 0,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item Sandwich
+	{
+		Calories = 426,
+		Carbohydrates = 40.9,
+		Lipids = 20.1,
+		Proteins = 21,
+	}
+
+	item Sauger
+	{
+		Calories = 149,
+		Carbohydrates = 0,
+		Lipids = 1.95,
+		Proteins = 30.6,
+	}
+
+	item Sausage
+	{
+		Calories = 288,
+		Carbohydrates = 0.93,
+		Lipids = 24.8,
+		Proteins = 15.4,
+	}
+
+	item SawflyLarva
+	{
+		Weight = 0.002,
+		Calories = 2.3,
+		Carbohydrates = 0.08,
+		Lipids = 0.12,
+		Proteins = 0.22,
+	}
+
+	item Scotch
+	{
+		Weight = 0.6,
+	}
+
+	item ScoutCookies
+	{
+		Weight = 0.255,
+		Calories = 1247,
+		Carbohydrates = 163,
+		Lipids = 65.8,
+		Proteins = 8.93,
+	}
+
+	item SeasoningSalt
+	{
+		Calories = 30,
+		Carbohydrates = 6,
+		Lipids = 0.2,
+		Proteins = 1.2,
+	}
+
+	item Seasoning_Basil
+	{
+		Weight = 0.02,
+		Calories = 46.6,
+		Carbohydrates = 9.56,
+		Lipids = 0.81,
+		Proteins = 4.6,
+	}
+
+	item Seasoning_Chives
+	{
+		Weight = 0.02,
+		Calories = 62.2,
+		Carbohydrates = 12.9,
+		Lipids = 0.7,
+		Proteins = 4.24,
+	}
+
+	item Seasoning_Cilantro
+	{
+		Weight = 0.02,
+		Calories = 55.8,
+		Carbohydrates = 10.4,
+		Lipids = 0.96,
+		Proteins = 4.38,
+	}
+
+	item Seasoning_Oregano
+	{
+		Weight = 0.02,
+		Calories = 53,
+		Carbohydrates = 13.8,
+		Lipids = 0.86,
+		Proteins = 1.8,
+	}
+
+	item Seasoning_Parsley
+	{
+		Weight = 0.02,
+		Calories = 58.4,
+		Carbohydrates = 10.1,
+		Lipids = 1.1,
+		Proteins = 5.32,
+	}
+
+	item Seasoning_Rosemary
+	{
+		Weight = 0.02,
+		Calories = 66.2,
+		Carbohydrates = 12.8,
+		Lipids = 3.04,
+		Proteins = 0.98,
+	}
+
+	item Seasoning_Sage
+	{
+		Weight = 0.02,
+		Calories = 63,
+		Carbohydrates = 12.1,
+		Lipids = 2.56,
+		Proteins = 2.12,
+	}
+
+	item Seasoning_Thyme
+	{
+		Weight = 0.02,
+		Calories = 55.2,
+		Carbohydrates = 12.8,
+		Lipids = 1.49,
+		Proteins = 1.82,
+	}
+
+	item Seaweed
+	{
+		Weight = 0.01,
+		Calories = 28,
+		Carbohydrates = 4.2,
+		Lipids = 0.2,
+		Proteins = 4,
+	}
+
+	item SeedPaste
+	{
+		Calories = 1180,
+		Carbohydrates = 46,
+		Lipids = 104,
+		Proteins = 36,
+	}
+
+	item SeedPasteBowl
+	{
+		Calories = 1180,
+		Carbohydrates = 46,
+		Lipids = 104,
+		Proteins = 36,
+	}
+
+	item SesameOil
+	{
+		Calories = 1768,
+		Carbohydrates = 0,
+		Lipids = 200,
+		Proteins = 0,
+	}
+
+	item Sherry
+	{
+		Weight = 0.55,
+	}
+
+	item Shrimp
+	{
+		Calories = 55.2,
+		Carbohydrates = 0,
+		Lipids = 0.33,
+		Proteins = 13.1,
+	}
+
+	item ShrimpDumpling
+	{
+		Calories = 180,
+		Carbohydrates = 24,
+		Lipids = 4,
+		Proteins = 10,
+	}
+
+	item ShrimpFried
+	{
+		Calories = 242,
+		Carbohydrates = 11.5,
+		Lipids = 12.3,
+		Proteins = 21.4,
+	}
+
+	item ShrimpFriedCraft
+	{
+		Weight = 0.2,
+		Calories = 419,
+		Carbohydrates = 76.3,
+		Lipids = 1.31,
+		Proteins = 23.4,
+	}
+
+	item SilkMothCaterpillar
+	{
+		Weight = 0.002,
+		Calories = 2.3,
+		Carbohydrates = 0.08,
+		Lipids = 0.12,
+		Proteins = 0.22,
+	}
+
+	item SimpleSyrup
+	{
+		Weight = 0.05,
+	}
+
+	item Slug
+	{
+		Weight = 0.005,
+		Calories = 4.5,
+		Carbohydrates = 0.1,
+		Lipids = 0.07,
+		Proteins = 0.81,
+	}
+
+	item Slug2
+	{
+		Weight = 0.005,
+		Calories = 4.5,
+		Carbohydrates = 0.1,
+		Lipids = 0.07,
+		Proteins = 0.81,
+	}
+
+	item Smallanimalmeat
+	{
+		Calories = 360,
+		Carbohydrates = 0,
+		Lipids = 9.63,
+		Proteins = 63.7,
+	}
+
+	item Smallbirdmeat
+	{
+		Calories = 461,
+		Carbohydrates = 0,
+		Lipids = 28.9,
+		Proteins = 47.1,
+	}
+
+	item SmallmouthBass
+	{
+		Calories = 182,
+		Carbohydrates = 0,
+		Lipids = 5.9,
+		Proteins = 30.2,
+	}
+
+	item Smore
+	{
+		Weight = 0.045,
+		Calories = 193,
+		Carbohydrates = 31.5,
+		Lipids = 6.75,
+		Proteins = 2.25,
+	}
+
+	item Snail
+	{
+		Weight = 0.01,
+		Calories = 9,
+		Carbohydrates = 0.2,
+		Lipids = 0.14,
+		Proteins = 1.61,
+	}
+
+	item SnoGlobes
+	{
+		Weight = 0.1,
+		Calories = 370,
+		Carbohydrates = 62,
+		Lipids = 12,
+		Proteins = 3,
+	}
+
+	item SodaCan
+	{
+		Weight = 0.015,
+	}
+
+	item SoupBowl
+	{
+		Calories = 195,
+		Carbohydrates = 39.5,
+		Lipids = 1.8,
+		Proteins = 5.7,
+	}
+
+	item SoupBowlClay
+	{
+		Calories = 195,
+		Carbohydrates = 39.5,
+		Lipids = 1.8,
+		Proteins = 5.7,
+	}
+
+	item SourCream
+	{
+		Calories = 396,
+		Carbohydrates = 9.26,
+		Lipids = 38.7,
+		Proteins = 4.88,
+	}
+
+	item Soybeans
+	{
+		Calories = 446,
+		Carbohydrates = 30.2,
+		Lipids = 19.9,
+		Proteins = 36.5,
+	}
+
+	item SoybeansSeed
+	{
+		Calories = 89.2,
+		Carbohydrates = 6.03,
+		Lipids = 3.99,
+		Proteins = 7.3,
+	}
+
+	item Soysauce
+	{
+		Calories = 106,
+		Carbohydrates = 9.86,
+		Lipids = 1.14,
+		Proteins = 16.3,
+	}
+
+	item Spinach
+	{
+		Weight = 0.3,
+		Calories = 49.7,
+		Carbohydrates = 7.84,
+		Lipids = 0.84,
+		Proteins = 6.18,
+	}
+
+	item SpottedBass
+	{
+		Calories = 182,
+		Carbohydrates = 0,
+		Lipids = 5.9,
+		Proteins = 30.2,
+	}
+
+	item Springroll
+	{
+		Calories = 250,
+		Carbohydrates = 27.3,
+		Lipids = 11.9,
+		Proteins = 8.28,
+	}
+
+	item Squash
+	{
+		Weight = 1,
+		Calories = 241,
+		Carbohydrates = 61,
+		Lipids = 0.92,
+		Proteins = 6.75,
+	}
+
+	item Squid
+	{
+		Calories = 184,
+		Carbohydrates = 6.16,
+		Lipids = 2.76,
+		Proteins = 31.2,
+	}
+
+	item SquidCalamari
+	{
+		Calories = 92,
+		Carbohydrates = 3.08,
+		Lipids = 1.38,
+		Proteins = 15.6,
+	}
+
+	item Steak
+	{
+		Calories = 711,
+		Carbohydrates = 0,
+		Lipids = 51.3,
+		Proteins = 58,
+	}
+
+	item StewBowl
+	{
+		Calories = 495,
+		Carbohydrates = 39.2,
+		Lipids = 27.7,
+		Proteins = 22.1,
+	}
+
+	item StewBowlClay
+	{
+		Calories = 495,
+		Carbohydrates = 39.2,
+		Lipids = 27.7,
+		Proteins = 22.1,
+	}
+
+	item Strewberrie
+	{
+		Calories = 30.1,
+		Carbohydrates = 7.22,
+		Lipids = 0.28,
+		Proteins = 0.63,
+	}
+
+	item StripedBass
+	{
+		Calories = 155,
+		Carbohydrates = 0,
+		Lipids = 3.73,
+		Proteins = 28.3,
+	}
+
+	item Sugar
+	{
+		Weight = 0.454,
+		Calories = 1757,
+		Carbohydrates = 454,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item SugarBeet
+	{
+		Weight = 0.7,
+		Calories = 416,
+		Carbohydrates = 98.2,
+		Lipids = 0.59,
+		Proteins = 8.33,
+	}
+
+	item SugarBrown
+	{
+		Weight = 0.454,
+		Calories = 1725,
+		Carbohydrates = 445,
+		Lipids = 0,
+		Proteins = 0.54,
+	}
+
+	item SugarCubes
+	{
+		Weight = 0.012,
+		Calories = 46.4,
+		Carbohydrates = 12,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item SugarPacket
+	{
+		Weight = 0.004,
+		Calories = 15.5,
+		Carbohydrates = 4,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item SunflowerSeeds
+	{
+		Weight = 0.02,
+		Calories = 117,
+		Carbohydrates = 4,
+		Lipids = 10.3,
+		Proteins = 4.16,
+	}
+
+	item SushiEgg
+	{
+		Calories = 150,
+		Carbohydrates = 20,
+		Lipids = 4.5,
+		Proteins = 6,
+	}
+
+	item SushiFish
+	{
+		Calories = 143,
+		Carbohydrates = 20,
+		Lipids = 3.5,
+		Proteins = 7,
+	}
+
+	item SwallowtailCaterpillar
+	{
+		Weight = 0.002,
+		Calories = 2.3,
+		Carbohydrates = 0.08,
+		Lipids = 0.12,
+		Proteins = 0.22,
+	}
+
+	item SweetPotato
+	{
+		Calories = 155,
+		Carbohydrates = 36.2,
+		Lipids = 0.09,
+		Proteins = 2.83,
+	}
+
+	item TVDinner
+	{
+		Weight = 0.312,
+		Calories = 406,
+		Carbohydrates = 46.8,
+		Lipids = 15.6,
+		Proteins = 21.8,
+	}
+
+	item Taco
+	{
+		Weight = 0.1,
+		Calories = 226,
+		Carbohydrates = 19.9,
+		Lipids = 12.7,
+		Proteins = 8.86,
+	}
+
+	item TacoRecipe
+	{
+		Calories = 226,
+		Carbohydrates = 19.9,
+		Lipids = 12.7,
+		Proteins = 8.86,
+	}
+
+	item TacoShell
+	{
+		Weight = 0.013,
+		Calories = 61.9,
+		Carbohydrates = 8.25,
+		Lipids = 2.83,
+		Proteins = 0.83,
+	}
+
+	item Tadpole
+	{
+		Weight = 0.003,
+		Calories = 2.19,
+		Carbohydrates = 0,
+		Lipids = 0.01,
+		Proteins = 0.49,
+	}
+
+	item TatoDots
+	{
+		Calories = 384,
+		Carbohydrates = 54.6,
+		Lipids = 18.1,
+		Proteins = 4.26,
+	}
+
+	item Teabag2
+	{
+		Weight = 0.002,
+		Calories = 0,
+		Carbohydrates = 0,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item Tequila
+	{
+		Weight = 0.6,
+	}
+
+	item Termites
+	{
+		Calories = 35,
+		Carbohydrates = 0.4,
+		Lipids = 2.8,
+		Proteins = 1.5,
+	}
+
+	item Thistle
+	{
+		Weight = 0.05,
+		Calories = 8.5,
+		Carbohydrates = 2.04,
+		Lipids = 0.05,
+		Proteins = 0.35,
+	}
+
+	item Thyme
+	{
+		Weight = 0.021,
+		Calories = 21.2,
+		Carbohydrates = 5.12,
+		Lipids = 0.35,
+		Proteins = 1.17,
+	}
+
+	item ThymeDried
+	{
+		Weight = 0.003,
+		Calories = 8.28,
+		Carbohydrates = 1.92,
+		Lipids = 0.22,
+		Proteins = 0.27,
+	}
+
+	item TinCanEmpty
+	{
+		Weight = 0.05,
+	}
+
+	item TinnedBeans
+	{
+		Weight = 0.35,
+		Calories = 282,
+		Carbohydrates = 63.3,
+		Lipids = 1.11,
+		Proteins = 14.2,
+	}
+
+	item TinnedBeans_Box
+	{
+		Weight = 2.3,
+	}
+
+	item TinnedSoup
+	{
+		Weight = 0.35,
+		Calories = 177,
+		Carbohydrates = 29.3,
+		Lipids = 4.74,
+		Proteins = 5.16,
+	}
+
+	item TinnedSoupOpen
+	{
+		Weight = 0.35,
+		Calories = 177,
+		Carbohydrates = 29.3,
+		Lipids = 4.74,
+		Proteins = 5.16,
+	}
+
+	item TinnedSoup_Box
+	{
+		Weight = 2.3,
+	}
+
+	item Toast
+	{
+		Weight = 0.135,
+		Calories = 392,
+		Carbohydrates = 73.6,
+		Lipids = 5.4,
+		Proteins = 12.2,
+	}
+
+	item Tofu
+	{
+		Weight = 0.4,
+		Calories = 304,
+		Carbohydrates = 7.48,
+		Lipids = 19.1,
+		Proteins = 32.3,
+	}
+
+	item TofuFried
+	{
+		Calories = 810,
+		Carbohydrates = 26.6,
+		Lipids = 60.6,
+		Proteins = 56.4,
+	}
+
+	item Tomato
+	{
+		Calories = 34.2,
+		Carbohydrates = 7.39,
+		Lipids = 0.38,
+		Proteins = 1.67,
+		Researchablerecipes = RWN_MakeMarinara,
+	}
+
+	item TomatoPaste
+	{
+		Weight = 0.17,
+		Calories = 139,
+		Carbohydrates = 32.1,
+		Lipids = 0.8,
+		Proteins = 7.34,
+	}
+
+	item Tortilla
+	{
+		Weight = 0.05,
+		Calories = 148,
+		Carbohydrates = 24.6,
+		Lipids = 3.79,
+		Proteins = 4,
+	}
+
+	item TortillaChips
+	{
+		Weight = 0.17,
+		Calories = 802,
+		Carbohydrates = 115,
+		Lipids = 35.2,
+		Proteins = 12.1,
+	}
+
+	item TortillaChipsBaked
+	{
+		Weight = 0.035,
+		Calories = 154,
+		Carbohydrates = 23.8,
+		Lipids = 5.25,
+		Proteins = 2.62,
+	}
+
+	item TunaTin
+	{
+		Weight = 0.15,
+		Calories = 198,
+		Carbohydrates = 0,
+		Lipids = 8.21,
+		Proteins = 29.1,
+	}
+
+	item TunaTinOpen
+	{
+		Weight = 0.15,
+		Calories = 198,
+		Carbohydrates = 0,
+		Lipids = 8.21,
+		Proteins = 29.1,
+	}
+
+	item TunaTin_Box
+	{
+		Weight = 1.1,
+	}
+
+	item TurkeyEgg
+	{
+		Weight = 0.09,
+		Calories = 135,
+		Carbohydrates = 0.91,
+		Lipids = 9.41,
+		Proteins = 10.8,
+	}
+
+	item TurkeyFillet
+	{
+		Weight = 0.9,
+		Calories = 1026,
+		Carbohydrates = 0,
+		Lipids = 21,
+		Proteins = 210,
+	}
+
+	item TurkeyLegs
+	{
+		Weight = 0.9,
+		Calories = 946,
+		Carbohydrates = 0,
+		Lipids = 44.2,
+		Proteins = 128,
+	}
+
+	item TurkeyWhole
+	{
+		Weight = 5.5,
+		Calories = 5940,
+		Carbohydrates = 5.78,
+		Lipids = 233,
+		Proteins = 893,
+	}
+
+	item TurkeyWings
+	{
+		Weight = 0.35,
+		Calories = 448,
+		Carbohydrates = 0,
+		Lipids = 28,
+		Proteins = 46,
+	}
+
+	item Turnip
+	{
+		Calories = 45.4,
+		Carbohydrates = 10.4,
+		Lipids = 0.16,
+		Proteins = 1.46,
+	}
+
+	item Venison
+	{
+		Calories = 600,
+		Carbohydrates = 0,
+		Lipids = 12.1,
+		Proteins = 115,
+	}
+
+	item Vermouth
+	{
+		Weight = 0.55,
+	}
+
+	item Vinegar2
+	{
+		Calories = 36,
+		Carbohydrates = 0.08,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item Vinegar_Jug
+	{
+		Calories = 360,
+		Carbohydrates = 0.8,
+		Lipids = 0,
+		Proteins = 0,
+	}
+
+	item Violets
+	{
+		Weight = 0.05,
+		Calories = 17.5,
+		Carbohydrates = 3.5,
+		Lipids = 0.2,
+		Proteins = 1.25,
+	}
+
+	item Vodka
+	{
+		Weight = 0.6,
+	}
+
+	item Waffles
+	{
+		Calories = 873,
+		Carbohydrates = 98.7,
+		Lipids = 42.3,
+		Proteins = 23.7,
+	}
+
+	item WafflesRecipe
+	{
+		Calories = 873,
+		Carbohydrates = 98.7,
+		Lipids = 42.3,
+		Proteins = 23.7,
+	}
+
+	item Walleye
+	{
+		Calories = 149,
+		Carbohydrates = 0,
+		Lipids = 1.95,
+		Proteins = 30.6,
+	}
+
+	item Wasabi
+	{
+		Weight = 0.045,
+		Calories = 49.1,
+		Carbohydrates = 10.6,
+		Lipids = 0.28,
+		Proteins = 2.16,
+	}
+
+	item WaterBottle
+	{
+		Weight = 0.04,
+	}
+
+	item WaterPotForgedPasta
+	{
+		Calories = 281,
+		Carbohydrates = 56.5,
+		Lipids = 1.14,
+		Proteins = 9.87,
+	}
+
+	item WaterPotForgedRice
+	{
+		Calories = 552,
+		Carbohydrates = 121,
+		Lipids = 1,
+		Proteins = 10.8,
+	}
+
+	item WaterPotPasta
+	{
+		Calories = 281,
+		Carbohydrates = 56.5,
+		Lipids = 1.14,
+		Proteins = 9.87,
+	}
+
+	item WaterPotRice
+	{
+		Calories = 552,
+		Carbohydrates = 121,
+		Lipids = 1,
+		Proteins = 10.8,
+	}
+
+	item WaterRationCan
+	{
+		Weight = 0.35,
+	}
+
+	item WaterRationCanEmpty
+	{
+		Weight = 0.05,
+	}
+
+	item WaterRationCan_Box
+	{
+		Weight = 2.3,
+	}
+
+	item WaterSaucepanPasta
+	{
+		Calories = 281,
+		Carbohydrates = 56.5,
+		Lipids = 1.14,
+		Proteins = 9.87,
+	}
+
+	item WaterSaucepanPastaCopper
+	{
+		Calories = 281,
+		Carbohydrates = 56.5,
+		Lipids = 1.14,
+		Proteins = 9.87,
+	}
+
+	item WaterSaucepanRice
+	{
+		Calories = 552,
+		Carbohydrates = 121,
+		Lipids = 1,
+		Proteins = 10.8,
+	}
+
+	item WaterSaucepanRiceCopper
+	{
+		Calories = 552,
+		Carbohydrates = 121,
+		Lipids = 1,
+		Proteins = 10.8,
+	}
+
+	item Watermelon
+	{
+		Weight = 7,
+		Calories = 1092,
+		Carbohydrates = 275,
+		Lipids = 5.46,
+		Proteins = 22.2,
+	}
+
+	item WatermelonSliced
+	{
+		Weight = 0.7,
+		Calories = 109,
+		Carbohydrates = 27.5,
+		Lipids = 0.55,
+		Proteins = 2.22,
+	}
+
+	item WatermelonSmashed
+	{
+		Weight = 1.4,
+		Calories = 218,
+		Carbohydrates = 55,
+		Lipids = 1.09,
+		Proteins = 4.44,
+	}
+
+	item WheatSeed
+	{
+		Calories = 65.4,
+		Carbohydrates = 14.2,
+		Lipids = 0.31,
+		Proteins = 2.52,
+	}
+
+	item Whiskey
+	{
+		Weight = 0.6,
+	}
+
+	item WhiteBass
+	{
+		Calories = 155,
+		Carbohydrates = 0,
+		Lipids = 3.73,
+		Proteins = 28.3,
+	}
+
+	item WhiteCrappie
+	{
+		Calories = 142,
+		Carbohydrates = 0,
+		Lipids = 1.12,
+		Proteins = 31,
+	}
+
+	item WildEggs
+	{
+		Weight = 0.06,
+		Calories = 75.5,
+		Carbohydrates = 0.38,
+		Lipids = 5.02,
+		Proteins = 6.63,
+	}
+
+	item WildGarlic2
+	{
+		Weight = 0.05,
+		Calories = 20,
+		Carbohydrates = 3.75,
+		Lipids = 0.3,
+		Proteins = 1.4,
+	}
+
+	item WildGarlicDried
+	{
+		Weight = 0.0075,
+		Calories = 21.8,
+		Carbohydrates = 4.5,
+		Lipids = 0.3,
+		Proteins = 1.05,
+	}
+
+	item Wine
+	{
+		Weight = 0.55,
+	}
+
+	item Wine2
+	{
+		Weight = 0.55,
+	}
+
+	item Wine2Open
+	{
+		Weight = 0.55,
+	}
+
+	item WineAged
+	{
+		Weight = 0.55,
+	}
+
+	item WineBox
+	{
+		Weight = 0.03,
+	}
+
+	item WineOpen
+	{
+		Weight = 0.55,
+	}
+
+	item WineRed_Boxed
+	{
+		Weight = 9.6,
+	}
+
+	item WineScrewtop
+	{
+		Weight = 0.55,
+	}
+
+	item WineWhite_Boxed
+	{
+		Weight = 9.6,
+	}
+
+	item WinterBerry
+	{
+		Calories = 50,
+		Carbohydrates = 12,
+		Lipids = 0.4,
+		Proteins = 0.9,
+	}
+
+	item Worm
+	{
+		Weight = 0.003,
+		Calories = 1.95,
+		Carbohydrates = 0.06,
+		Lipids = 0.05,
+		Proteins = 0.32,
+	}
+
+	item Yeast
+	{
+		Weight = 0.007,
+	}
+
+	item YellowPerch
+	{
+		Calories = 146,
+		Carbohydrates = 0,
+		Lipids = 1.47,
+		Proteins = 31,
+	}
+
+	item Yoghurt
+	{
+		Calories = 183,
+		Carbohydrates = 14,
+		Lipids = 9.75,
+		Proteins = 10.4,
+	}
+
+	item Zucchini
+	{
+		Calories = 48.4,
+		Carbohydrates = 8.86,
+		Lipids = 0.91,
+		Proteins = 3.45,
+	}
+
+	item cheese_powdered
+	{
+		Weight = 0.042,
+		Calories = 202,
+		Carbohydrates = 14.7,
+		Lipids = 11.8,
+		Proteins = 8.4,
+	}
+
+}

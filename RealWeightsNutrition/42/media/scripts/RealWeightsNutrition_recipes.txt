@@ -1,0 +1,50 @@
+module Base
+{
+	craftRecipe RWN_MakeMarinara
+	{
+		timedAction = MixingBowl,
+		time = 80,
+		NeedToBeLearn = true,
+		ResearchSkillLevel = 2,
+		ResearchAny = Cooking,
+		OnCreate = RealWeightsNutrition.onMarinara,
+		Tags = AnySurfaceCraft;Cooking,
+		category = Cooking,
+		xpAward = Cooking:3,
+		inputs
+		{
+			item 1 [Base.Pot;Base.PotForged;Base.Saucepan;Base.SaucepanCopper] mode:keep flags[IsEmpty],
+			item 1 tags[base:fork;base:mixingutensil;base:spoon] mode:keep flags[MayDegradeVeryLight],
+			item 2 [Base.Tomato] flags[ItemCount],
+			item 1 [Base.Basil;Base.BasilDried;Base.Seasoning_Basil;Base.Oregano;Base.OreganoDried;Base.Seasoning_Oregano;Base.Thyme;Base.ThymeDried;Base.Seasoning_Thyme;Base.Rosemary;Base.RosemaryDried;Base.Seasoning_Rosemary;Base.Parsley;Base.ParsleyDried;Base.Seasoning_Parsley;Base.Sage;Base.SageDried;Base.Seasoning_Sage;Base.Chives;Base.ChivesDried;Base.Seasoning_Chives;Base.Cilantro;Base.CilantroDried;Base.Seasoning_Cilantro;Base.MintHerb;Base.MintHerbDried],
+			item 1 [Base.Basil;Base.BasilDried;Base.Seasoning_Basil;Base.Oregano;Base.OreganoDried;Base.Seasoning_Oregano;Base.Thyme;Base.ThymeDried;Base.Seasoning_Thyme;Base.Rosemary;Base.RosemaryDried;Base.Seasoning_Rosemary;Base.Parsley;Base.ParsleyDried;Base.Seasoning_Parsley;Base.Sage;Base.SageDried;Base.Seasoning_Sage;Base.Chives;Base.ChivesDried;Base.Seasoning_Chives;Base.Cilantro;Base.CilantroDried;Base.Seasoning_Cilantro;Base.MintHerb;Base.MintHerbDried;Base.Garlic;Base.PowderedGarlic;Base.WildGarlic2;Base.WildGarlicDried],
+			item 1 [*],
+			-fluid 0.1 categories[Water] mode:mixture,
+		}
+		outputs
+		{
+			item 1 Base.Marinara,
+		}
+	}
+
+	craftRecipe CutChicken
+	{
+		OnCreate = RealWeightsNutrition.onCutPoultry,
+	}
+
+	craftRecipe CutTurkey
+	{
+		OnCreate = RealWeightsNutrition.onCutPoultry,
+	}
+
+	craftRecipe SliceFillet
+	{
+		OnCreate = RealWeightsNutrition.onCutFish,
+		OnTest = RealWeightsNutrition.canCutFish,
+	}
+
+	craftRecipe HalveFillet
+	{
+		OnCreate = RealWeightsNutrition.onHalveFillet,
+	}
+}

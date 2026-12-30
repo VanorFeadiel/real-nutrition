@@ -1,0 +1,99 @@
+# Foods of Isolated Isle (mod id = file name) and of Lost Province, by the same author: both maps come with exactly the same item files.
+# The format is explained in FORMAT.md. An estimate (E) can also point to a USDA entry: the closest food, not the same one.
+#@ module Base
+
+# --- berries: a handful, as the game's own berries
+Blackberry = Blackberries | ~^Blackberries, raw$ | 1 | U | 0.1
+Blueberry = Blueberries, as the game's | ~^Blueberries, raw$ | 1 | U | 0.1
+Raspberry = Raspberries | ~^Raspberries, raw$ | 1 | U | 0.1
+Cranberry = Cranberries | ~^Cranberries, raw$ | 1 | U | 0.1
+Blackcurrant = Black currants | ~^Currants, european black, raw$ | 1 | U | 0.1
+Redcurrant = Red currants | ~^Currants, red and white, raw$ | 1 | U | 0.1
+Gooseberry = Gooseberries | ~^Gooseberries, raw$ | 1 | U | 0.1
+Elderberry = Elderberries; still poisonous, as that mod has them | ~^Elderberries, raw$ | 1 | U | 0.1
+Cloudberry = Cloudberries | ~^Cloudberries, raw \(Alaska Native\)$ | 1 | U | 0.1
+Lingonberry = Lingonberries | ~^Cranberry, low bush or lingenberry, raw \(Alaska Native\)$ | 1 | U | 0.1
+Chokecherry = Chokecherries, stones left out | ~^Chokecherries, raw, pitted \(Northern Plains Indians\)$ | 0.7 | U | 0.1
+BlackHuckleberry = Like Alaska's huckleberries, another species | ~^Huckleberries, raw \(Alaska Native\)$ | 1 | E | 0.1
+ClammyGroundCherry = Like Cape gooseberries, another ground cherry | ~^Groundcherries, | 1 | E | 0.1
+Juneberry = Juneberries (saskatoons) | 85 18.5 0.5 1.3 | 1 | E | 0.1
+Crowberry = Crowberries, watery | 40 9 0.7 0.3 | 1 | E | 0.1
+Bearberry Bunchberry TwistedStalk = As the game's wild berries | 50 12 0.4 0.9 | 1 | E | 0.1
+Hawberry = As the game's wild berries, stones left out | 50 12 0.4 0.9 | 0.7 | E | 0.1
+Sumac = As the game's wild berries, mostly seeds and hairs | 50 12 0.4 0.9 | 0.3 | E | 0.1
+
+# --- whole fish. A caught fish gets the size of the catch; share eaten 0.4, as the game's own fish.
+AtlanticCod = Atlantic cod | ~^Fish, cod, Atlantic, raw$ | 0.4 | U | 0.4
+Haddock = Haddock | ~^Fish, haddock, raw$ | 0.4 | U | 0.4
+Pollack = Atlantic pollock | ~^Fish, pollock, Atlantic, raw$ | 0.4 | U | 0.4
+AtlanticHalibut = Halibut | ~^Fish, halibut, Atlantic and Pacific, raw$ | 0.4 | U | 0.4
+SummerFlounder WinterFlounder = Flounder | ~^Fish, flatfish \(flounder and sole species\), raw$ | 0.4 | U | 0.4
+AtlanticHerring = Atlantic herring | ~^Fish, herring, Atlantic, raw$ | 0.4 | U | 0.4
+AtlanticMackerel = Atlantic mackerel | ~^Fish, mackerel, Atlantic, raw$ | 0.4 | U | 0.4
+AtlanticSalmon = Atlantic salmon, wild; same share eaten as the game's salmon | ~^Fish, salmon, Atlantic, wild, raw$ | 0.6 | U | 0.4
+StripedBass2 = Striped bass | ~^Fish, bass, striped, raw$ | 0.4 | U | 0.4
+BrookTrout = Brook trout | ~^Fish, trout, brook, raw, New York State$ | 0.4 | U | 0.4
+BrownTrout = Trout, mixed species | ~^Fish, trout, mixed species, raw$ | 0.4 | U | 0.4
+WhitePerch = Perch, mixed species | ~^Fish, perch, mixed species, raw$ | 0.4 | U | 0.4
+BrownBullheadCatfish = Catfish, wild, as the game's | ~^Fish, catfish, channel, wild, raw$ | 0.4 | U | 0.4
+SpinyDogfish = Shark, mixed species | ~^Fish, shark, mixed species, raw$ | 0.4 | U | 0.4
+RainbowSmelt = Smelt, eaten nearly whole, as the game's bait fish | ~^Fish, smelt, rainbow, raw$ | 0.8 | U | 0.1
+AtlanticTomcod = Like Atlantic cod, its bigger relative | ~^Fish, cod, Atlantic, raw$ | 0.4 | E | 0.4
+Gaspereau = Gaspereau (alewife), leaner than herring | 125 0 5 19 | 0.4 | E | 0.4
+Lumpfish = Lumpfish, soft and fatty; a big head and a thick skin | 110 0 7 11 | 0.3 | E | 0.4
+
+# --- seaweed, fresh and wet: not the dried sheets the game has
+SugarKelp = Kelp | ~^Seaweed, kelp, raw$ | 1 | U | 0.2
+Kombu = Kelp | ~^Seaweed, kelp, raw$ | 1 | U | 0.1
+IrishMoss = Irish moss | ~^Seaweed, irishmoss, raw$ | 1 | U | 0.1
+Dulse = Like laver, another red seaweed | ~^Seaweed, laver, raw$ | 1 | E | 0.1
+Rockweed = Like kelp, another brown seaweed | ~^Seaweed, kelp, raw$ | 1 | E | 0.2
+Bladderwrack = Like kelp, another brown seaweed | ~^Seaweed, kelp, raw$ | 1 | E | 0.1
+SeaLettuce = Sea lettuce | 30 5 0.3 3 | 1 | E | 0.1
+SeaGrapes = Sea grapes, nearly all water | 10 1.5 0.1 0.6 | 1 | E | 0.1
+
+# --- shellfish, in the shell. Mussels, clams and periwinkles are a small handful, as the game's mussels; the others are one animal.
+# Weight, then what is left of it without the empty shell; the share eaten is of that. (The game takes the shell off by itself.)
+SoftShellClam = Two clams | ~^Mollusks, clam, mixed species, raw$ | 0.62 | U | 0.1 0.04
+Quahog = One quahog, a thick shell | ~^Mollusks, clam, mixed species, raw$ | 0.38 | U | 0.1 0.04
+BlueMussel = Four or five mussels, as much meat as the game's | ~^Mollusks, mussel, blue, raw$ | 0.5 | U | 0.1 0.05
+Oyster2 = One oyster, as much meat as the game's | ~^Mollusks, oyster, eastern, wild, raw$ | 0.5 | U | 0.1 0.02
+Scallop = One sea scallop; the round muscle is what is eaten | ~^Mollusks, scallop, mixed species, raw$ | 0.22 | U | 0.2 0.11
+Periwinkle = About twenty periwinkles, like other snails | ~^Mollusks, snail, raw$ | 0.42 | E | 0.1 0.06
+AtlanticLobster = One 1.25 lb lobster, as the game's | ~^Crustaceans, lobster, northern, raw$ | 0.25 | U | 0.6
+SnowCrab = One snow crab | ~^Crustaceans, crab, queen, raw$ | 0.25 | U | 0.6
+GreenCrab = One green crab, a small one; like blue crab | ~^Crustaceans, crab, blue, raw$ | 0.2 | E | 0.1
+LobsterMeat = Lobster meat | ~^Crustaceans, lobster, northern, raw$ | 1 | U | 0.1
+SnowCrabMeat = Snow crab meat | ~^Crustaceans, crab, queen, raw$ | 1 | U | 0.1
+GreenCrabMeat = Like blue crab | ~^Crustaceans, crab, blue, raw$ | 1 | E | 0.1
+# cooked: the same animal, so the same calories
+CookedSoftShellClam = The raw one, boiled | SoftShellClam 1 | 0.62 | R | 0.1 0.04
+CookedQuahog = The raw one, boiled | Quahog 1 | 0.38 | R | 0.1 0.04
+CookedBlueMussel = The raw one, boiled | BlueMussel 1 | 0.5 | R | 0.1 0.05
+CookedOyster = The raw one, boiled | Oyster2 1 | 0.5 | R | 0.1 0.02
+CookedScallop = The raw one, boiled | Scallop 1 | 0.22 | R | 0.2 0.11
+CookedPeriwinkle = The raw one, boiled | Periwinkle 1 | 0.42 | R | 0.1 0.06
+CookedLobster = The raw one, cooked | AtlanticLobster 1 | 0.25 | R | 0.6
+CookedSnowCrab = The raw one, cooked | SnowCrab 1 | 0.25 | R | 0.6
+CookedGreenCrab = The raw one, cooked | GreenCrab 1 | 0.2 | R | 0.1
+# empty shells: lighter than the animal they come from
+ClamShell = Empty shells | 0 0 0 0 | 1 | W | 0.06
+OysterShell = Empty shell | 0 0 0 0 | 1 | W | 0.08
+MusselShell = Empty shells | 0 0 0 0 | 1 | W | 0.05
+LobsterShell = Empty shell | 0 0 0 0 | 1 | W | 0.35
+CrabShell = Empty shell of a snow crab | 0 0 0 0 | 1 | W | 0.35
+
+# --- mushrooms: 0.2 kg, as the game's own. Poison stays as that mod has it.
+lp_CantharellusCibarius = Chanterelle | ~^Mushrooms, Chanterelle, raw$ | 0.97 | U | 0.2
+lp_GrifolaFondosa = Hen of the woods (maitake) | ~^Mushrooms, maitake, raw$ | 0.97 | U | 0.2
+lp_MorchellaElata = Morel | ~^Mushrooms, morel, raw$ | 0.97 | U | 0.2
+lp_AuriculariaAuricula = Wood ear | ~^Jew's ear, \(pepeao\), raw$ | 0.97 | U | 0.2
+lp_PleurotusLevis = Like oyster mushrooms, the same family | ~^Mushrooms, oyster, raw$ | 0.97 | E | 0.2
+lp_CraterellusCornucopioides = Black trumpet, like chanterelles | ~^Mushrooms, Chanterelle, raw$ | 0.97 | E | 0.2
+lp_LaetiporusSulphureus = Chicken of the woods, like hen of the woods | ~^Mushrooms, maitake, raw$ | 0.97 | E | 0.2
+lp_BoletusEdulis = Porcini | 33 4.5 0.5 3.7 | 0.97 | E | 0.2
+lp_{TremellaMesenterica,PhaeotremellaFoliacea,GuepiniaHelvelloides} = Jelly fungus, like wood ear | ~^Jew's ear, \(pepeao\), raw$ | 0.97 | E | 0.2
+lp_{AgaricusArvensis,AgaricusCampestris} = Field mushroom, close to the white mushroom | ~^Mushrooms, white, raw$ | 0.97 | E | 0.2
+lp_{CalvatiaGigantea,CoprinellusMicaceus,CoprinusComatus,GomphidiusGlutinosus,GomphidiusSubroseus,HericiumAmericanum,HericiumCoralloides,HericiumErinaceus,HydnumRepandum,HypomycesLactifluorum,LactariusDeliciosus,LycoperdonPerlatum,MacrolepiotaProcera,MarasmiusOreades,RussulaClaroflava,RussulaLutea,RussulaXerampelina,SuillusGrevillei} = Edible wild mushroom, as the game's | ~^Mushrooms, white, raw$ | 0.97 | E | 0.2
+lp_{AmanitaBisporigera,AmanitaBrunnescens,AmanitaMuscaria,AmanitaPhalloides,AmanitaVirosa,CantharellulaUmbonata,ChlorophyllumRhacodes,CollybiaNuda,ConocybeTenera,CoprinopsisAtramentaria,CortinariusEvernius,CortinariusMucosus,CrepidotusCesatii,CyptotramaChrysopepla,GalerinaMarginata,GenusGliophorus,HypholomaFasciculare,LaccariaLaccata,LacrymariaLacrymabunda,LactariusTabidus,LepiotaBrunneoincarnata,LepiotaClypeolaria,LycogalaEpidendrum,MycenaGalopus,OmphalotusIlludens,PanellusStipticus,PsilocybeSemilanceata,RussulaEmetica,SarcodonImbricatus,SclerodermaCitrinum,TricholomopsisDecora,TubariaFurfuracea} = Poisonous in that mod; calories as the game's wild mushrooms | ~^Mushrooms, white, raw$ | 0.97 | E | 0.2
+lp_{FomesExcavatus,FomitopsisBetulina,FomitopsisMounceae,GanodermaApplanatum,GanodermaTsugae,InonotusObliquus,IrpexLacteus,PhaeolusSchweinitzii,TrametesOchracea,TrametesVersicolor} = Hard as wood; hardly any of it can be eaten | ~^Mushrooms, white, raw$ | 0.1 | E | 0.2

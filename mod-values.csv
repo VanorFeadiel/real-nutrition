@@ -1,0 +1,714 @@
+﻿item_id,name,vanilla_weight_kg,new_weight_kg,weight_reason,edible_food_kg,vanilla_kcal,new_kcal,vanilla_carbs_g,new_carbs_g,vanilla_fat_g,new_fat_g,vanilla_protein_g,new_protein_g,reference,reference_source,usda_entry
+Acorn,Acorn,0.1,0.035,"small handful; one find gives 3 to 6 of these, so 105 to 210 g",0.0217,55,84.0,12,8.85,24,5.19,6,1.33,"Acorn, raw","usda, looked up","Nuts, acorns, raw"
+AligatorGar,Alligator Gar,0.4,0.4,unchanged,0.16,159,166,1,0.0,1,4.0,35,30.4,Gar,estimate,
+Allsorts,Licorice Allsorts,0.2,0.2,unchanged,0.2,16.6,730,4.33,170,0,6.0,0,4.0,Liquorice allsorts,estimate,
+AmericanLadyCaterpillar,Caterpillar,0.1,0.002,typical,0.002,27,2.3,3,0.08,20.24,0.12,27.55,0.22,Raw caterpillar,estimate,
+Animal_Brain,Animal Brain,0.1,0.1,unchanged,0.1,,143,,1.05,,10.3,,10.9,"Brain, raw","usda, looked up","Beef, variety meats and by-products, brain, raw"
+Animal_Brain_Small,Small Animal Brain,0.1,0.1,unchanged,0.1,,143,,1.05,,10.3,,10.9,"Brain, raw","usda, looked up","Beef, variety meats and by-products, brain, raw"
+Apple,Apple,0.2,0.2,typical,0.18,95,93.6,25.13,24.8,0.31,0.31,0.47,0.47,Apple,"usda, looked up","Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+Avocado,Avocado,0.3,0.2,typical,0.148,227,237,11.75,12.6,20.96,21.8,2.67,2.96,Avocado,"usda, looked up","Avocados, raw, all commercial varieties"
+BBQSauce,Barbecue Sauce,0.2,0.2,unchanged,0.2,980,344,252,81.5,0,1.26,0,1.64,Barbecue sauce,"usda, looked up","Sauce, barbecue"
+Bacon,Bacon,0.3,0.3,unchanged,0.3,160,1179,0,0.0,14,111,10,41.0,"Bacon, raw","usda, looked up","Pork, cured, bacon, unprepared"
+BaconBits,Bacon Bits,0.025,0.019,linked: 1/4 of a rasher,0.019,10,74.7,0,0.0,0.875,7.05,0.6125,2.6,"Bacon, raw","usda, looked up","Pork, cured, bacon, unprepared"
+BaconRashers,Bacon Strip,0.1,0.075,linked: 1/4 of the 0.3 kg bacon pack,0.075,40,295,0,0.0,3.5,27.8,2.5,10.2,"Bacon, raw","usda, looked up","Pork, cured, bacon, unprepared"
+BagelPlain,Bagel,0.1,0.1,unchanged,0.1,177,264,33,52.4,2.22,1.32,5.9,10.6,Bagel,"usda, looked up","Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)"
+BagelPoppy,Poppy Bagel,0.1,0.1,unchanged,0.1,177,264,33,52.4,2.22,1.32,5.9,10.6,Bagel,"usda, looked up","Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)"
+BagelSesame,Sesame Bagel,0.1,0.1,unchanged,0.1,177,264,33,52.4,2.22,1.32,5.9,10.6,Bagel,"usda, looked up","Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)"
+Baguette,Baguette,0.3,0.3,unchanged,0.3,532,816,99,156,6.66,7.26,17.7,32.2,French bread,"usda, looked up","Bread, french or vienna (includes sourdough)"
+BaguetteDough,Baguette,0.3,0.3,unchanged,0.3,532,735,99,138,6.66,9.0,17.7,24.0,Raw bread dough,estimate,
+BaguetteSandwich,Sandwich,0.2,0.2,unchanged,0.2,360,426,42,40.9,8.5,20.1,5.8,21.0,Meat and cheese sandwich,"usda, looked up","Fast foods, submarine sandwich, cold cut on white bread with lettuce and tomato"
+BaitFish,Little Bait Fish,0.1,0.1,unchanged,0.08,30,77.6,0,0.0,1.5,1.94,8.52,14.1,Small whole fish (smelt),"usda, looked up","Fish, smelt, rainbow, raw"
+BakingTray_Muffin,Plain Muffins,1.5,1.6,1 kg tray + 6 muffins of 0.1 kg,0.6,520,1980,50.45,279,52.61,65.8,54.53,66.6,sum of the ingredients of PrepareMuffins,recipe,
+BakingTray_Muffin_Recipe,Plain Muffins,1.5,1.6,1 kg tray + 6 muffins of 0.1 kg,0.6,520,1980,50.45,279,52.61,65.8,54.53,66.6,sum of the ingredients of PrepareMuffins,recipe,
+Baloney,Baloney,0.2,0.2,unchanged,0.2,200,616,2,11.0,6.35,49.2,22.65,30.4,"Bologna, beef and pork","usda, looked up","Bologna, beef and pork"
+BaloneySlice,Baloney Slices,0.04,0.033,linked: 1/6 of the 0.2 kg baloney,0.033,33,102,0.33,1.81,1.06,8.11,3.78,5.02,"Bologna, beef and pork","usda, looked up","Bologna, beef and pork"
+BalsamicVinegar,Balsamic Vinegar,0.2,0.2,unchanged,0.2,1250,176,300,34.0,0,0.0,0,0.98,Balsamic vinegar,"usda, looked up","Vinegar, balsamic"
+Banana,Banana,0.2,0.18,typical with skin,0.1152,105,103,26.95,26.3,0.39,0.38,1.29,1.26,Banana,"usda, looked up","Bananas, raw"
+BandedWoolyBearCaterpillar,Caterpillar,0.1,0.002,typical,0.002,27,2.3,3,0.08,20.24,0.12,27.55,0.22,Raw caterpillar,estimate,
+BarleySeed,Barley Seeds,0.02,0.02,unchanged,0.02,,70.8,,14.7,,0.46,,2.5,Barley grain,"usda, looked up","Barley, hulled"
+Basil,Basil,0.1,0.021,"looked up: 0.75 oz, the standard pack of fresh herbs",0.021,0.1,4.83,0,0.56,0,0.13,0,0.66,Fresh basil,"usda, looked up","Basil, fresh"
+BasilDried,Basil (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,6.99,0,1.43,0,0.12,0,0.69,Dried basil,"usda, looked up","Spices, basil, dried"
+BeanBowl,Bowl of Beans,1.5,1.5,unchanged,0.3,170,282,33,63.3,1,1.11,7,14.2,Canned baked beans (contents of one can),"usda, looked up","Beans, baked, canned, plain or vegetarian"
+BeautyBerry,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,23,50.0,5,12.0,0,0.4,4,0.9,Wild berries,estimate,
+Beef,Beef,0.5,0.5,unchanged,0.5,440,1245,0,0.0,18.7,92.8,62.62,95.7,"Beef roast, raw","usda, looked up","Beef, chuck, arm pot roast, separable lean and fat, trimmed to 1/8"" fat, choice, raw"
+BeefJerky,Beef Jerky,0.2,0.085,label 3 oz bag,0.085,410,348,11,9.35,26,21.8,33,28.2,Beef jerky,"usda, looked up","Snacks, beef jerky, chopped and formed"
+BeerBottle,Beer Bottle,0.4,0.2,"looked up: 12 oz longneck, 180 to 200 g",,,,,,,,,,,,
+BeerCan,Beer Can,0.3,0.015,"looked up: aluminium can, 14 to 17 g",,,,,,,,,,,,
+BeerCanEmpty,Beer Can,0.1,0.015,"looked up: aluminium can, 14 to 17 g",,,,,,,,,,,,
+BeerCanPack,Pack of Beer Cans,1.8,1.9,linked: 6 full cans of 0.315 kg and the ring,,,,,,,,,,,,
+BeerEmpty,Beer Bottle,0.1,0.2,"looked up: 12 oz longneck, 180 to 200 g",,,,,,,,,,,,
+BeerImported,Imported Beer,0.4,0.2,"looked up: 12 oz longneck, 180 to 200 g",,,,,,,,,,,,
+BeerPack,Pack of Beer Bottles,1.8,3.1,linked: 6 full bottles of 0.5 kg and the carrier,,,,,,,,,,,,
+BellPepper,Bell Pepper,0.2,0.15,typical,0.123,30,32.0,7,7.42,0,0.37,1,1.22,Bell pepper,"usda, looked up","Peppers, sweet, red, raw"
+BerryBlack,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,23,43.0,5,9.61,0,0.49,4,1.39,Blackberries,"usda, looked up","Blackberries, raw"
+BerryBlue,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,23,57.0,5,14.5,0,0.33,4,0.74,Blueberries,"usda, looked up","Blueberries, raw"
+BerryGeneric1,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,12,50.0,3,12.0,0,0.4,2,0.9,Wild berries,estimate,
+BerryGeneric2,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,23,50.0,5,12.0,0,0.4,4,0.9,Wild berries,estimate,
+BerryGeneric3,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,8,50.0,3,12.0,0,0.4,2,0.9,Wild berries,estimate,
+BerryGeneric4,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,23,50.0,5,12.0,0,0.4,4,0.9,Wild berries,estimate,
+BerryGeneric5,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,23,50.0,5,12.0,0,0.4,4,0.9,Wild berries,estimate,
+BerryPoisonIvy,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,23,50.0,5,12.0,0,0.4,4,0.9,Wild berries,estimate,
+Biscuit,Biscuit,0.1,0.06,typical 2.5 inch biscuit,0.06,160,212,22,26.8,8,9.78,1,4.2,Baked biscuit,"usda, looked up","Biscuits, plain or buttermilk, prepared from recipe"
+BlackCrappie,Black Crappie,0.4,0.4,unchanged,0.16,159,142,1,0.0,1,1.12,35,31.0,Sunfish,"usda, looked up","Fish, sunfish, pumpkin seed, raw"
+BlackSage,Black Sage,0.1,0.05,bunch,0.05,0.1,20.0,0,3.75,0,0.3,0,1.4,Fresh leaves / flowers,estimate,
+BlackSageDried,Black Sage (Dried),0.1,0.0075,linked: the 50 g fresh bunch after losing about 85% water,0.0075,0.1,21.8,0,4.5,0,0.3,0,1.05,Dried leaves / flowers,estimate,
+Blackbeans,Black Beans,0.1,0.1,unchanged,0.1,45,341,10.45,62.4,0.45,1.42,3.95,21.6,"Black beans, dry","usda, looked up","Beans, black, mature seeds, raw"
+BlueCatfish,Blue Catfish,0.4,0.4,unchanged,0.16,159,152,1,0.0,1,4.51,35,26.2,"Catfish, wild","usda, looked up","Fish, catfish, channel, wild, raw"
+Bluegill,Bluegill,0.4,0.4,unchanged,0.16,159,142,1,0.0,1,1.12,35,31.0,Sunfish,"usda, looked up","Fish, sunfish, pumpkin seed, raw"
+BottleCrafted,Bottle,0.1,0.5,estimate: 1 L glass bottle,,,,,,,,,,,,
+BouillonCube,Bouillon Cube,0.1,0.005,typical cube,0.005,16,8.5,2.3,0.81,0.5,0.2,0.6,0.87,Bouillon cube,"usda, looked up","Soup, beef broth, cubed, dry"
+Brandy,Brandy,0.5,0.6,estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g,,,,,,,,,,,,
+Bread,Bread,0.3,0.45,label 1 lb loaf,0.45,532,1197,99,222,6.66,15.0,17.7,39.8,White bread,"usda, looked up","Bread, white, commercially prepared (includes soft bread crumbs)"
+BreadDough,Bread,0.3,0.5,linked: raw dough for the 0.45 kg loaf,0.5,532,1225,99,230,6.66,15.0,17.7,40.0,Raw bread dough,estimate,
+BreadSlices,Bread Slices,0.1,0.15,"linked: 1/3 of the loaf, about 5 slices",0.15,177,399,33,74.1,2.22,5.0,5.9,13.3,White bread,"usda, looked up","Bread, white, commercially prepared (includes soft bread crumbs)"
+Broccoli,Broccoli,0.2,0.5,typical head with stalk,0.4,11,136,2,26.6,0.1,1.48,0.9,11.3,Broccoli,"usda, looked up","Broccoli, raw"
+BrusselSprouts,Brussels Sprouts,0.6,0.6,unchanged,0.54,119,232,20.45,48.3,0.85,1.62,7.95,18.3,Brussels sprouts,"usda, looked up","Brussels sprouts, raw"
+BucketOfSoup,Bucket of Soup,3,3,unchanged,2.0,202,780,25,158,4.5,7.2,14,22.8,Vegetable soup,"usda, looked up","Soup, chunky vegetable, canned, ready-to-serve"
+BucketOfStew,Bucket of Stew,3,3,unchanged,2.0,202,1980,25,157,4.5,111,14,88.2,Meat and vegetable stew,"usda, looked up","Beef stew, canned entree"
+BunsHamburger,Pack of Hamburger Buns,0.4,0.2,linked: pack of 4 buns,0.2,708,558,132,100,8.88,7.82,23.6,19.5,Hamburger / hot dog bun,"usda, looked up","Rolls, hamburger or hotdog, plain"
+BunsHamburger_single,Hamburger Bun,0.1,0.05,typical bun,0.05,177,140,33,25.1,2.22,1.96,5.9,4.88,Hamburger / hot dog bun,"usda, looked up","Rolls, hamburger or hotdog, plain"
+BunsHotdog,Pack of Hotdog Buns,0.3,0.2,linked: pack of 4 buns,0.2,532,558,99,100,6.66,7.82,17.7,19.5,Hamburger / hot dog bun,"usda, looked up","Rolls, hamburger or hotdog, plain"
+BunsHotdog_single,Hotdog Bun,0.1,0.05,typical bun,0.05,177,140,33,25.1,2.22,1.96,5.9,4.88,Hamburger / hot dog bun,"usda, looked up","Rolls, hamburger or hotdog, plain"
+Burger,Burger,0.3,0.3,unchanged,0.3,440,789,0,88.7,37,30.5,25,39.9,Hamburger,"usda, looked up","Fast foods, hamburger; single, regular patty; with condiments"
+BurgerRecipe,Burger,0.3,0.3,unchanged,0.3,440,789,30.5,88.7,37,30.5,25,39.9,Hamburger,"usda, looked up","Fast foods, hamburger; single, regular patty; with condiments"
+Burrito,Burrito,0.3,0.3,unchanged,0.3,500,573,100,58.6,34,22.4,37,34.6,Bean and meat burrito,"usda, looked up","Fast foods, burrito, with beans and beef"
+BurritoRecipe,Burrito,0.1,0.1,unchanged,0.1,40,191,0,19.5,2,7.47,2,11.5,Bean and meat burrito,"usda, looked up","Fast foods, burrito, with beans and beef"
+Butter,Butter,0.3,0.3,unchanged,0.3,3200,2151,0,0.18,352,243,0,2.55,"Butter, salted","usda, looked up","Butter, salted"
+Cabbage,Cabbage,0.2,0.9,typical medium head,0.72,180,180,41,41.8,0.7,0.72,9,9.22,Cabbage,"usda, looked up","Cabbage, raw"
+CabbageRoll,Cabbage Roll,0.3,0.3,unchanged,0.3,110,294,7,29.8,7,13.2,5,13.9,sum of the ingredients of MakeCabbageRolls,recipe,
+CakeBatter,Cake Batter,0.3,0.95,"recipe: 267 g flour, 182 g sugar, 100 g fat, 2 eggs and 250 ml of milk",0.95,800,2699,50,398,48,102,8,49.8,sum of the ingredients of MakeCakeBatter,recipe,
+CakeBlackForest,Black Forest Cake Slice,0.2,0.12,typical slice,0.12,90,317,4,45.6,12,15.0,10,2.88,Black Forest cake,"usda, looked up","Cake, cherry fudge with chocolate frosting"
+CakeCarrot,Carrot Cake Slice,0.2,0.12,typical slice,0.12,70,490,4,56.4,12,27.6,10,5.16,"Carrot cake, frosted",estimate,
+CakeCheeseCake,Cheese Cake Slice,0.2,0.12,typical slice,0.12,80,385,4,30.6,12,27.0,10,6.6,Cheesecake,"usda, looked up","Cake, cheesecake, commercially prepared"
+CakeChocolate,Chocolate Cake Slice,0.2,0.12,typical slice,0.12,90,467,4,63.4,12,24.1,10,4.18,"Chocolate cake, frosted","usda, looked up","Cake, chocolate, commercially prepared with chocolate frosting, in-store bakery"
+CakePrep,Cake Preparation,0.5,1.95,1 kg pan + 0.95 kg batter,0.95,800,2699,50,398,48,102,8,49.8,sum of the ingredients of MakeCakeBatter,recipe,
+CakeRaw,Cake,0.5,1.95,1 kg pan + 0.95 kg batter,0.95,560,2699,9,398,53,102,10,49.8,sum of the ingredients of MakeCakeBatter,recipe,
+CakeRedVelvet,Red Velvet Cake Slice,0.2,0.12,typical slice,0.12,80,444,4,58.8,12,21.6,10,4.8,Red velvet cake,estimate,
+CakeSlice,Cake Slice,0.2,0.18,1/5 of a home-made cake,0.18,70,704,1,101,5,32.2,5,5.38,"Yellow cake, frosted","usda, looked up","Cake, yellow, commercially prepared, with vanilla frosting"
+CakeStrawberryShortcake,Strawberry Cake Slice,0.2,0.12,typical slice,0.12,75,348,4,50.4,12,14.4,10,4.8,Strawberry shortcake,estimate,
+CandiedApple,Candied Apple,0.2,0.2,typical medium apple plus sugar shell,0.19,250,256,36,57.0,9,3.8,6,1.52,Candied apple,estimate,
+CandyCaramels,Caramel Candies,0.1,0.048,label 1.7 oz bag,0.048,170,183,28,37.0,5,3.89,1,2.21,Caramels,"usda, looked up","Candies, caramels"
+CandyCorn,Candy Corn,0.2,0.12,looked up: 4.2 oz bag,0.12,32,444,14,110,0,0.0,0,0.0,Candy corn / fruit slices,estimate,
+CandyFruitSlices,Candied Fruit Slices,0.1,0.1,unchanged,0.1,40,370,10,92.0,0.5,0.0,0,0.0,Candy corn / fruit slices,estimate,
+CandyGummyfish,Gummy Fish Candy,0.1,0.088,looked up: 3.1 oz box,0.088,110,348,27,87.0,0,0.0,0,0.0,Gumdrops / jelly candy,"usda, looked up","Candies, gumdrops, starch jelly pieces"
+CandyMolasses,Halloween Candy,0.1,0.056,typical: 8 wrapped pieces of 7 g,0.056,160,222,33,51.3,3.5,1.86,0.1,0.02,Taffy / molasses candy,"usda, looked up","Candies, taffy, prepared-from-recipe"
+CandyNovapops,Novapops Candy,0.1,0.032,looked up: 1.14 oz roll of hard candy,0.032,120,126,24,31.4,2.5,0.06,0,0.0,Hard candy,"usda, looked up","Candies, hard"
+CandyPackage,Candy Package,0.6,0.1,linked: opens into 5 lollipops and 5 mints,0.1,500,394,125,98.0,2.5,0.2,0,0.0,"Hard candy (5 lollipops, 5 mints)","usda, looked up","Candies, hard"
+Candycane,Candy Cane,0.2,0.015,typical standard cane,0.015,16.6,59.1,4.33,14.7,0,0.03,0,0.0,Hard candy,"usda, looked up","Candies, hard"
+CannedBellPepper,Jar of Bell Peppers,0.8,0.8,unchanged,0.36,180,72.0,42,16.7,0,0.61,6,3.1,"Peppers, 60% of jar contents","usda, looked up","Peppers, sweet, green, raw"
+CannedBellPepper_Open,Jar of Bell Peppers (Open),0.8,0.8,unchanged,0.36,180,72.0,42,16.7,0,0.61,6,3.1,"Peppers, 60% of jar contents","usda, looked up","Peppers, sweet, green, raw"
+CannedBolognese,Canned Spaghetti Bolognese,0.8,0.35,0.3 kg of food or water and the tin,0.3,540,300,68,34.3,22,12.3,18,13.1,Canned spaghetti in meat sauce,"usda, looked up","Spaghetti, with meatballs in tomato sauce, canned"
+CannedBologneseOpen,Canned Spaghetti Bolognese (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,540,300,68,34.3,22,12.3,18,13.1,Canned spaghetti in meat sauce,"usda, looked up","Spaghetti, with meatballs in tomato sauce, canned"
+CannedBolognese_Box,Box of Canned Spaghetti Bolognese,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedBroccoli,Jar of Broccoli,0.8,0.8,unchanged,0.36,55,122,10,23.9,0.5,1.33,4.5,10.2,"Broccoli, 60% of jar contents","usda, looked up","Broccoli, raw"
+CannedBroccoli_Open,Jar of Broccoli (Open),0.8,0.8,unchanged,0.36,55,122,10,23.9,0.5,1.33,4.5,10.2,"Broccoli, 60% of jar contents","usda, looked up","Broccoli, raw"
+CannedCabbage,Jar of Cabbage,0.8,0.8,unchanged,0.36,360,90.0,82,20.9,1.4,0.36,18,4.61,"Cabbage, 60% of jar contents","usda, looked up","Cabbage, raw"
+CannedCabbage_Open,Jar of Cabbage (Open),0.8,0.8,unchanged,0.36,360,90.0,82,20.9,1.4,0.36,18,4.61,"Cabbage, 60% of jar contents","usda, looked up","Cabbage, raw"
+CannedCarrots,Jar of Carrots,0.8,0.8,unchanged,0.36,125,148,30,34.5,0.75,0.86,3,3.35,"Carrots, 60% of jar contents","usda, looked up","Carrots, raw"
+CannedCarrots2,Canned Carrots,0.8,0.35,0.3 kg of food or water and the tin,0.3,10.5,69.0,28,16.1,0,0.42,0,1.74,Canned carrots,"usda, looked up","Carrots, canned, regular pack, solids and liquids"
+CannedCarrotsOpen,Canned Carrots (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,10.5,69.0,28,16.1,0,0.42,0,1.74,Canned carrots,"usda, looked up","Carrots, canned, regular pack, solids and liquids"
+CannedCarrots_Box,Box of Canned Carrots,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedCarrots_Open,Jar of Carrots (Open),0.8,0.8,unchanged,0.36,125,148,30,34.5,0.75,0.86,3,3.35,"Carrots, 60% of jar contents","usda, looked up","Carrots, raw"
+CannedChili,Canned Chili,0.8,0.35,0.3 kg of food or water and the tin,0.3,260,309,33,39.6,7,11.3,16,18.4,Canned chili with beans,"usda, looked up","Chili with beans, canned"
+CannedChiliOpen,Canned Chili (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,260,309,33,39.6,7,11.3,16,18.4,Canned chili with beans,"usda, looked up","Chili with beans, canned"
+CannedChili_Box,Box of Canned Chili,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedCorn,Canned Corn,0.8,0.35,0.3 kg of food or water and the tin,0.3,315,192,70,46.2,1.75,1.5,7,5.85,Canned corn,"usda, looked up","Corn, sweet, white, canned, whole kernel, regular pack, solids and liquids"
+CannedCornOpen,Canned Corn (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,315,192,70,46.2,1.75,1.5,7,5.85,Canned corn,"usda, looked up","Corn, sweet, white, canned, whole kernel, regular pack, solids and liquids"
+CannedCorn_Box,Box of Canned Corn,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedCornedBeef,Canned Corned Beef,0.8,0.35,0.3 kg of food or water and the tin,0.3,720,750,0,0.0,48,44.8,78,81.3,Canned corned beef,"usda, looked up","Beef, cured, corned beef, canned"
+CannedCornedBeefOpen,Canned Corned Beef (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,720,750,0,0.0,48,44.8,78,81.3,Canned corned beef,"usda, looked up","Beef, cured, corned beef, canned"
+CannedCornedBeef_Box,Box of Canned Corned Beef,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedEggplant,Jar of Eggplants,0.8,0.8,unchanged,0.36,342,90.0,81,21.2,2.4,0.65,13.5,3.53,"Eggplant, 60% of jar contents","usda, looked up","Eggplant, raw"
+CannedEggplant_Open,Jar of Eggplants (Open),0.8,0.8,unchanged,0.36,342,90.0,81,21.2,2.4,0.65,13.5,3.53,"Eggplant, 60% of jar contents","usda, looked up","Eggplant, raw"
+CannedFruitBeverage,Canned Fruit Beverage,0.8,0.35,0.3 kg of food or water and the tin,0.3,250,144,0,35.9,24,0.0,10,0.0,Fruit drink,"usda, looked up","Beverages, fruit punch drink, without added nutrients, canned"
+CannedFruitBeverageOpen,Canned Fruit Beverage (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,250,144,0,35.9,24,0.0,10,0.0,Fruit drink,"usda, looked up","Beverages, fruit punch drink, without added nutrients, canned"
+CannedFruitBeverage_Box,Box of Canned Fruit Beverage,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedFruitCocktail,Canned Fruit Cocktail,0.8,0.35,0.3 kg of food or water and the tin,0.3,250,219,0,56.7,24,0.21,10,1.17,"Fruit cocktail, heavy syrup","usda, looked up","Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, heavy syrup, solids and liquids"
+CannedFruitCocktailOpen,Canned Fruit Cocktail (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,250,219,0,56.7,24,0.21,10,1.17,"Fruit cocktail, heavy syrup","usda, looked up","Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, heavy syrup, solids and liquids"
+CannedFruitCocktail_Box,Box of Canned Fruit Cocktail,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedLeek,Jar of Leeks,0.8,0.8,unchanged,0.36,216,220,560,50.9,1.2,1.08,15.2,5.4,"Leeks, 60% of jar contents","usda, looked up","Leeks, (bulb and lower leaf-portion), raw"
+CannedLeek_Open,Jar of Leeks (Open),0.8,0.8,unchanged,0.36,216,220,560,50.9,1.2,1.08,15.2,5.4,"Leeks, 60% of jar contents","usda, looked up","Leeks, (bulb and lower leaf-portion), raw"
+CannedMilk,Canned Evaporated Milk,0.8,0.35,0.3 kg of food or water and the tin,0.3,472,402,23.6,30.0,23.6,22.7,23.6,20.4,Evaporated milk,"usda, looked up","Milk, canned, evaporated, with added vitamin D and without added vitamin A"
+CannedMilkOpen,Canned Evaporated Milk (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,472,402,23.6,30.0,23.6,22.7,23.6,20.4,Evaporated milk,"usda, looked up","Milk, canned, evaporated, with added vitamin D and without added vitamin A"
+CannedMilk_Box,Box of Canned Evaporated Milk,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedMushroomSoup,Canned Mushroom Soup,0.8,0.35,0.3 kg of food or water and the tin,0.3,160,237,19,20.4,8,15.9,3,4.05,"Cream of mushroom soup, condensed","usda, looked up","Soup, cream of mushroom, canned, condensed"
+CannedMushroomSoupOpen,Canned Mushroom Soup (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,160,237,19,20.4,8,15.9,3,4.05,"Cream of mushroom soup, condensed","usda, looked up","Soup, cream of mushroom, canned, condensed"
+CannedMushroomSoup_Box,Box of Canned Mushroom Soup,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedPeaches,Canned Peaches,0.8,0.35,0.3 kg of food or water and the tin,0.3,250,222,0,59.7,24,0.3,10,1.35,"Peaches, heavy syrup","usda, looked up","Peaches, canned, heavy syrup pack, solids and liquids"
+CannedPeachesOpen,Canned Peaches (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,250,222,0,59.7,24,0.3,10,1.35,"Peaches, heavy syrup","usda, looked up","Peaches, canned, heavy syrup pack, solids and liquids"
+CannedPeaches_Box,Box of Canned Peaches,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedPeas,Canned Peas,0.8,0.35,0.3 kg of food or water and the tin,0.3,280,174,52.5,31.8,0,1.44,14,9.03,Canned peas,"usda, looked up","Peas, green, canned, regular pack, solids and liquids"
+CannedPeasOpen,Canned Peas (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,280,174,52.5,31.8,0,1.44,14,9.03,Canned peas,"usda, looked up","Peas, green, canned, regular pack, solids and liquids"
+CannedPeas_Box,Box of Canned Peas,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedPineapple,Canned Pineapple,0.8,0.35,0.3 kg of food or water and the tin,0.3,250,234,0,60.6,24,0.33,10,1.05,"Pineapple, heavy syrup","usda, looked up","Pineapple, canned, heavy syrup pack, solids and liquids"
+CannedPineappleOpen,Canned Pineapple (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,250,234,0,60.6,24,0.33,10,1.05,"Pineapple, heavy syrup","usda, looked up","Pineapple, canned, heavy syrup pack, solids and liquids"
+CannedPineapple_Box,Box of Canned Pineapple,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedPotato,Jar of Potatoes,0.8,0.8,unchanged,0.36,210,277,45,63.0,0.45,0.32,9,7.38,"Potatoes, 60% of jar contents","usda, looked up","Potatoes, flesh and skin, raw"
+CannedPotato2,Canned Potato,0.8,0.35,0.3 kg of food or water and the tin,0.3,175,132,35,29.7,0,0.33,2.5,3.6,Canned potatoes,"usda, looked up","Potatoes, canned, solids and liquids"
+CannedPotatoOpen,Canned Potato (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,175,132,35,29.7,0,0.33,2.5,3.6,Canned potatoes,"usda, looked up","Potatoes, canned, solids and liquids"
+CannedPotato_Box,Box of Canned Potato,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedPotato_Open,Jar of Potatoes (Open),0.8,0.8,unchanged,0.36,210,277,45,63.0,0.45,0.32,9,7.38,"Potatoes, 60% of jar contents","usda, looked up","Potatoes, flesh and skin, raw"
+CannedRedRadish,Jar of Radishes,0.8,0.8,unchanged,0.36,15,57.6,2.25,12.2,0,0.36,0,2.45,"Radishes, 60% of jar contents","usda, looked up","Radishes, raw"
+CannedRedRadish_Open,Jar of Radishes (Open),0.8,0.8,unchanged,0.36,15,57.6,2.25,12.2,0,0.36,0,2.45,"Radishes, 60% of jar contents","usda, looked up","Radishes, raw"
+CannedRoe,Jar of Fish Roe,0.8,0.8,unchanged,0.1,56,143,14,1.5,0.8,6.42,5.2,22.3,Fish roe (0.1 kg per recipe),"usda, looked up","Fish, roe, mixed species, raw"
+CannedRoe_Open,Opened Jar of Fish Roe,0.8,0.8,unchanged,0.1,150,143,0,1.5,11,6.42,14,22.3,Fish roe (0.1 kg per recipe),"usda, looked up","Fish, roe, mixed species, raw"
+CannedSardines,Canned Sardines,0.3,0.15,0.1 kg of food and the tin,0.1,150,208,0,0.0,11,11.4,14,24.6,"Sardines in oil, drained","usda, looked up","Fish, sardine, Atlantic, canned in oil, drained solids with bone"
+CannedSardinesOpen,Canned Sardines (Open),0.3,0.15,0.1 kg of food and the tin,0.1,150,208,0,0.0,11,11.4,14,24.6,"Sardines in oil, drained","usda, looked up","Fish, sardine, Atlantic, canned in oil, drained solids with bone"
+CannedSardines_Box,Box of Canned Sardines,1.5,1.1,linked: 6 tins of 0.15 kg and the box,,,,,,,,,,,,
+CannedTomato,Jar of Tomatoes,0.8,0.8,unchanged,0.36,56,64.8,14,14.0,0.8,0.72,5.2,3.17,"Tomatoes, 60% of jar contents","usda, looked up","Tomatoes, red, ripe, raw, year round average"
+CannedTomato2,Canned Tomato,0.8,0.35,0.3 kg of food or water and the tin,0.3,90,48.0,18,10.4,0,0.75,3,2.37,Canned tomatoes,"usda, looked up","Tomatoes, red, ripe, canned, packed in tomato juice"
+CannedTomatoOpen,Canned Tomato (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,90,48.0,18,10.4,0,0.75,3,2.37,Canned tomatoes,"usda, looked up","Tomatoes, red, ripe, canned, packed in tomato juice"
+CannedTomato_Box,Box of Canned Tomato,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+CannedTomato_Open,Jar of Tomatoes (Open),0.8,0.8,unchanged,0.36,56,64.8,14,14.0,0.8,0.72,5.2,3.17,"Tomatoes, 60% of jar contents","usda, looked up","Tomatoes, red, ripe, raw, year round average"
+Capers,Capers,0.1,0.1,label 3.5 oz jar,0.1,10,23.0,2,4.89,0,0.86,1,2.36,Capers,"usda, looked up","Capers, canned"
+Carrots,Carrots,0.2,0.2,unchanged,0.178,25,73.0,6,17.1,0.15,0.43,0.6,1.66,Carrots,"usda, looked up","Carrots, raw"
+CatTreats,Cat Treats,0.1,0.1,unchanged,0.1,70,340,12,45.0,6,9.0,1,30.0,Dry cat treats,estimate,
+Cauliflower,Cauliflower,0.2,0.7,typical medium head with leaves,0.56,24,140,3,27.8,0,1.57,4,10.8,Cauliflower,"usda, looked up","Cauliflower, raw"
+Caviar,Tin of Caviar,0.2,0.057,looked up: 2 oz tin,0.057,150,150,0,2.28,11,10.2,14,14.0,Caviar,"usda, looked up","Fish, caviar, black and red, granular"
+Centipede,Centipede,0.1,0.002,typical,0.002,60,2.7,3.5,0.08,6.5,0.13,15.21,0.32,Raw arthropod (general figure),estimate,
+Centipede2,Centipede,0.1,0.002,typical,0.002,60,2.7,3.5,0.08,6.5,0.13,15.21,0.32,Raw arthropod (general figure),estimate,
+Cereal,Cereal,0.2,0.34,label 12 oz box,0.34,2360,1306,572,299,26,3.09,52,20.1,Corn-flake type cereal,"usda, looked up","Cereals ready-to-eat, RALSTON Corn Flakes"
+CerealBowl,Bowl of Cereal,0.8,0.8,unchanged,0.3425,295,338,71.5,48.6,3.25,10.5,6.5,12.2,"37.5 g corn flakes + 0.3 L milk (recipe, both from USDA)",estimate,
+Chamomile,Chamomile,0.1,0.021,"typical small bunch, as the fresh herbs",0.021,0.1,8.4,0,1.57,0,0.13,0,0.59,Fresh leaves / flowers,estimate,
+ChamomileDried,Chamomile (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,8.7,0,1.8,0,0.12,0,0.42,Dried leaves / flowers,estimate,
+ChannelCatfish,Channel Catfish,0.4,0.4,unchanged,0.16,159,152,1,0.0,1,4.51,35,26.2,"Catfish, wild","usda, looked up","Fish, catfish, channel, wild, raw"
+Cheese,Cheese,0.2,0.2,unchanged,0.2,113,806,0.87,6.74,9.33,66.6,6.4,45.7,Cheddar,"usda, looked up","Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
+Cherry,Cherry,0.1,0.1,handful,0.09,5,56.7,1.31,14.4,0,0.18,0.09,0.95,Cherry,"usda, looked up","Cherries, sweet, raw"
+Chicken,Chicken Leg,0.3,0.35,typical whole leg,0.2555,230,547,0,0.43,9,40.8,38,41.8,"Chicken leg with skin, raw","usda, looked up","Chicken, broilers or fryers, leg, meat and skin, raw"
+ChickenFillet,Chicken Fillet,0.3,0.2,"typical, one raw breast",0.2,230,240,0,0.0,9,5.24,38,45.0,"Chicken breast, raw","usda, looked up","Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw"
+ChickenFoot,Chicken Foot,0.1,0.035,typical,0.0245,70,52.7,17,0.05,14,3.58,16,4.75,Chicken feet,"usda, looked up","Chicken, feet, boiled"
+ChickenFried,Fried Chicken,0.1,0.1,unchanged,0.075,260,201,17,6.21,14,11.9,16,16.5,"Fried chicken, battered","usda, looked up","Chicken, broilers or fryers, drumstick, meat and skin, cooked, fried, batter"
+ChickenNuggets,Chicken Nuggets,0.2,0.2,unchanged,0.2,230,536,10.2,32.2,8.1,34.6,26.441,24.0,Chicken nuggets,"usda, looked up","Chicken, nuggets, dark and white meat, precooked, frozen, not reheated"
+ChickenWhole,Chicken (Whole),1.2,1.5,typical raw bird,1.02,1495,2193,0,0.0,41,154,99.8,190,"Whole chicken with skin, raw","usda, looked up","Chicken, broilers or fryers, meat and skin, raw"
+ChickenWings,Chicken Wing,0.3,0.1,"typical, one raw wing",0.054,190,103,0,0.0,6,6.94,22,9.46,"Chicken wing with skin, raw","usda, looked up","Chicken, broilers or fryers, wing, meat and skin, raw"
+Chives,Chives,0.1,0.021,"looked up: 0.75 oz, the standard pack of fresh herbs",0.021,0.1,6.3,0,0.91,0,0.15,0,0.69,Fresh chives,"usda, looked up","Chives, raw"
+ChivesDried,Chives (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,9.33,0,1.93,0,0.11,0,0.64,Dried chives,"usda, looked up","Chives, freeze-dried"
+ChocoCakes,Choco Cakes,0.2,0.08,label twin pack,0.08,200,319,30,48.2,8,12.7,1.8,2.9,Cream-filled chocolate snack cake,"usda, looked up","Cake, snack cakes, creme-filled, chocolate with frosting"
+Chocolate,Milk Chocolate Bar,0.2,0.044,label 1.55 oz milk chocolate bar,0.044,850,235,110,26.1,66,13.1,10,3.37,Milk chocolate,"usda, looked up","Candies, milk chocolate"
+ChocolateChips,Chocolate Chips,0.1,0.1,unchanged,0.1,50,480,17,63.9,8,30.0,1,4.2,Semisweet chocolate chips,"usda, looked up","Candies, semisweet chocolate"
+ChocolateCoveredCoffeeBeans,Chocolate-Covered Coffee Beans,0.1,0.043,label 1.5 oz bag,0.043,40,232,10,25.8,0.5,12.9,0,3.22,Chocolate-covered coffee beans,"usda, looked up","Candies, dark chocolate coated coffee beans"
+Chocolate_Butterchunkers,Butterchunkers Bar,0.2,0.054,label 1.9 oz bar,0.054,230,248,29,39.4,12,10.2,2,2.92,Butterfinger-type bar,"usda, looked up","Candies, NESTLE, BUTTERFINGER Bar"
+Chocolate_Candy,Chocolate Candy,0.1,0.048,label 1.69 oz bag,0.048,110,236,27,34.2,0,10.1,0,2.08,Candy-coated chocolate,"usda, looked up","Candies, MARS SNACKFOOD US, M&M's Milk Chocolate Candies"
+Chocolate_Crackle,Crackle Bar,0.2,0.044,label 1.55 oz bar,0.044,230,230,29,28.3,12,11.7,2,2.91,Crisped-rice chocolate bar,"usda, looked up","Candies, KRACKEL Chocolate Bar"
+Chocolate_Deux,Deux Bar,0.2,0.051,"label 1.79 oz, two fingers",0.051,250,256,34,33.0,12,12.7,2,2.5,Twix-type bar,"usda, looked up","Candies, MARS SNACKFOOD US, TWIX Caramel Cookie Bars"
+Chocolate_GalacticDairy,Galactic Dairy Bar,0.2,0.052,label 1.84 oz bar,0.052,190,237,30,37.0,8,8.96,2,2.09,Milky Way-type bar,"usda, looked up","Candies, MARS SNACKFOOD US, MILKY WAY Bar"
+Chocolate_HeartBox,Box of Chocolates,0.5,0.5,unchanged,0.5,1700,2400,220,310,130,120,20,20.0,Boxed chocolates,estimate,
+Chocolate_RoysPBPucks,Roy's Peanut Butter Pucks,0.2,0.042,"label 1.5 oz, two cups",0.042,230,216,26,23.3,13,12.8,5,4.3,Peanut butter cups,"usda, looked up","Candies, REESE'S Peanut Butter Cups"
+Chocolate_Smirkers,Smirkers Bar,0.2,0.053,label 1.86 oz bar,0.053,280,260,35,32.6,14,12.6,4,3.99,Snickers-type bar,"usda, looked up","Candies, MARS SNACKFOOD US, SNICKERS Bar"
+Chocolate_SnikSnak,SnikSnak Bar,0.2,0.042,label 1.5 oz bar,0.042,230,218,29,27.1,12,10.9,3,2.73,Kit Kat-type bar,"usda, looked up","Candies, KIT KAT Wafer Bar"
+Cider,Cider,1,0.55,"estimate: 1 L bottle, as wine",,,,,,,,,,,,
+Cilantro,Cilantro,0.1,0.021,"looked up: 0.75 oz, the standard pack of fresh herbs",0.021,0.1,4.83,0,0.77,0,0.11,0,0.45,Fresh cilantro,"usda, looked up","Coriander (cilantro) leaves, raw"
+CilantroDried,Cilantro (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,8.37,0,1.56,0,0.14,0,0.66,Dried cilantro,"usda, looked up","Spices, coriander leaf, dried"
+CilantroSeed,Cilantro Seeds,0.02,0.02,unchanged,0.02,0.1,59.6,0,11.0,0,3.56,0,2.48,Coriander seed,"usda, looked up","Spices, coriander seed"
+Cinnamon,Cinnamon,0.1,0.067,looked up: 2.37 oz jar,0.067,1,165,0,54.0,0,0.83,0,2.67,Ground cinnamon,"usda, looked up","Spices, cinnamon, ground"
+CinnamonRoll,Cinnamon Roll,0.1,0.08,typical,0.08,350,298,50,40.7,24,13.1,4,4.96,Cinnamon roll,"usda, looked up","Sweet rolls, cinnamon, commercially prepared with raisins"
+Cockroach,Cockroach,0.1,0.002,typical,0.002,30,2.7,1.27,0.08,3.9,0.13,7.41,0.32,Raw arthropod (general figure),estimate,
+CocoaPowder,Cocoa Powder,1,0.227,label 8 oz tin,0.227,60,518,8,131,5,31.1,2,44.5,Cocoa powder,"usda, looked up","Cocoa, dry powder, unsweetened"
+Coffee2,Coffee,1,0.2,label 7 oz jar of instant coffee,0.2,2,706,0,151,0,1.0,1,24.4,Instant coffee powder,"usda, looked up","Beverages, coffee, instant, regular, powder"
+CoffeeLiquer,Coffee Liqueur,1,0.6,estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g,,,,,,,,,,,,
+Comfrey,Comfrey,0.1,0.05,bunch,0.05,,20.0,,3.75,,0.3,,1.4,Fresh leaves / flowers,estimate,
+ComfreyDried,Comfrey (Dried),0.1,0.0075,linked: the 50 g fresh bunch after losing about 85% water,0.0075,,21.8,,4.5,,0.3,,1.05,Dried leaves / flowers,estimate,
+CommonMallow,Common Mallow,0.1,0.05,bunch,0.05,0.1,20.0,0,3.75,0,0.3,0,1.4,Fresh leaves / flowers,estimate,
+CommonMallowDried,Common Mallow (Dried),0.1,0.0075,linked: the 50 g fresh bunch after losing about 85% water,0.0075,0.1,21.8,0,4.5,0,0.3,0,1.05,Dried leaves / flowers,estimate,
+Cone,Cone,0.1,0.01,typical sugar cone,0.01,15,41.7,10,7.9,5,0.69,2,0.81,Wafer cone,"usda, looked up","Ice cream cones, cake or wafer-type"
+ConeIcecream,Ice Cream Cone,0.2,0.1,typical: one scoop and cone,0.1,470,225,120,28.0,44,11.0,20,4.0,Ice cream in a cone,estimate,
+ConeIcecreamMelted,Ice Cream Cone (Melted),0.2,0.1,typical: one scoop and cone,0.1,470,225,120,28.0,44,11.0,20,4.0,Ice cream in a cone,estimate,
+ConeIcecreamToppings,Ice Cream Cone,0.2,0.12,"typical: one scoop, cone and toppings",0.12,470,270,120,33.6,44,13.2,20,4.8,Ice cream in a cone,estimate,
+CookieChocolateChip,Chocolate Chip Cookie,0.1,0.06,"1/6 of a tray, from the recipe's ingredients",0.06,160,245,22,36.1,8,10.2,1,4.67,sum of the ingredients of MakeChocolateChipCookieDough,recipe,
+CookieChocolateChipDough,Baking Tray with Chocolate Chip Cookies,1.9,1.36,linked: 1 kg tray + raw dough for 6 cookies,0.36,960,1467,132,217,48,61.3,1,28.0,sum of the ingredients of MakeChocolateChipCookieDough,recipe,
+CookieJelly,Raspberry Shortbread Cookie,0.1,0.04,typical large bakery cookie,0.04,160,160,22,26.4,8,5.3,1,1.74,Jam shortbread cookie,"usda, looked up","Archway Home Style Cookies, Raspberry Filled"
+CookiesChocolate,Chocolate Cookie,0.1,0.05,"1/6 of a tray, from the recipe's ingredients",0.05,170,193,25,32.8,9,6.94,2,6.44,sum of the ingredients of MakeChocolateCookieDough,recipe,
+CookiesChocolateDough,Baking Tray with Chocolate Cookies,1.9,1.3,linked: 1 kg tray + raw dough for 6 cookies,0.3,1020,1160,150,197,54,41.7,12,38.6,sum of the ingredients of MakeChocolateCookieDough,recipe,
+CookiesOatmeal,Oatmeal Cookie,0.1,0.05,"1/6 of a tray, from the recipe's ingredients",0.05,110,229,20,37.0,6,6.33,1,6.2,sum of the ingredients of MakeOatmealCookieDough,recipe,
+CookiesOatmealDough,Baking Tray with Oatmeal Cookies,1.9,1.3,linked: 1 kg tray + raw dough for 6 cookies,0.3,660,1374,120,222,36,38.0,6,37.2,sum of the ingredients of MakeOatmealCookieDough,recipe,
+CookiesShortbread,Shortbread Cookie,0.1,0.05,"1/6 of a tray, from the recipe's ingredients",0.05,120,218,22,37.9,8,6.92,2,1.79,sum of the ingredients of MakeShortbreadCookieDough,recipe,
+CookiesShortbreadDough,Baking Tray with Shortbread Cookies,1.9,1.3,linked: 1 kg tray + raw dough for 6 cookies,0.3,720,1308,132,228,48,41.5,12,10.8,sum of the ingredients of MakeShortbreadCookieDough,recipe,
+CookiesSugar,Sugar Cookie,0.1,0.05,"1/6 of a tray, from the recipe's ingredients",0.05,120,213,22,38.1,8,5.22,2,3.97,sum of the ingredients of MakeSugarCookieDough,recipe,
+CookiesSugarDough,Baking Tray with Sugar Cookies,1.9,1.3,linked: 1 kg tray + raw dough for 6 cookies,0.3,720,1280,132,228,48,31.3,12,23.8,sum of the ingredients of MakeSugarCookieDough,recipe,
+Corn,Corn,0.2,0.2,unchanged,0.1,88,86.0,26.74,18.7,1.93,1.35,4.68,3.27,Corn on the cob,"usda, looked up","Corn, sweet, yellow, raw"
+CornFrozen,Packaged Corn,0.6,0.6,unchanged,0.6,396,528,94,124,5,4.68,15,18.1,Frozen corn,"usda, looked up","Corn, sweet, yellow, frozen, kernels cut off cob, unprepared (Includes foods for USDA's Food Distribution Program)"
+CornSeed,Corn (Dried),0.02,0.02,unchanged,0.02,24.8,73.0,7.6,14.9,0.56,0.95,1.32,1.88,Dried corn,"usda, looked up","Corn grain, yellow"
+Cornbread,Cornbread,0.1,0.065,typical piece,0.065,300,173,54,28.3,10,4.61,7,4.36,Cornbread,"usda, looked up","Bread, cornbread, prepared from recipe, made with low fat (2%) milk"
+Corndog,Corndog,0.1,0.1,unchanged,0.1,180,250,7,27.0,9,12.0,19,8.57,Corn dog,"usda, looked up","Corn dogs, frozen, prepared"
+Cornflour2,Cornflour,2,2,label 2 kg bag; dough recipes then use a realistic amount of flour,2.0,,7220,,1537,,77.2,,139,Corn flour,"usda, looked up","Corn flour, whole-grain, yellow"
+Cornmeal2,Cornmeal,2,0.907,label 2 lb bag,0.907,,3283,,697,,32.6,,73.6,Cornmeal,"usda, looked up","Cornmeal, whole-grain, yellow"
+Crackers,Crackers,0.1,0.113,"label: one sleeve, a quarter of a 1 lb box",0.113,70,472,12,83.7,6,9.76,1,10.7,Saltine crackers,"usda, looked up","Crackers, saltines (includes oyster, soda, soup)"
+Crayfish,Crayfish,0.2,0.05,typical large crayfish,0.0075,40,5.78,0,0.0,2,0.07,8,1.2,Crayfish,"usda, looked up","Crustaceans, crayfish, mixed species, wild, raw"
+Creamocle,Creamocle,0.2,0.075,label 2.5 fl oz bar,0.075,100,124,19,24.6,1.5,2.31,1,1.15,Orange cream bar,"usda, looked up","Light ice cream, Creamsicle"
+Creamocle_Melted,Creamocle (Melted),0.2,0.075,label 2.5 fl oz bar,0.075,100,124,19,24.6,1.5,2.31,1,1.15,Orange cream bar,"usda, looked up","Light ice cream, Creamsicle"
+Cricket,Cricket,0.1,0.001,"1 g, the smallest weight used here (one is lighter)",0.001,20,1.45,1.34,0.04,1.32,0.07,3.6,0.18,Raw cricket / grasshopper,estimate,
+Crisps,Chips - Plain,0.2,0.17,label 6 oz bag,0.17,720,904,72,91.5,45,57.8,4.5,10.9,Potato chips,"usda, looked up","Snacks, potato chips, plain, salted"
+Crisps2,Chips - Barbecue,0.2,0.17,label 6 oz bag,0.17,720,904,72,91.5,45,57.8,4.5,10.9,Potato chips,"usda, looked up","Snacks, potato chips, plain, salted"
+Crisps3,Chips - Salt & Vinegar,0.2,0.17,label 6 oz bag,0.17,720,904,72,91.5,45,57.8,4.5,10.9,Potato chips,"usda, looked up","Snacks, potato chips, plain, salted"
+Crisps4,Chips - Sour Cream & Onion,0.2,0.17,label 6 oz bag,0.17,720,904,72,91.5,45,57.8,4.5,10.9,Potato chips,"usda, looked up","Snacks, potato chips, plain, salted"
+CrispyRiceSquare,Crispy Rice Square,0.2,0.025,label single bar,0.025,140,104,28,20.1,3,2.25,1,0.85,Rice cereal treat,"usda, looked up","Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS Squares"
+Croissant,Croissant,0.1,0.06,typical medium croissant,0.06,180,244,32,27.5,15,12.6,4,4.92,Butter croissant,"usda, looked up","Croissants, butter"
+Cucumber,Cucumber,0.3,0.3,unchanged,0.291,33,43.7,6.1,10.6,0.63,0.32,2.37,1.89,Cucumber,"usda, looked up","Cucumber, with peel, raw"
+Cupcake,Cupcake,0.2,0.06,typical frosted cupcake,0.06,305,228,67,34.8,4,9.0,4,2.1,Frosted cupcake,estimate,
+Curacao,Curacao,1,0.6,estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g,,,,,,,,,,,,
+Daikon,Daikon,0.2,0.4,typical,0.32,54,57.6,12.59,13.1,0.27,0.32,1.34,1.92,Daikon,"usda, looked up","Radishes, oriental, raw"
+Dandelions,Dandelions,0.1,0.05,"bunch; one find gives 3 to 6 of these, so 150 to 300 g",0.05,25,22.5,5,4.6,0.5,0.35,1.5,1.35,Dandelion greens,"usda, looked up","Dandelion greens, raw"
+Danish,Danish,0.1,0.07,typical,0.07,263,260,34,33.5,13,13.0,4,3.78,Fruit danish,"usda, looked up","Danish pastry, fruit, enriched (includes apple, cinnamon, raisin, lemon, raspberry, strawberry)"
+DeadBird,Dead Bird,0.1,0.1,unchanged,0.05,161,96.0,0.5,0.0,2,6.03,22,9.82,"Quail, whole, undressed","usda, looked up","Quail, meat and skin, raw"
+DeadMouse,Dead Mouse,0.05,0.025,typical,0.0125,220,20.2,0.7,0.0,3.15,1.01,9.5,2.6,"Rodent, whole, undressed","usda, looked up","Game meat, muskrat, raw"
+DeadMousePups,Mouse Pups (Dead),0.03,0.01,typical litter,0.005,110,8.1,0.35,0.0,1.58,0.41,4.2,1.04,"Rodent, whole, undressed","usda, looked up","Game meat, muskrat, raw"
+DeadMousePupsSkinned,Skinned Mouse Pups (Dead),0.03,0.01,typical litter,0.0075,110,12.2,0.35,0.0,1.58,0.61,4.2,1.56,"Rodent, skinned","usda, looked up","Game meat, muskrat, raw"
+DeadMouseSkinned,Skinned Mouse (Dead),0.05,0.025,typical,0.0188,220,30.4,0.7,0.0,3.15,1.52,9.5,3.89,"Rodent, skinned","usda, looked up","Game meat, muskrat, raw"
+DeadRabbit,Dead Rabbit,1,1,unchanged,0.5,1730,680,0,0.0,35,27.8,330,100,"Rabbit, whole, undressed","usda, looked up","Game meat, rabbit, domesticated, composite of cuts, raw"
+DeadRat,Dead Rat,0.2,0.2,unchanged,0.1,324,162,0,0.0,16,8.1,40,20.8,"Rodent, whole, undressed","usda, looked up","Game meat, muskrat, raw"
+DeadRatBaby,Rat Baby (Dead),0.12,0.12,unchanged,0.06,174.6,97.2,0,0.0,8.6,4.86,21.6,12.5,"Rodent, whole, undressed","usda, looked up","Game meat, muskrat, raw"
+DeadRatBabySkinned,Skinned Rat Baby (Dead),0.12,0.12,unchanged,0.09,174.6,146,0,0.0,8.6,7.29,21.6,18.7,"Rodent, skinned","usda, looked up","Game meat, muskrat, raw"
+DeadRatSkinned,Skinned Rat (Dead),0.2,0.2,unchanged,0.15,324,243,0,0.0,16,12.2,40,31.1,"Rodent, skinned","usda, looked up","Game meat, muskrat, raw"
+DeadSquirrel,Dead Squirrel,0.4,0.4,unchanged,0.2,480,240,0,0.0,15,6.42,84.8,42.5,"Squirrel, whole, undressed","usda, looked up","Game meat, squirrel, raw"
+DehydratedMeatStick,Dehydrated Meat Stick,0.1,0.028,label giant stick,0.028,100,154,5.3,1.51,5.1,13.9,21.63,6.02,Smoked meat stick,"usda, looked up","Snacks, beef sticks, smoked"
+DentedCan,Dented Unlabeled Can of Food,0.8,0.35,0.3 kg of food or water and the tin,,,,,,,,,,,,
+DentedCan_Box,Box of Dented Unlabeled Cans of Food,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+Dip_NachoCheese,Nacho Cheese,0.2,0.255,label 9 oz,0.255,630,444,56,17.4,42,33.9,14,17.1,Cheese sauce,"usda, looked up","Sauce, cheese, ready-to-serve"
+Dip_Ranch,Ranch,0.2,0.255,label 9 oz,0.255,867,1096,29,15.0,72,114,14.5,3.37,Ranch dressing,"usda, looked up","Salad dressing, ranch dressing, regular"
+Dip_Salsa,Salsa,0.2,0.2,unchanged,0.2,140,58.0,28,13.3,0,0.34,0,3.04,Salsa,"usda, looked up","Sauce, salsa, ready-to-serve"
+Dogfood,Canned Dog Food,0.8,0.35,0.3 kg of food or water and the tin,0.3,498,330,77.56,18.0,12.58,18.0,16.04,25.5,Canned dog food,estimate,
+DogfoodOpen,Canned Dog Food (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,498,330,77.56,18.0,12.58,18.0,16.04,25.5,Canned dog food,estimate,
+Dogfood_Box,Box of Canned Dog Food,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+Dough,Dough,0.3,0.3,unchanged,0.3,532,735,99,138,6.66,9.0,17.7,24.0,Raw bread dough,estimate,
+DoughnutChocolate,Chocolate Donut,0.1,0.055,typical,0.055,180,249,35,28.2,15,13.9,3,2.71,Chocolate-frosted doughnut,"usda, looked up","Doughnuts, cake-type, plain, chocolate-coated or frosted"
+DoughnutFrosted,Frosted Donut,0.1,0.06,typical,0.06,180,253,35,28.8,15,13.6,3,3.68,Glazed doughnut,"usda, looked up","Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)"
+DoughnutJelly,Jelly Donut,0.1,0.085,typical,0.085,180,289,35,33.2,15,15.9,3,5.02,Jelly doughnut,"usda, looked up","Doughnuts, yeast-leavened, with jelly filling"
+DoughnutPlain,Donut,0.1,0.05,typical,0.05,180,217,35,23.5,15,12.5,3,2.66,Plain doughnut,"usda, looked up","Doughnuts, cake-type, plain (includes unsugared, old-fashioned)"
+DriedApricots,Apricots (Dried),0.2,0.17,label 6 oz bag,0.17,241,410,62.6,106,0.5,0.87,3.4,5.76,Dried apricots,"usda, looked up","Apricots, dried, sulfured, uncooked"
+DriedBlackBeans,Black Beans (Dried),2,0.9,label 2 lb bag,0.9,3084,3069,580,562,0,12.8,199,194,"Black beans, dry","usda, looked up","Beans, black, mature seeds, raw"
+DriedChickpeas,Chick Peas (Dried),2,0.9,label 2 lb bag,0.9,2851,3402,544,567,0,54.4,181,184,"Chickpeas, dry","usda, looked up","Chickpeas (garbanzo beans, bengal gram), mature seeds, raw"
+DriedKidneyBeans,Kidney Beans (Dried),2,0.9,label 2 lb bag,0.9,3265,2997,508,540,13,7.47,272,212,"Kidney beans, dry","usda, looked up","Beans, kidney, all types, mature seeds, raw"
+DriedLentils,Lentils (Dried),2,0.9,label 2 lb bag,0.9,3000,3168,540,571,0,9.54,220,221,"Lentils, dry","usda, looked up","Lentils, raw"
+DriedSplitPeas,Split Peas (Dried),2,0.9,label 2 lb bag,0.9,2217,3276,544,555,0,35.0,221,208,"Split peas, dry","usda, looked up","Peas, green, split, mature seeds, raw"
+DriedWhiteBeans,White Beans (Dried),2,0.9,label 2 lb bag,0.9,2823,2997,527,543,10,7.65,188,211,"White beans, dry","usda, looked up","Beans, white, mature seeds, raw"
+Edamame,Edamame,0.1,0.1,unchanged,0.1,25,121,10.45,8.91,0.45,5.2,3.95,11.9,Edamame,"usda, looked up","Edamame, frozen, prepared"
+Egg,Egg,0.1,0.06,typical large egg in its shell,0.0528,63,75.5,0.32,0.38,4.18,5.02,5.55,6.63,Whole egg,"usda, looked up","Egg, whole, raw, fresh"
+EggBoiled,Egg (Boiled),0.1,0.06,typical large egg in its shell,0.0528,63,75.5,0.32,0.38,4.18,5.02,5.55,6.63,Whole egg,"usda, looked up","Egg, whole, raw, fresh"
+EggCarton,Egg Carton,1,0.75,linked: 12 eggs and the carton,,,,,,,,,,,,
+EggOmelette,Omelette,0.1,0.1,unchanged,0.1,120,154,0.52,0.64,6.18,11.7,10.55,10.6,Omelette,"usda, looked up","Egg, whole, cooked, omelet"
+EggPoached,Egg (Poached),0.1,0.05,typical large egg without shell,0.05,63,71.5,0.32,0.36,4.18,4.76,5.55,6.28,"Poached egg, no shell","usda, looked up","Egg, whole, raw, fresh"
+EggScrambled,Egg (Scrambled),0.1,0.1,unchanged,0.1,120,149,0.52,1.61,6.18,11.0,10.55,9.99,Scrambled egg,"usda, looked up","Egg, whole, cooked, scrambled"
+Eggplant,Eggplant,0.2,0.5,typical,0.405,114,101,27,23.8,0.8,0.73,4.5,3.97,Eggplant,"usda, looked up","Eggplant, raw"
+FishFillet,Fish Fillet,0.2,0.2,unchanged,0.2,205,228,1,0.0,12,7.38,28.52,37.7,Fish fillet (freshwater bass),"usda, looked up","Fish, bass, fresh water, mixed species, raw"
+FishFingers,Fish Fingers,0.2,0.2,unchanged,0.2,230,554,10.2,43.4,8.1,32.4,26.441,22.0,Fish sticks,"usda, looked up","Fish, fish sticks, frozen, prepared"
+FishFried,Fish (Fried),0.2,0.2,unchanged,0.2,210,468,7,34.8,12,24.3,16,27.5,"Fried fish fillet, battered","usda, looked up","DENNY'S, fish fillet, battered or breaded, fried"
+FishRoe,Fish Roe,0.1,0.1,unchanged,0.1,63,143,0.32,1.5,4.18,6.42,5.55,22.3,Fish roe,"usda, looked up","Fish, roe, mixed species, raw"
+FishRoeSac,Fish Roe Sac,0.1,0.1,unchanged,0.1,56,143,14,1.5,0.8,6.42,5.2,22.3,Fish roe,"usda, looked up","Fish, roe, mixed species, raw"
+FlatheadCatfish,Flathead Catfish,0.4,0.4,unchanged,0.16,159,152,1,0.0,1,4.51,35,26.2,"Catfish, wild","usda, looked up","Fish, catfish, channel, wild, raw"
+FlaxSeed,Flax Seeds,0.02,0.02,unchanged,0.02,71,107,0,5.78,4.5,8.43,0,3.66,Flax seed,"usda, looked up","Seeds, flaxseed"
+Flour2,Flour,2,2,label 2 kg bag; dough recipes then use a realistic amount of flour,2.0,50,7280,21,1526,0,19.6,5,207,Wheat flour,"usda, looked up","Wheat flour, white, all-purpose, enriched, bleached"
+FountainCup,Fountain Cup,0.1,0.01,estimate: disposable cup,,,,,,,,,,,,
+FountainCupWater,Fountain Cup of Water,0.3,0.01,estimate: disposable cup,,,,,,,,,,,,
+FourLeafClover,Four Leaf Clover,0.1,0.001,typical,0.001,1,0.4,0,0.07,0,0.01,0,0.03,Fresh leaves / flowers,estimate,
+FrenchFries,Fries,0.2,0.2,unchanged,0.2,203,336,35.97,57.4,5.19,10.4,3.35,5.32,"Frozen fries, oven-heated","usda, looked up","Potatoes, french fried, all types, salt not added in processing, frozen, oven-heated"
+FreshwaterDrum,Freshwater Drum,0.4,0.4,unchanged,0.16,159,190,1,0.0,1,7.89,35,28.0,Freshwater drum,"usda, looked up","Fish, drum, freshwater, raw"
+FriedOnionRings,Fried Onion Rings,0.1,0.1,unchanged,0.1,200,356,22,40.7,12,19.3,2,4.89,Onion rings,"usda, looked up","Restaurant, family style, onion rings"
+FriedOnionRingsCraft,Fried Onion Rings,0.1,0.1,unchanged,0.1,200,96.7,22,21.1,12,0.25,2,2.71,sum of the ingredients of MakeFriedOnionRings,recipe,
+Fries,Fries,0.4,0.15,typical large restaurant portion,0.15,203,468,35.97,62.2,5.19,22.1,3.35,5.14,Restaurant fries,"usda, looked up","Fast foods, potato, french fried in vegetable oil"
+FrogMeat,Frog Meat,0.2,0.05,typical pair of legs,0.05,66,36.5,0,0.0,0.28,0.15,14.6,8.2,Frog legs,"usda, looked up","Frog legs, raw"
+Frozen_ChickenNuggets,Bag of Chicken Nuggets,1,0.6,linked: the game opens a bag into 3 portions of 0.2 kg,0.6,,1608,,96.5,,104,,72.1,Chicken nuggets,"usda, looked up","Chicken, nuggets, dark and white meat, precooked, frozen, not reheated"
+Frozen_FishFingers,Bag of Fish Fingers,1,0.6,linked: the game opens a bag into 3 portions of 0.2 kg,0.6,,1662,,130,,97.2,,66.0,Fish sticks,"usda, looked up","Fish, fish sticks, frozen, prepared"
+Frozen_FrenchFries,Bag of Fries,1,0.6,linked: the game opens a bag into 3 portions of 0.2 kg,0.6,,1008,,172,,31.3,,16.0,"Frozen fries, oven-heated","usda, looked up","Potatoes, french fried, all types, salt not added in processing, frozen, oven-heated"
+Frozen_TatoDots,Bag of Tato Dots,1,0.6,linked: the game opens a bag into 3 portions of 0.2 kg,0.6,,1152,,164,,54.3,,12.8,"Tater tots, oven-heated","usda, looked up","Potato puffs, frozen, oven-heated"
+FruitSalad,Salad,0.7,0.7,unchanged,0.2,97,100.0,25,26.0,0.5,0.4,1.4,1.2,Fresh fruit salad,estimate,
+FruitSaladClay,FruitSaladClay,0.7,0.7,unchanged,0.2,97,100.0,25,26.0,0.5,0.4,1.4,1.2,Fresh fruit salad,estimate,
+FudgeePop,Fudgee Pop,0.2,0.075,label 2.5 fl oz bar,0.075,100,112,18,18.8,2.5,3.0,2,2.62,Fudge bar,estimate,
+FudgeePop_Melted,Fudgee Pop (Melted),0.2,0.075,label 2.5 fl oz bar,0.075,100,112,18,18.8,2.5,3.0,2,2.62,Fudge bar,estimate,
+Garlic,Garlic,0.2,0.05,typical head,0.0435,14,64.8,3.27,14.4,0.035,0.22,0.385,2.77,Garlic,"usda, looked up","Garlic, raw"
+Gin,Gin,1,0.6,estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g,,,,,,,,,,,,
+GingerPickled,Ginger (Pickled),0.1,0.1,unchanged,0.1,23,20.0,0.22,4.83,1.18,0.1,2.55,0.33,Pickled ginger,"usda, looked up","Ginger root, pickled, canned, with artificial sweetener"
+GingerRoot,Ginger Root,0.1,0.05,"estimate: a 3 inch piece, from USDA's 2.2 g a slice",0.0465,46,37.2,0.44,8.28,2.36,0.35,5.1,0.85,Ginger root,"usda, looked up","Ginger root, raw"
+Gingerbreadman,Gingerbread Man,0.1,0.04,typical large bakery cookie,0.04,160,166,22,30.8,8,3.92,1,2.24,Gingerbread cookie,"usda, looked up","Cookies, gingersnaps"
+Ginseng,Ginseng,0.1,0.03,typical root,0.03,0.1,24.0,0,5.4,0,0.18,0,0.6,Ginseng root (like ginger),estimate,
+GrahamCrackers,Graham Crackers,0.1,0.1,unchanged,0.1,70,430,12,77.7,6,10.6,1,6.69,Graham crackers,"usda, looked up","Cookies, graham crackers, plain or honey (includes cinnamon)"
+GranolaBar,Granola Bar,0.2,0.042,label 1.5 oz pouch,0.042,270,198,120,27.0,44,8.32,20,4.24,Hard granola bar,"usda, looked up","Snacks, granola bars, hard, plain"
+GrapeLeaves,Grape Leaves,0.1,0.05,bunch,0.05,73,46.5,11,8.65,2,1.06,4,2.8,Grape leaves,"usda, looked up","Grape leaves, raw"
+Grapefruit,Grapefruit,0.3,0.5,typical,0.25,15,105,101.11,26.8,3.78,0.35,17.56,1.93,Grapefruit,"usda, looked up","Grapefruit, raw, pink and red, all areas"
+Grapes,Grapes,0.2,0.4,bunch,0.384,62,265,15.78,69.5,0.32,0.61,0.58,2.76,Grapes,"usda, looked up","Grapes, red or green (European type, such as Thompson seedless), raw"
+Grasshopper,Grasshopper,0.1,0.002,typical,0.002,25,2.9,3,0.08,0.24,0.13,5.55,0.36,Raw cricket / grasshopper,estimate,
+Gravy,Gravy,0.2,0.2,unchanged,0.2,79,106,5,9.62,6,4.72,2,7.5,Beef gravy,"usda, looked up","Gravy, beef, canned, ready-to-serve"
+GravyMix,Gravy Mix,0.1,0.025,label 0.87 oz packet,,,,,,,,,,Dry gravy mix,estimate,
+GreenOnions,Green Onions,0.2,0.1,bunch,0.096,0.1,30.7,0,7.05,0,0.18,0,1.76,Green onions,"usda, looked up","Onions, spring or scallions (includes tops and bulb), raw"
+GreenSunfish,Green Sunfish,0.4,0.4,unchanged,0.16,159,142,1,0.0,1,1.12,35,31.0,Sunfish,"usda, looked up","Fish, sunfish, pumpkin seed, raw"
+Greenpeas,Green Peas,0.2,0.2,unchanged,0.2,70,162,13.125,28.8,0,0.8,3.5,10.8,Green peas,"usda, looked up","Peas, green, raw"
+GreenpeasSeed,Green Peas (Dried),0.02,0.02,unchanged,0.02,17.5,72.8,3.25,12.3,0,0.78,0.875,4.62,Dried peas,"usda, looked up","Peas, green, split, mature seeds, raw"
+Grenadine,Grenadine,1,0.55,"estimate: 1 L bottle, as wine",,,,,,,,,,,,
+GriddlePanFriedVegetables,Stir Fry,1.5,1.5,unchanged,0.5,190,350,25,45.0,2,15.0,11,12.5,Stir-fried vegetables,estimate,
+Guacamole,Guacamole,0.1,0.12,"recipe: 1 avocado, 1 onion and 1 tomato make 5 portions",0.12,182,69.0,2,7.45,16.6,4.47,4.6,1.33,sum of the ingredients of MakeGuacamole,recipe,
+Gum,Gum,0.1,0.015,label 5-stick pack,0.015,30,54.0,10,14.5,0,0.04,0,0.0,Chewing gum,"usda, looked up",Chewing gum
+GummyBears,Gummy Bears,0.1,0.1,unchanged,0.1,40,396,10,98.9,0.5,0.0,0,0.0,Gumdrops / jelly candy,"usda, looked up","Candies, gumdrops, starch jelly pieces"
+GummyWorms,Gummy Worms,0.1,0.1,unchanged,0.1,40,396,10,98.9,0.5,0.0,0,0.0,Gumdrops / jelly candy,"usda, looked up","Candies, gumdrops, starch jelly pieces"
+HalloweenPumpkin,Jack-o'-lantern,1,3,"linked: the 4 kg pumpkin, hollowed out",2.1,404,546,20.45,136,20.61,2.1,34.53,21.0,Pumpkin,"usda, looked up","Pumpkin, raw"
+Ham,Ham,1,3,whole ham; the mod's recipe cuts 12 slices,3.0,1560,4920,91,109,78,264,117,498,"Ham, 11% fat","usda, looked up","Ham, sliced, regular (approximately 11% fat)"
+HamSlice,Ham Slice,0.2,0.25,"linked: 1/12 of the 3 kg ham, a thick ham steak",0.25,260,410,15.16,9.07,13,22.0,19.5,41.5,"Ham, 11% fat","usda, looked up","Ham, sliced, regular (approximately 11% fat)"
+HardCandies,Hard Candies,0.1,0.04,typical: 8 wrapped pieces of 5 g,0.04,40,158,10,39.2,0.5,0.08,0,0.0,Hard candy,"usda, looked up","Candies, hard"
+HiHis,Hi His,0.2,0.1,label twin pack,0.1,200,370,30,62.0,8,12.0,1.8,3.0,Coconut-marshmallow snack cake,estimate,
+HollyBerry,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,23,50.0,5,12.0,0,0.4,4,0.9,Wild berries,estimate,
+Honey,Honey,0.4,0.34,label 12 oz jar,0.34,660,1034,187,280,0,0.0,0,1.02,Honey,"usda, looked up",Honey
+Hotdog,Hot Dog,0.3,0.1,typical: 50 g bun and 50 g wiener,0.1,100,290,2,22.0,12,18.0,2,11.0,Hot dog in bun,estimate,
+HotdogPack,Pack of Hotdogs,0.6,0.2,linked: pack of 4 wieners,0.2,270,580,5,8.34,8,51.5,5,20.5,Beef and pork wiener,"usda, looked up","Frankfurter, meat"
+Hotdog_single,Hotdog Wiener,0.15,0.05,typical wiener,0.05,65,145,1.25,2.08,2,12.9,1.25,5.13,Beef and pork wiener,"usda, looked up","Frankfurter, meat"
+Hotsauce,Hot Sauce,0.2,0.15,label 5 fl oz bottle,0.15,430,16.5,270,2.62,0,0.56,0,0.77,Hot sauce,"usda, looked up","Sauce, ready-to-serve, pepper or hot"
+Icecream,Ice Cream,0.2,0.265,"label: a pint, 4 half cups of 66 g",0.265,1680,549,180,62.5,84,29.1,26,9.28,Vanilla ice cream,"usda, looked up","Ice creams, vanilla"
+IcecreamMelted,Ice Cream (Melted),0.2,0.265,"label: a pint, 4 half cups of 66 g",0.265,1680,549,180,62.5,84,29.1,26,9.28,Vanilla ice cream,"usda, looked up","Ice creams, vanilla"
+IcecreamSandwich,Ice Cream Sandwich,0.2,0.07,label,0.07,140,166,26,26.0,3,6.0,2,3.0,Ice cream sandwich,"usda, looked up",Ice cream sandwich
+IcecreamSandwich_Melted,Ice Cream Sandwich (Melted),0.2,0.07,label,0.07,140,166,26,26.0,3,6.0,2,3.0,Ice cream sandwich,"usda, looked up",Ice cream sandwich
+Icing,Icing,0.1,0.12,label 4.25 oz tube,0.12,110,502,80,81.5,44,19.5,16,0.0,Vanilla frosting,"usda, looked up","Frostings, vanilla, creamy, ready-to-eat"
+JamFruit,Fruit Jam,0.2,0.34,label 12 oz jar,0.34,550,945,130,234,0,0.24,1,1.26,Jam,"usda, looked up",Jams and preserves
+JamMarmalade,Marmalade,0.2,0.34,label 12 oz jar,0.34,550,836,130,225,0,0.0,1,1.02,Marmalade,"usda, looked up","Marmalade, orange"
+JellyBeans,Jellybeans,0.1,0.1,unchanged,0.1,40,375,10,93.6,0.5,0.05,0,0.0,Jelly beans,"usda, looked up","Candies, jellybeans"
+JellyRoll,Jelly Roll,0.1,0.1,unchanged,0.1,230,290,41,62.0,7,3.0,1,5.0,Jelly roll cake,estimate,
+JuiceBox,Juice Box,0.1,0.01,estimate: small carton,,,,,,,,,,,,
+JuiceBoxApple,Juice Box,0.1,0.01,estimate: small carton,,,,,,,,,,,,
+JuiceBoxFruitpunch,Juice Box,0.1,0.01,estimate: small carton,,,,,,,,,,,,
+JuiceBoxOrange,Juice Box,0.1,0.01,estimate: small carton,,,,,,,,,,,,
+JuiceCranberry,Bottle,0.1,0.05,estimate: 1 L plastic bottle,,,,,,,,,,,,
+JuiceFruitpunch,Bottle,0.1,0.05,estimate: 1 L plastic bottle,,,,,,,,,,,,
+JuiceGrape,Bottle,0.1,0.05,estimate: 1 L plastic bottle,,,,,,,,,,,,
+JuiceLemon,Bottle,0.1,0.05,estimate: 1 L plastic bottle,,,,,,,,,,,,
+JuiceOrange,Bottle,0.1,0.05,estimate: 1 L plastic bottle,,,,,,,,,,,,
+JuiceTomato,Bottle,0.1,0.05,estimate: 1 L plastic bottle,,,,,,,,,,,,
+Jujubes,Jujubes,0.1,0.156,looked up: 5.5 oz box,0.156,40,618,10,154,0.5,0.0,0,0.0,Gumdrops / jelly candy,"usda, looked up","Candies, gumdrops, starch jelly pieces"
+Kale,Kale,0.2,0.2,unchanged,0.144,178,50.4,41.41,6.36,0.71,2.15,9.14,4.2,Kale,"usda, looked up","Kale, raw"
+Ketchup,Ketchup,0.2,0.397,looked up: 14 oz bottle,0.397,1480,401,370,109,0,0.4,0,4.13,Ketchup,"usda, looked up",Catsup
+Ladybug,Ladybug,0.01,0.001,"1 g, the smallest weight used here (one is lighter)",0.001,1.5,1.35,0,0.04,0.05,0.07,0.25,0.16,Raw arthropod (general figure),estimate,
+Lard,Lard,0.3,0.3,unchanged,0.3,4095,2706,0,0.0,454,300,0,0.0,Lard,"usda, looked up",Lard
+LargemouthBass,Largemouth Bass,0.4,0.4,unchanged,0.16,159,182,1,0.0,1,5.9,35,30.2,Freshwater bass,"usda, looked up","Fish, bass, fresh water, mixed species, raw"
+Lavender,Lavender,0.1,0.05,bunch,0.05,0.1,20.0,0,3.75,0,0.3,0,1.4,Fresh leaves / flowers,estimate,
+LavenderPetalsDried,Lavender Petals (Dried),0.1,0.0075,linked: the 50 g fresh bunch after losing about 85% water,0.0075,0.1,21.8,0,4.5,0,0.3,0,1.05,Dried leaves / flowers,estimate,
+Leech,Leech,0.1,0.003,typical,0.003,90,1.95,2.11,0.06,1.9,0.05,17.41,0.32,Earthworm / leech,estimate,
+Leek,Leek,0.2,0.2,unchanged,0.12,54,73.2,140,17.0,0.3,0.36,1.3,1.8,Leek,"usda, looked up","Leeks, (bulb and lower leaf-portion), raw"
+Lemon,Lemon,0.2,0.11,typical,0.0583,17,16.9,5.41,5.43,0.17,0.17,0.64,0.64,Lemon,"usda, looked up","Lemons, raw, without peel"
+LemonBar,Lemon Bar,0.1,0.05,typical,0.05,156,200,22,28.5,11,9.0,2,2.0,Lemon bar,estimate,
+LemonGrass,Lemongrass,0.1,0.067,"looked up: USDA, 1 cup chopped",0.067,0.1,66.3,0,17.0,0,0.33,0,1.22,Lemongrass,"usda, looked up","Lemon grass (citronella), raw"
+Lettuce,Lettuce,0.2,0.4,typical head,0.36,54,54.0,10.33,10.3,0.54,0.54,4.9,4.9,Lettuce,"usda, looked up","Lettuce, green leaf, raw"
+LicoriceBlack,Licorice,0.1,0.07,label 2.5 oz pack,0.07,22,240,7,54.6,0,1.4,0,1.75,Black licorice,estimate,
+LicoriceRed,Licorice,0.1,0.07,label 2.5 oz pack,0.07,22,244,7,55.4,0,1.62,0,1.79,Red licorice,"usda, looked up","Candies, TWIZZLERS Strawberry Twists Candy"
+Lime,Lime,0.2,0.08,typical,0.0672,17,20.2,5.41,7.06,0.17,0.13,0.64,0.47,Lime,"usda, looked up","Limes, raw"
+Lobster,Lobster,0.4,0.6,typical 1.25 lb lobster,0.15,120,115,0,0.0,7,1.12,28,24.8,Lobster,"usda, looked up","Crustaceans, lobster, northern, raw"
+Lollipop,Lollipop,0.1,0.015,typical,0.015,40,59.1,10,14.7,0.5,0.03,0,0.0,Hard candy,"usda, looked up","Candies, hard"
+Macandcheese,Mac and Cheese,0.5,0.496,linked: opens into the 0.454 kg macaroni and 0.042 kg cheese powder items,0.496,690,1880,126,348,12,23.9,21,68.7,0.5 kg dry pasta + 0.05 kg cheese powder,"usda, looked up","Macaroni and cheese dinner with dry sauce mix, boxed, uncooked"
+Macandcheese_Box,Box of Mac and Cheese,2.5,3.2,linked: 6 packs of 0.496 kg and the box,,,,,,,,,,,,
+Macaroni,Macaroni,2,0.454,label 1 lb box,0.454,3360,1684,656,339,16,6.86,112,59.2,Dry pasta,"usda, looked up","Pasta, dry, enriched"
+Maggots,Maggots,0.01,0.02,small handful,0.02,1.5,32.0,0,0.6,0.05,2.0,0.25,3.0,Raw fly larvae,estimate,
+Maki,Maki,0.1,0.1,unchanged,0.1,12,143,5,20.0,1,3.5,2,7.0,Fish sushi,estimate,
+Mango,Mango,0.3,0.3,typical,0.207,252,124,78.7,31.0,1.09,0.79,3.89,1.7,Mango,"usda, looked up","Mangos, raw"
+MapleSyrup,Maple Syrup,0.2,0.315,label 8 fl oz bottle,0.315,1100,819,270,211,0,0.19,0,0.13,Maple syrup,"usda, looked up","Syrups, maple"
+Margarine,Margarine,0.3,0.227,label 8 oz tub,0.227,3255,1628,4,1.59,368,183,1,0.36,"Margarine, 80% fat","usda, looked up","Margarine, regular, 80% fat, composite, stick, with salt"
+Marigold,Marigold,0.1,0.021,"typical small bunch, as the fresh herbs",0.021,0.1,8.4,0,1.57,0,0.13,0,0.59,Fresh leaves / flowers,estimate,
+MarigoldDried,Marigold (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,8.7,0,1.8,0,0.12,0,0.42,Dried leaves / flowers,estimate,
+Marinara,Marinara,0.2,0.397,label 14 oz jar; about what 2 tomatoes and 0.1 L of water give,0.397,350,198,55,29.5,7.5,6.39,10,5.52,Marinara sauce,"usda, looked up","Sauce, pasta, spaghetti/marinara, ready-to-serve"
+Marshmallows,Marshmallows,0.1,0.056,typical handful: 8 large ones of 7 g,0.056,30,178,8,45.5,0,0.11,0.5,1.01,Marshmallows,"usda, looked up","Candies, marshmallows"
+MayonnaiseFull,Mayonnaise,0.5,0.5,unchanged,0.4,3000,2720,0,2.28,330,299,0,3.84,Mayonnaise,"usda, looked up","Salad dressing, mayonnaise, regular"
+MeatDumpling,Meat Dumpling,0.1,0.1,unchanged,0.1,28,136,8,13.3,3,5.52,15,8.28,Meat dumpling,"usda, looked up","Potsticker or wonton, pork and vegetable, frozen, unprepared"
+MeatPatty,Beef Patty,0.3,0.454,linked: the game makes it from a whole pack of ground beef,0.454,612,1153,0,0.0,30,90.8,46,78.0,"Ground beef 80/20, raw","usda, looked up","Beef, ground, 80% lean meat / 20% fat, raw"
+MeatSteamBun,Meat Steam Bun,0.1,0.1,unchanged,0.1,35,240,12,35.0,4,7.0,18,9.0,Meat steam bun,estimate,
+Milk,Milk Carton,0.2,0.03,estimate: 1 L carton,,,,,,,,,,,,
+MilkBottle,Bottle,0.1,0.04,estimate: 1 L plastic bottle,,,,,,,,,,,,
+MilkChocolate_Personalsized,Chocolate Milk - Personal-sized,0.2,0.01,estimate: small carton,,,,,,,,,,,,
+Milk_Personalsized,Milk - Personal-sized,0.2,0.01,estimate: small carton,,,,,,,,,,,,
+Millipede,Millipede,0.1,0.002,typical,0.002,60,2.7,3.5,0.08,6.5,0.13,15.21,0.32,Raw arthropod (general figure),estimate,
+Millipede2,Millipede,0.1,0.002,typical,0.002,60,2.7,3.5,0.08,6.5,0.13,15.21,0.32,Raw arthropod (general figure),estimate,
+MincedMeat,Ground Beef,0.3,0.454,label 1 lb pack,0.454,300,1153,0,0.0,30,90.8,46,78.0,"Ground beef 80/20, raw","usda, looked up","Beef, ground, 80% lean meat / 20% fat, raw"
+MintCandy,Mint Candy,0.1,0.005,"typical, one wrapped mint",0.005,60,19.7,15,4.9,0,0.01,0,0.0,Hard candy,"usda, looked up","Candies, hard"
+MintHerb,Mint,0.1,0.021,"looked up: 0.75 oz, the standard pack of fresh herbs",0.021,0.1,9.24,0,1.77,0,0.15,0,0.69,Fresh mint,"usda, looked up","Spearmint, fresh"
+MintHerbDried,Mint (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,8.55,0,1.56,0,0.18,0,0.6,Dried mint,"usda, looked up","Spearmint, dried"
+MixedVegetables,Packaged Vegetables,0.6,0.6,unchanged,0.6,271,432,37,81.0,0,3.12,9,20.0,Frozen mixed vegetables,"usda, looked up","Vegetables, mixed, frozen, unprepared"
+Modjeska,Modjeska,0.1,0.02,"typical, one wrapped piece",0.02,60,78.0,15,15.4,0,1.6,0,0.6,Caramel-coated marshmallow,estimate,
+MonarchCaterpillar,Caterpillar,0.1,0.002,typical,0.002,27,2.3,3,0.08,20.24,0.12,27.55,0.22,Raw caterpillar,estimate,
+MuffinFruit,Fruit Muffin,0.1,0.08,typical muffin,0.08,120,300,10.45,42.4,12.61,12.9,14.53,3.59,Blueberry muffin,"usda, looked up","Muffins, blueberry, commercially prepared (Includes mini-muffins)"
+MuffinGeneric,Muffin,0.1,0.1,"1/6 of a tray, from the recipe's ingredients",0.1,120,330,10.45,46.4,12.61,11.0,14.53,11.1,sum of the ingredients of PrepareMuffins,recipe,
+Muffintray_Biscuit,Biscuits,1.5,1.4,linked: 1 kg tray + raw dough for 6 biscuits,0.4,960,1320,132,176,48,60.0,6,24.0,Raw biscuit dough,estimate,
+MushroomGeneric1,Mushrooms,0.2,0.2,unchanged,0.194,30,42.7,2.12,6.32,0.24,0.66,2.04,5.99,Mushrooms,"usda, looked up","Mushrooms, white, raw"
+MushroomGeneric2,Mushrooms,0.2,0.2,unchanged,0.194,30,42.7,2.12,6.32,0.24,0.66,2.04,5.99,Mushrooms,"usda, looked up","Mushrooms, white, raw"
+MushroomGeneric3,Mushrooms,0.2,0.2,unchanged,0.194,32,42.7,2.56,6.32,0.32,0.66,2.36,5.99,Mushrooms,"usda, looked up","Mushrooms, white, raw"
+MushroomGeneric4,Mushrooms,0.2,0.2,unchanged,0.194,30,42.7,2.12,6.32,0.24,0.66,2.04,5.99,Mushrooms,"usda, looked up","Mushrooms, white, raw"
+MushroomGeneric5,Mushrooms,0.2,0.2,unchanged,0.194,32,42.7,2.56,6.32,0.32,0.66,2.36,5.99,Mushrooms,"usda, looked up","Mushrooms, white, raw"
+MushroomGeneric6,Mushrooms,0.2,0.2,unchanged,0.194,30,42.7,2.12,6.32,0.24,0.66,2.04,5.99,Mushrooms,"usda, looked up","Mushrooms, white, raw"
+MushroomGeneric7,Mushrooms,0.2,0.2,unchanged,0.194,32,42.7,2.12,6.32,0.24,0.66,2.04,5.99,Mushrooms,"usda, looked up","Mushrooms, white, raw"
+MushroomsButton,Mushrooms,0.2,0.2,unchanged,0.194,15,42.7,1.06,6.32,0.12,0.66,1.02,5.99,Mushrooms,"usda, looked up","Mushrooms, white, raw"
+Muskellunge,Muskellunge,0.4,0.4,unchanged,0.16,159,141,1,0.0,1,1.1,35,30.9,Pike,"usda, looked up","Fish, pike, northern, raw"
+Mussels,Mussels,0.1,0.3,handful with shells,0.075,15,64.5,10,2.77,4,1.68,22,8.92,Mussels,"usda, looked up","Mollusks, mussel, blue, raw"
+Mustard,Mustard,0.2,0.227,looked up: 8 oz bottle,0.227,510,136,0,13.2,0,7.58,0,8.49,Yellow mustard,"usda, looked up","Mustard, prepared, yellow"
+MuttonChop,Mutton Chop,0.3,0.3,unchanged,0.24,234,715,0.08,0.53,11,62.9,33,37.0,"Lamb chop, raw","usda, looked up","Lamb, New Zealand, imported, loin chop, separable lean and fat, raw"
+MysteryCan,Unlabeled Can of Food,0.8,0.35,0.3 kg of food or water and the tin,,,,,,,,,,,,
+MysteryCan_Box,Box of Unlabeled Cans of Food,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+Nettles,Nettles,0.1,0.05,"bunch; one find gives 3 to 6 of these, so 150 to 300 g",0.05,50,21.0,15,3.75,0,0.06,2,1.35,Nettles,"usda, looked up","Stinging Nettles, blanched (Northern Plains Indians)"
+NoodleSoup,Bowl of Noodle Soup,1,1,unchanged,0.5,52,205,0,19.2,14,6.7,10,16.4,Chicken noodle soup,"usda, looked up","Soup, chicken noodle, reduced sodium, canned, ready-to-serve"
+Oatmeal,Bowl of Oatmeal,0.8,0.8,unchanged,0.102,300,387,81,69.1,9,6.65,15,13.4,125 g oats (recipe),"usda, looked up","Cereals, oats, regular and quick, not fortified, dry"
+OatsRaw,Can of Oats,0.8,0.51,label 18 oz canister,0.51,1500,1933,405,345,45,33.3,75,67.1,Rolled oats,"usda, looked up","Cereals, oats, regular and quick, not fortified, dry"
+OilOlive,Olive Oil,0.2,0.45,label 16 fl oz bottle,0.45,2480,3978,0,0.0,150,450,0,0.0,Olive oil,"usda, looked up","Oil, olive, salad or cooking"
+OilVegetable,Vegetable Oil,0.2,0.45,label 16 fl oz bottle,0.45,2120,3978,0,0.0,130,450,0,0.0,Vegetable oil,"usda, looked up","Oil, soybean, salad or cooking"
+Olives,Olives,0.1,0.1,unchanged,0.1,47,116,2,6.04,4.7,10.9,0,0.84,Ripe olives,"usda, looked up","Olives, ripe, canned (small-extra large)"
+OmeletteRecipe,Omelette,0.5,0.5,unchanged,0.1056,123,151,2,0.76,8.33,10.0,11,13.3,Two 0.1 kg eggs (recipe),"usda, looked up","Egg, whole, raw, fresh"
+OmeletteRecipeForged,Omelette,0.5,0.5,unchanged,0.1056,123,151,2,0.76,8.33,10.0,11,13.3,Two 0.1 kg eggs (recipe),"usda, looked up","Egg, whole, raw, fresh"
+Onigiri,Onigiri,0.1,0.1,unchanged,0.1,25,165,12,34.0,4,1.5,18,4.5,Rice ball with fish,estimate,
+Onion,Onion,0.2,0.2,unchanged,0.18,28,72.0,6.54,16.8,0.07,0.18,0.77,1.98,Onion,"usda, looked up","Onions, raw"
+OpenBeans,Canned Beans (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,170,282,33,63.3,1,1.11,7,14.2,Canned baked beans,"usda, looked up","Beans, baked, canned, plain or vegetarian"
+Orange,Orange,0.2,0.18,typical with skin,0.1314,65,61.8,16.27,15.5,0.3,0.16,1,1.24,Orange,"usda, looked up","Oranges, raw, all commercial varieties"
+Oregano,Oregano,0.1,0.021,"looked up: 0.75 oz, the standard pack of fresh herbs",0.021,0.1,21.2,0,5.12,0,0.35,0,1.17,Fresh thyme / oregano,"usda, looked up","Thyme, fresh"
+OreganoDried,Oregano (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,7.95,0,2.07,0,0.13,0,0.27,Dried oregano,"usda, looked up","Spices, oregano, dried"
+Oysters,Oysters,0.1,0.5,half a dozen small oysters with shells,0.05,15,25.5,10,1.36,4,0.86,22,2.86,Oysters,"usda, looked up","Mollusks, oyster, eastern, wild, raw"
+OystersFried,Oysters (Fried),0.1,0.1,unchanged,0.1,25,199,11,11.6,4,12.6,20,8.77,Breaded fried oysters,"usda, looked up","Mollusks, oyster, eastern, cooked, breaded and fried"
+Paddlefish,Paddlefish,0.4,0.4,unchanged,0.16,159,168,1,0.0,1,6.46,35,25.8,Paddlefish (sturgeon),"usda, looked up","Fish, sturgeon, mixed species, raw"
+Painauchocolat,Chocolate Bread,0.1,0.07,typical,0.07,414,290,47.4,32.9,21.1,15.4,6.9,4.9,Pain au chocolat,estimate,
+PanFriedVegetables,Stir Fry,1.5,1.5,unchanged,0.5,516,350,36,45.0,41.5,15.0,4.8,12.5,Stir-fried vegetables,estimate,
+PanFriedVegetables2,Roast,1.3,1.3,unchanged,0.5,180,450,36,70.0,2.5,16.0,6,10.0,Roasted vegetables,estimate,
+PanFriedVegetablesForged,Stir Fry,1,1,unchanged,0.5,516,350,36,45.0,41.5,15.0,4.8,12.5,Stir-fried vegetables,estimate,
+PancakeMix,Pancake Mix,0.1,0.454,label 1 lb box,,,,,,,,,,Dry pancake mix,estimate,
+Pancakes,Pancakes,0.3,0.3,unchanged,0.3,210,681,42,84.9,2,29.1,6,19.2,Pancakes,"usda, looked up","Pancakes, plain, prepared from recipe"
+PancakesCraft,Pancakes,0.3,0.3,unchanged,0.3,210,681,42,84.9,2,29.1,6,19.2,Pancakes,"usda, looked up","Pancakes, plain, prepared from recipe"
+PancakesRecipe,Pancakes,0.3,0.3,unchanged,0.3,210,681,42,84.9,2,29.1,6,19.2,Pancakes,"usda, looked up","Pancakes, plain, prepared from recipe"
+Parsley,Parsley,0.1,0.021,"looked up: 0.75 oz, the standard pack of fresh herbs",0.021,0.1,7.56,0,1.33,0,0.17,0,0.62,Fresh parsley,"usda, looked up","Parsley, fresh"
+ParsleyDried,Parsley (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,8.76,0,1.52,0,0.16,0,0.8,Dried parsley,"usda, looked up","Spices, parsley, dried"
+Pasta,Pasta,2,0.454,label 1 lb box,0.454,3360,1684,656,339,16,6.86,112,59.2,Dry pasta,"usda, looked up","Pasta, dry, enriched"
+PastaBowl,Bowl of Pasta,1,1,unchanged,0.5,330,790,41,154,6.5,4.65,24,29.0,Cooked pasta,"usda, looked up","Pasta, cooked, enriched, without added salt"
+PastaBowlClay,Bowl of Pasta,1,1,unchanged,0.5,330,790,41,154,6.5,4.65,24,29.0,Cooked pasta,"usda, looked up","Pasta, cooked, enriched, without added salt"
+PastaPan,Pasta,3,3,unchanged,0.0757,560,281,109.3,56.5,2.66,1.14,18.66,9.87,71 g dry pasta (recipe),"usda, looked up","Pasta, dry, enriched"
+PastaPanCopper,Pasta,3,3,unchanged,0.0757,560,281,109.3,56.5,2.66,1.14,18.66,9.87,71 g dry pasta (recipe),"usda, looked up","Pasta, dry, enriched"
+PastaPot,Pasta,3,3,unchanged,0.0757,560,281,109.3,56.5,2.66,1.14,18.66,9.87,71 g dry pasta (recipe),"usda, looked up","Pasta, dry, enriched"
+PastaPotForged,Pasta,3,3,unchanged,0.0757,560,281,109.3,56.5,2.66,1.14,18.66,9.87,71 g dry pasta (recipe),"usda, looked up","Pasta, dry, enriched"
+Peach,Peach,0.2,0.155,"looked up: USDA medium peach, 150 g, plus the stone",0.1488,58,58.0,14.31,14.2,0.38,0.37,1.36,1.35,Peach,"usda, looked up","Peaches, yellow, raw"
+PeanutButter,Peanut Butter,0.3,0.34,label 12 oz jar,0.34,2660,2033,128,75.9,224,175,84,75.5,Peanut butter,"usda, looked up","Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)"
+Peanuts,Peanuts,0.2,0.17,label 6 oz bag,0.17,161,964,4.57,27.4,13.96,83.7,7.31,43.9,Peanuts,"usda, looked up","Peanuts, all types, raw"
+Pear,Pear,0.2,0.2,typical,0.18,75,103,20.13,27.4,0.21,0.25,0.27,0.65,Pear,"usda, looked up","Pears, raw"
+Peas,Packaged Peas,0.6,0.6,unchanged,0.6,119,462,20.45,81.6,0.85,2.4,7.95,31.3,Frozen peas,"usda, looked up","Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)"
+Pepper,Pepper,0.2,0.085,label 3 oz tin,0.085,,213,,54.4,,2.77,,8.84,Black pepper,"usda, looked up","Spices, pepper, black"
+PepperHabanero,Habanero,0.1,0.008,"typical, one pepper",0.0072,15,2.88,0,0.63,0.21,0.03,0,0.13,Habanero,"usda, looked up","Peppers, hot chili, red, raw"
+PepperHabaneroDried,Habanero (Dried),0.1,0.001,linked: dried from one pepper,0.001,15,3.24,0,0.7,0.21,0.06,0,0.11,Dried hot pepper,"usda, looked up","Peppers, hot chile, sun-dried"
+PepperJalapeno,Jalapeno,0.1,0.014,"typical, one pepper",0.0129,15,3.74,0,0.84,0.21,0.05,0,0.12,Jalapeno,"usda, looked up","Peppers, jalapeno, raw"
+PepperJalapenoDried,Jalapeno (Dried),0.1,0.0015,linked: dried from one pepper,0.0015,15,4.86,0,1.05,0.21,0.09,0,0.16,Dried hot pepper,"usda, looked up","Peppers, hot chile, sun-dried"
+Peppermint,Peppermint Candy,0.1,0.005,"typical, one wrapped mint",0.005,16.6,19.7,4.33,4.9,0,0.01,0,0.0,Hard candy,"usda, looked up","Candies, hard"
+Pepperoni,Pepperoni,0.1,0.1,unchanged,0.1,180,504,0,1.18,4.35,46.3,15.62,19.2,Pepperoni,"usda, looked up","Pepperoni, beef and pork, sliced"
+Perogies,Perogies,0.1,0.1,unchanged,0.1,160,195,31,29.6,2,6.14,5,5.26,Potato and cheese pierogi,"usda, looked up","Dumpling, potato- or cheese-filled, frozen"
+Pickles,Pickle,0.1,0.065,"typical, one pickle",0.065,5,7.8,1,1.57,0,0.2,0,0.33,Dill pickle,"usda, looked up","Pickles, cucumber, dill or kosher dill"
+Pie,Cherry Pie Slice,0.5,0.15,"typical slice, 1/8 of a 9 inch pie",0.15,404,390,20.45,59.7,20.61,16.5,54.53,3.0,Cherry pie,"usda, looked up","Pie, cherry, commercially prepared"
+PieApple,Apple Pie Slice,0.5,0.15,"typical slice, 1/8 of a 9 inch pie",0.15,404,356,20.45,51.0,20.61,16.5,54.53,2.85,Apple pie,"usda, looked up","Pie, apple, commercially prepared, enriched flour"
+PieBlueberry,Blueberry Pie Slice,0.5,0.15,"typical slice, 1/8 of a 9 inch pie",0.15,404,348,20.45,52.3,20.61,15.0,54.53,2.7,Blueberry pie,"usda, looked up","Pie, blueberry, commercially prepared"
+PieDough,Pie Dough,0.3,0.45,"recipe: 333 g flour, fat and water",0.45,800,1303,50,254,48,13.4,8,34.5,sum of the ingredients of MakePieDough,recipe,
+PieKeyLime,Key Lime Pie Slice,0.5,0.15,"typical slice, 1/8 of a 9 inch pie",0.15,404,495,20.45,66.0,20.61,22.5,54.53,7.5,Key lime pie,estimate,
+PieLemonMeringue,Lemon Meringue Pie Slice,0.5,0.15,"typical slice, 1/8 of a 9 inch pie",0.15,404,402,20.45,70.8,20.61,13.0,54.53,2.25,Lemon meringue pie,"usda, looked up","Pie, lemon meringue, commercially prepared"
+PiePrep,Pie Preparation,0.5,1.45,1 kg pan + 0.45 kg dough,0.45,189,1303,11.2,254,11.5,13.4,9.6,34.5,sum of the ingredients of MakePieDough,recipe,
+PiePumpkin,Pumpkin Pie Slice,0.5,0.15,"typical slice, 1/8 of a 9 inch pie",0.15,404,364,20.45,52.2,20.61,14.6,54.53,5.85,Pumpkin pie,"usda, looked up","Pie, pumpkin, commercially prepared"
+PieWholeRaw,Pie,0.5,1.45,1 kg pan + 0.45 kg dough,0.45,189,1303,11.2,254,11.5,13.4,9.6,34.5,sum of the ingredients of MakePieDough,recipe,
+PieWholeRawSweet,Pie,0.5,1.45,1 kg pan + 0.45 kg dough,0.45,189,1303,11.2,254,11.5,13.4,9.6,34.5,sum of the ingredients of MakePieDough,recipe,
+Pillbug,Pillbug,0.01,0.001,"1 g, the smallest weight used here (one is lighter)",0.001,1.5,1.35,0,0.04,0.05,0.07,0.25,0.16,Raw arthropod (general figure),estimate,
+Pineapple,Pineapple,0.3,1.5,typical with crown and skin,0.765,452,382,118.7,100,1.09,0.92,4.89,4.13,Pineapple,"usda, looked up","Pineapple, raw, all varieties"
+Pizza,Pizza Slice,0.3,0.15,linked: 1/6 of a 14 inch pizza,0.15,990,399,120,50.0,39,14.5,42,17.1,Cheese pizza,"usda, looked up","Fast Food, Pizza Chain, 14"" pizza, cheese topping, regular crust"
+PizzaRecipe,Pizza,1.5,0.7,"linked: flour, cheese and sauce the recipe uses, before toppings",0.7,1529,1862,231,233,34,67.8,41.8,79.7,Cheese pizza,"usda, looked up","Fast Food, Pizza Chain, 14"" pizza, cheese topping, regular crust"
+PizzaWhole,Pizza,1.8,0.9,typical 14 inch cheese pizza,0.9,5940,2394,720,300,234,87.2,252,103,Cheese pizza,"usda, looked up","Fast Food, Pizza Chain, 14"" pizza, cheese topping, regular crust"
+Plantain,Plantain,0.1,0.05,bunch,0.05,,20.0,,3.75,,0.3,,1.4,Fresh leaves / flowers,estimate,
+PlantainDried,Plantain (Dried),0.1,0.0075,linked: the 50 g fresh bunch after losing about 85% water,0.0075,,21.8,,4.5,,0.3,,1.05,Dried leaves / flowers,estimate,
+PlasticCup,Plastic Cup,0.1,0.01,estimate: disposable cup,,,,,,,,,,,,
+Plonkies,Plonkies,0.2,0.08,label twin pack,0.08,200,299,30,51.2,8,9.23,1.8,2.78,Cream-filled sponge cake,"usda, looked up","Cake, snack cakes, creme-filled, sponge"
+Pop,Diet Cola,0.3,0.015,"looked up: aluminium can, 14 to 17 g",,,,,,,,,,,,
+Pop2,Cola,0.3,0.015,"looked up: aluminium can, 14 to 17 g",,,,,,,,,,,,
+Pop2Empty,Pop Can,0.1,0.015,"looked up: aluminium can, 14 to 17 g",,,,,,,,,,,,
+Pop3,Ginger Ale,0.3,0.015,"looked up: aluminium can, 14 to 17 g",,,,,,,,,,,,
+Pop3Empty,Pop Can,0.1,0.015,"looked up: aluminium can, 14 to 17 g",,,,,,,,,,,,
+PopBottle,Orange Soda,0.1,0.065,"looked up: 2 L plastic bottle, about 68 g before they were made lighter",,,,,,,,,,,,
+PopBottleRare,Bottle,0.1,0.065,"looked up: 2 L plastic bottle, about 68 g before they were made lighter",,,,,,,,,,,,
+PopEmpty,Pop Can,0.1,0.015,"looked up: aluminium can, 14 to 17 g",,,,,,,,,,,,
+Popcorn,Instant Popcorn,0.3,0.094,looked up: 3.3 oz microwave bag,0.094,120,364,20.41,73.1,2.69,4.27,3.57,12.2,Popcorn,"usda, looked up","Snacks, popcorn, air-popped"
+Poppies,Poppies,0.1,0.05,bunch,0.05,0.1,20.0,0,3.75,0,0.3,0,1.4,Fresh leaves / flowers,estimate,
+PoppySeed,Poppy Seeds,0.1,0.02,typical seeds from a few dried pods,0.02,31,105,3,5.62,2,8.32,1.6,3.6,Poppy seed,"usda, looked up","Spices, poppy seed"
+Popsicle,Popsicle,0.2,0.055,label 1.75 fl oz pop,0.055,80,43.4,22,10.6,0,0.13,0,0.0,Ice pop,"usda, looked up","Frozen novelties, ice type, pop"
+Popsicle_Melted,Popsicle (Melted),0.2,0.055,label 1.75 fl oz pop,0.055,80,43.4,22,10.6,0,0.13,0,0.0,Ice pop,"usda, looked up","Frozen novelties, ice type, pop"
+Pork,Pork,0.5,0.5,unchanged,0.5,300,990,0,0.0,12,62.9,50,98.7,"Pork loin, raw","usda, looked up","Pork, fresh, loin, whole, separable lean and fat, raw"
+PorkChop,Pork Chop,0.3,0.3,unchanged,0.24,150,408,0,0.0,6,21.7,25,49.7,"Pork chop, raw","usda, looked up","Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, raw"
+PorkRinds,Pork Rinds,0.1,0.085,label 3 oz bag,0.085,240,462,24,0.0,15,26.6,1.5,52.1,Pork rinds,"usda, looked up","Snacks, pork skins, plain"
+Port,Port,1,0.55,"estimate: 1 L bottle, as wine",,,,,,,,,,,,
+PotForgedSoupRecipe,Pot of Soup,3,3,unchanged,2.0,202,780,25,158,4.5,7.2,14,22.8,Vegetable soup,"usda, looked up","Soup, chunky vegetable, canned, ready-to-serve"
+PotForgedStew,Pot of Stew,3,3,unchanged,2.0,310,1980,26.3,157,14.5,111,3.8,88.2,Meat and vegetable stew,"usda, looked up","Beef stew, canned entree"
+PotOfSoup,Pot of Soup,3,3,unchanged,2.0,202,780,25,158,4.5,7.2,14,22.8,Vegetable soup,"usda, looked up","Soup, chunky vegetable, canned, ready-to-serve"
+PotOfSoupRecipe,Pot of Soup,3,3,unchanged,2.0,202,780,25,158,4.5,7.2,14,22.8,Vegetable soup,"usda, looked up","Soup, chunky vegetable, canned, ready-to-serve"
+PotOfStew,Pot of Stew,3,3,unchanged,2.0,310,1980,26.3,157,14.5,111,3.8,88.2,Meat and vegetable stew,"usda, looked up","Beef stew, canned entree"
+Potato,Potato,0.2,0.2,unchanged,0.2,70,154,15,35.0,0.15,0.18,3,4.1,Potato,"usda, looked up","Potatoes, flesh and skin, raw"
+PotatoPancakes,Potato Pancakes,0.1,0.1,unchanged,0.1,268,268,35,27.8,15,14.8,6,6.08,Potato pancakes,"usda, looked up",Potato pancakes
+PowderedGarlic,Garlic (Powdered),0.2,0.085,label 3 oz jar,0.085,,281,,61.8,,0.62,,14.1,Garlic powder,"usda, looked up","Spices, garlic powder"
+PowderedOnion,Onion (Powdered),0.2,0.085,label 3 oz jar,0.085,,290,,67.2,,0.88,,8.84,Onion powder,"usda, looked up","Spices, onion powder"
+Pretzel,Pretzels,0.1,0.1,unchanged,0.1,80,384,11,80.4,2,2.93,1,10.0,Hard pretzels,"usda, looked up","Snacks, pretzels, hard, plain, salted"
+Processedcheese,Processed Cheese,0.1,0.021,typical slice,0.021,70,76.9,0,1.0,6,6.45,4,3.81,American process cheese,"usda, looked up","Cheese, pasteurized process, American, fortified with vitamin D"
+Pumpkin,Pumpkin,1,4,typical carving pumpkin,2.8,404,728,20.45,182,20.61,2.8,34.53,28.0,Pumpkin,"usda, looked up","Pumpkin, raw"
+PumpkinSeed,Pumpkin Seeds,0.1,0.05,typical kernels from one pumpkin,0.05,155,280,14.12,5.36,5.48,24.5,4.34,15.1,Pumpkin seed kernels,"usda, looked up","Seeds, pumpkin and squash seed kernels, dried"
+PumpkinSliced,Pumpkin Slice,0.1,0.4,linked: 1/10 of the pumpkin,0.28,40,72.8,2.04,18.2,2.06,0.28,3.45,2.8,Pumpkin,"usda, looked up","Pumpkin, raw"
+PumpkinSmashed,Pumpkin Chunks,0.2,0.8,linked: 1/5 of the pumpkin,0.56,80,146,4.09,36.4,4.12,0.56,6.9,5.6,Pumpkin,"usda, looked up","Pumpkin, raw"
+QuaggaCakes,Quagga Cakes,0.2,0.075,label twin pack,0.075,200,338,30,48.0,8,15.8,1.8,2.25,Iced snack cake,estimate,
+Rabbitmeat,Rabbit Meat,0.3,0.3,unchanged,0.24,969,326,20,0.0,20,13.3,185,48.1,"Rabbit, raw","usda, looked up","Game meat, rabbit, domesticated, composite of cuts, raw"
+Ramen,Dry Ramen Noodles,0.2,0.085,label 3 oz pack,0.085,52,374,0,51.2,14,15.0,10,8.64,Dry ramen noodles,"usda, looked up","Soup, ramen noodle, any flavor, dry"
+RamenBowl,Bowl of Ramen Noodles,1,1,unchanged,0.085,52,374,0,51.2,14,15.0,10,8.64,One 0.2 kg pack of dry ramen,"usda, looked up","Soup, ramen noodle, any flavor, dry"
+RatKing,Rat King (Dead),1,1,unchanged,0.5,1620,810,0,0.0,96,40.5,240,104,"Rodent, whole, undressed","usda, looked up","Game meat, muskrat, raw"
+RedRadish,Radish,0.1,0.02,"typical, one radish",0.018,1,2.88,0.15,0.61,0,0.02,0,0.12,Radish,"usda, looked up","Radishes, raw"
+RedearSunfish,Redear Sunfish,0.4,0.4,unchanged,0.16,159,142,1,0.0,1,1.12,35,31.0,Sunfish,"usda, looked up","Fish, sunfish, pumpkin seed, raw"
+RefriedBeans,Refried Beans,0.2,0.2,unchanged,0.2,70,180,25,27.2,1.5,4.02,10,9.96,Refried beans,"usda, looked up","Refried beans, canned, traditional style"
+RemouladeFull,Remoulade,0.5,0.5,unchanged,0.4,150,844,0,53.2,50,66.8,0,4.0,Tartar sauce / remoulade,"usda, looked up","Sauce, tartar, ready-to-serve"
+Rice,Rice,2,0.907,label 2 lb bag,0.907,2880,3311,648,725,0,5.99,72,64.7,Dry white rice,"usda, looked up","Rice, white, long-grain, regular, raw, enriched"
+RiceBowl,Bowl of Rice,1,1,unchanged,0.5,160,650,36,141,0,1.4,3,13.4,Cooked white rice,"usda, looked up","Rice, white, long-grain, regular, enriched, cooked"
+RiceBowlClay,Bowl of Rice,1,1,unchanged,0.5,160,650,36,141,0,1.4,3,13.4,Cooked white rice,"usda, looked up","Rice, white, long-grain, regular, enriched, cooked"
+RicePan,Rice,3,3,unchanged,0.1512,720,552,0,121,48,1.0,78,10.8,143 g dry rice (recipe),"usda, looked up","Rice, white, long-grain, regular, raw, enriched"
+RicePanCopper,Rice,3,3,unchanged,0.1512,720,552,0,121,48,1.0,78,10.8,143 g dry rice (recipe),"usda, looked up","Rice, white, long-grain, regular, raw, enriched"
+RicePaper,Rice Paper,0.1,0.01,typical sheet,0.01,10,34.0,0,8.2,0,0.03,0,0.2,Rice paper,estimate,
+RicePot,Rice,3,3,unchanged,0.1512,720,552,0,121,48,1.0,78,10.8,143 g dry rice (recipe),"usda, looked up","Rice, white, long-grain, regular, raw, enriched"
+RicePotForged,Rice,3,3,unchanged,0.1512,720,552,0,121,48,1.0,78,10.8,143 g dry rice (recipe),"usda, looked up","Rice, white, long-grain, regular, raw, enriched"
+RiceVinegar,Rice Vinegar,0.2,0.2,unchanged,0.2,20,36.0,0,0.08,0,0.0,0,0.0,Vinegar,"usda, looked up","Vinegar, distilled"
+RockCandy,Rock Candy,0.1,0.025,typical stick,0.025,40,96.8,60,25.0,0,0.0,0,0.0,Rock candy (sugar),"usda, looked up","Sugars, granulated"
+RosePetalsDried,Rose Petals (Dried),0.1,0.0075,linked: the 50 g fresh bunch after losing about 85% water,0.0075,0.1,21.8,0,4.5,0,0.3,0,1.05,Dried leaves / flowers,estimate,
+Rosehips,Rose Hips,0.1,0.035,"small handful; one find gives 3 to 6 of these, so 105 to 210 g",0.035,81,56.7,19,13.4,0,0.12,2,0.56,Rose hips,"usda, looked up","Rose Hips, wild (Northern Plains Indians)"
+Rosemary,Rosemary,0.1,0.021,"looked up: 0.75 oz, the standard pack of fresh herbs",0.021,0.1,27.5,0,4.35,0,1.23,0,0.7,Fresh rosemary,"usda, looked up","Rosemary, fresh"
+RosemaryDried,Rosemary (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,9.93,0,1.92,0,0.46,0,0.15,Dried rosemary,"usda, looked up","Spices, rosemary, dried"
+Roses,Roses,0.1,0.05,bunch,0.05,0.1,20.0,0,3.75,0,0.3,0,1.4,Fresh leaves / flowers,estimate,
+Rum,Rum,1,0.6,estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g,,,,,,,,,,,,
+RyeSeed,Rye Seeds,0.02,0.02,unchanged,0.02,,67.6,,15.2,,0.33,,2.07,Rye grain,"usda, looked up",Rye grain
+Sage,Sage,0.1,0.021,"looked up: 0.75 oz, the standard pack of fresh herbs",0.021,0.1,12.6,0,2.31,0,0.42,0,0.53,Fresh sage,estimate,
+SageDried,Sage (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,9.45,0,1.82,0,0.38,0,0.32,Dried sage,"usda, looked up","Spices, sage, ground"
+Salad,Salad,0.5,0.5,unchanged,0.5,,100,,19.0,,1.0,,7.0,"Green salad, no dressing",estimate,
+SaladClay,Salad,0.5,0.5,unchanged,0.5,,100,,19.0,,1.0,,7.0,"Green salad, no dressing",estimate,
+Salami,Salami,0.1,0.1,unchanged,0.1,330,407,2,1.6,26,33.7,22,22.6,"Dry salami, pork","usda, looked up","Salami, dry or hard, pork"
+SalamiSlice,Salami Slices,0.02,0.025,linked: 1/4 of the 0.1 kg salami,0.025,66,102,0.4,0.4,5.2,8.43,4.4,5.64,"Dry salami, pork","usda, looked up","Salami, dry or hard, pork"
+Salmon,Salmon,0.3,2,small whole fish,1.2,270,2496,0,0.0,10.55,161,34.28,245,"Atlantic salmon, farmed","usda, looked up","Fish, salmon, Atlantic, farmed, raw"
+Salt,Salt,0.2,0.113,label 4 oz shaker,0.113,,0.0,,0.0,,0.0,,0.0,Salt,"usda, looked up","Salt, table"
+Sandwich,Sandwich,0.2,0.2,unchanged,0.2,360,426,42,40.9,8.5,20.1,5.8,21.0,Meat and cheese sandwich,"usda, looked up","Fast foods, submarine sandwich, cold cut on white bread with lettuce and tomato"
+Sauger,Sauger,0.4,0.4,unchanged,0.16,159,149,1,0.0,1,1.95,35,30.6,Walleye,"usda, looked up","Fish, pike, walleye, raw"
+Sausage,Sausage,0.1,0.1,unchanged,0.1,180,288,0,0.93,4.35,24.8,15.62,15.4,"Pork sausage, raw","usda, looked up","Pork sausage, link/patty, unprepared"
+SawflyLarva,Caterpillar,0.1,0.002,typical,0.002,27,2.3,3,0.08,20.24,0.12,27.55,0.22,Raw caterpillar,estimate,
+Scotch,Scotch,1,0.6,estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g,,,,,,,,,,,,
+ScoutCookies,Scout Cookies,0.2,0.255,label 9 oz box,0.255,1200,1247,290,163,13,65.8,26,8.93,Boxed cookies (thin mint type),"usda, looked up","Cookie, vanilla with caramel, coconut, and chocolate coating"
+SeasoningSalt,Seasoning Salt,0.2,0.2,unchanged,0.2,,30.0,,6.0,,0.2,,1.2,Seasoning salt,estimate,
+Seasoning_Basil,Basil (Dried),0.2,0.02,typical contents of a small spice jar,0.02,0.4,46.6,0,9.56,0,0.81,0,4.6,Dried basil,"usda, looked up","Spices, basil, dried"
+Seasoning_Chives,Chives (Dried),0.2,0.02,typical contents of a small spice jar,0.02,0.4,62.2,0,12.9,0,0.7,0,4.24,Dried chives,"usda, looked up","Chives, freeze-dried"
+Seasoning_Cilantro,Cilantro (Dried),0.2,0.02,typical contents of a small spice jar,0.02,0.4,55.8,0,10.4,0,0.96,0,4.38,Dried cilantro,"usda, looked up","Spices, coriander leaf, dried"
+Seasoning_Oregano,Oregano (Dried),0.2,0.02,typical contents of a small spice jar,0.02,0.4,53.0,0,13.8,0,0.86,0,1.8,Dried oregano,"usda, looked up","Spices, oregano, dried"
+Seasoning_Parsley,Parsley (Dried),0.2,0.02,typical contents of a small spice jar,0.02,0.4,58.4,0,10.1,0,1.1,0,5.32,Dried parsley,"usda, looked up","Spices, parsley, dried"
+Seasoning_Rosemary,Rosemary (Dried),0.2,0.02,typical contents of a small spice jar,0.02,0.4,66.2,0,12.8,0,3.04,0,0.98,Dried rosemary,"usda, looked up","Spices, rosemary, dried"
+Seasoning_Sage,Sage (Dried),0.2,0.02,typical contents of a small spice jar,0.02,0.4,63.0,0,12.1,0,2.56,0,2.12,Dried sage,"usda, looked up","Spices, sage, ground"
+Seasoning_Thyme,Thyme (Dried),0.2,0.02,typical contents of a small spice jar,0.02,0.4,55.2,0,12.8,0,1.49,0,1.82,Dried thyme,"usda, looked up","Spices, thyme, dried"
+Seaweed,Seaweed,0.2,0.01,typical small pack of nori sheets,0.01,3,28.0,0,4.2,0,0.2,0,4.0,Dried nori,estimate,
+SeedPaste,Seed Paste,0.2,0.2,unchanged,0.2,2120,1180,0,46.0,130,104,0,36.0,Seed butter,estimate,
+SeedPasteBowl,Bowl with Seed Paste,0.3,0.3,unchanged,0.2,2120,1180,0,46.0,130,104,0,36.0,Seed butter,estimate,
+SesameOil,Sesame Oil,0.2,0.2,unchanged,0.2,120,1768,0,0.0,14,200,0,0.0,Sesame oil,"usda, looked up","Oil, sesame, salad or cooking"
+Sherry,Sherry,1,0.55,"estimate: 1 L bottle, as wine",,,,,,,,,,,,
+Shrimp,Shrimp,0.1,0.1,unchanged,0.065,80,55.2,0,0.0,7,0.33,10,13.1,Shrimp,"usda, looked up","Crustaceans, shrimp, raw"
+ShrimpDumpling,Shrimp Dumpling,0.1,0.1,unchanged,0.1,120,180,5,24.0,7,4.0,15,10.0,Shrimp dumpling,estimate,
+ShrimpFried,Fried Shrimp,0.1,0.1,unchanged,0.1,160,242,17,11.5,14,12.3,16,21.4,Breaded fried shrimp,"usda, looked up","Crustaceans, shrimp, mixed species, cooked, breaded and fried"
+ShrimpFriedCraft,Fried Shrimp,0.1,0.2,recipe: shrimp and 100 g flour,0.2,160,419,17,76.3,14,1.31,16,23.4,sum of the ingredients of MakeFriedShrimp,recipe,
+SilkMothCaterpillar,Caterpillar,0.1,0.002,typical,0.002,27,2.3,3,0.08,20.24,0.12,27.55,0.22,Raw caterpillar,estimate,
+SimpleSyrup,Bottle,0.1,0.05,estimate: 1 L plastic bottle,,,,,,,,,,,,
+Slug,Slug,0.1,0.005,typical,0.005,90,4.5,2.11,0.1,1.9,0.07,17.41,0.81,"Snail, raw","usda, looked up","Mollusks, snail, raw"
+Slug2,Slug,0.1,0.005,typical,0.005,90,4.5,2.11,0.1,1.9,0.07,17.41,0.81,"Snail, raw","usda, looked up","Mollusks, snail, raw"
+Smallanimalmeat,Rodent Meat,0.3,0.3,unchanged,0.3,201,360,5,0.0,7.25,9.63,45,63.7,"Squirrel / rodent meat, raw","usda, looked up","Game meat, squirrel, raw"
+Smallbirdmeat,Small Bird Meat,0.3,0.3,unchanged,0.24,261,461,5,0.0,8.25,28.9,90,47.1,Quail,"usda, looked up","Quail, meat and skin, raw"
+SmallmouthBass,Smallmouth Bass,0.4,0.4,unchanged,0.16,159,182,1,0.0,1,5.9,35,30.2,Freshwater bass,"usda, looked up","Fish, bass, fresh water, mixed species, raw"
+Smore,Smore,0.1,0.045,"typical: 2 graham squares, 1 marshmallow, chocolate",0.045,200,193,33,31.5,10,6.75,3,2.25,S'more,estimate,
+Snail,Snail,0.1,0.01,typical,0.01,90,9.0,2.11,0.2,1.9,0.14,17.41,1.61,"Snail, raw","usda, looked up","Mollusks, snail, raw"
+SnoGlobes,Sno Globes,0.2,0.1,label twin pack,0.1,200,370,30,62.0,8,12.0,1.8,3.0,Coconut-marshmallow snack cake,estimate,
+SodaCan,Can of Soda,0.3,0.015,"looked up: aluminium can, 14 to 17 g",,,,,,,,,,,,
+SoupBowl,Bowl of Soup,1,1,unchanged,0.5,124,195,15,39.5,4.7,1.8,6.3,5.7,Vegetable soup,"usda, looked up","Soup, chunky vegetable, canned, ready-to-serve"
+SoupBowlClay,Bowl of Soup,1,1,unchanged,0.5,124,195,15,39.5,4.7,1.8,6.3,5.7,Vegetable soup,"usda, looked up","Soup, chunky vegetable, canned, ready-to-serve"
+SourCream,Sour Cream,0.2,0.2,unchanged,0.2,420,396,370,9.26,14,38.7,2,4.88,Sour cream,"usda, looked up","Cream, sour, cultured"
+Soybeans,Soybeans,0.1,0.1,unchanged,0.1,25,446,10.45,30.2,0.45,19.9,3.95,36.5,"Soybeans, dry","usda, looked up","Soybeans, mature seeds, raw"
+SoybeansSeed,Soybeans (Dried),0.02,0.02,unchanged,0.02,5,89.2,2,6.03,0.1,3.99,0.8,7.3,"Soybeans, dry","usda, looked up","Soybeans, mature seeds, raw"
+Soysauce,Soy Sauce,0.2,0.2,unchanged,0.2,20,106,0,9.86,0,1.14,0,16.3,Soy sauce,"usda, looked up",Soy sauce made from soy and wheat (shoyu)
+Spinach,Spinach,0.1,0.3,bunch,0.216,24,49.7,3,7.84,0,0.84,4,6.18,Spinach,"usda, looked up","Spinach, raw"
+SpottedBass,Spotted Bass,0.4,0.4,unchanged,0.16,159,182,1,0.0,1,5.9,35,30.2,Freshwater bass,"usda, looked up","Fish, bass, fresh water, mixed species, raw"
+Springroll,Spring Roll,0.1,0.1,unchanged,0.1,180,250,22,27.3,17,11.9,9,8.28,Fried spring roll,"usda, looked up","Restaurant, Chinese, egg rolls, assorted"
+Squash,Squash,0.5,1,typical butternut squash,0.71,202,241,10.22,61.0,10.3,0.92,17.26,6.75,Winter squash,"usda, looked up","Squash, winter, all varieties, raw"
+Squid,Squid,0.2,0.2,unchanged,0.2,205,184,1,6.16,13,2.76,32.52,31.2,Squid,"usda, looked up","Mollusks, squid, mixed species, raw"
+SquidCalamari,Squid Calamari,0.1,0.1,unchanged,0.1,105,92.0,3,3.08,0,1.38,18,15.6,Squid,"usda, looked up","Mollusks, squid, mixed species, raw"
+Steak,Steak,0.3,0.3,unchanged,0.3,220,711,0,0.0,9.35,51.3,31.62,58.0,"Beef steak, raw","usda, looked up","Beef, loin, top loin, separable lean and fat, trimmed to 1/8"" fat, choice, raw"
+StewBowl,Bowl of Stew,1,1,unchanged,0.5,250,495,34,39.2,3,27.7,23,22.1,Meat and vegetable stew,"usda, looked up","Beef stew, canned entree"
+StewBowlClay,Bowl of Stew,1,1,unchanged,0.5,250,495,34,39.2,3,27.7,23,22.1,Meat and vegetable stew,"usda, looked up","Beef stew, canned entree"
+Strewberrie,Strawberries,0.1,0.1,unchanged,0.094,4,30.1,0.92,7.22,0.04,0.28,0.08,0.63,Strawberries,"usda, looked up","Strawberries, raw"
+StripedBass,Striped Bass,0.4,0.4,unchanged,0.16,159,155,1,0.0,1,3.73,35,28.3,Striped bass,"usda, looked up","Fish, bass, striped, raw"
+Sugar,White Sugar,0.6,0.454,label 1 lb box,0.454,387,1757,100,454,0,0.0,0,0.0,White sugar,"usda, looked up","Sugars, granulated"
+SugarBeet,Sugar Beet,0.2,0.7,typical,0.595,24,416,3,98.2,0,0.59,4,8.33,Sugar beet (table beet x sugar content),estimate,
+SugarBrown,Brown Sugar,0.6,0.454,label 1 lb box,0.454,337,1725,90,445,0,0.0,0,0.54,Brown sugar,"usda, looked up","Sugars, brown"
+SugarCubes,Sugar Cubes,0.02,0.012,typical: 5 cubes of 2.3 g,0.012,44,46.4,12,12.0,0,0.0,0,0.0,White sugar,"usda, looked up","Sugars, granulated"
+SugarPacket,Sugar Packet,0.005,0.004,typical packet,0.004,11,15.5,3,4.0,0,0.0,0,0.0,White sugar,"usda, looked up","Sugars, granulated"
+SunflowerSeeds,Sunflower Seeds,0.1,0.02,typical handful; a dried head gives 10,0.02,355,117,0,4.0,22.5,10.3,0,4.16,Sunflower kernels,"usda, looked up","Seeds, sunflower seed kernels, dried"
+SushiEgg,Egg Sushi,0.1,0.1,unchanged,0.1,19,150,7,20.0,3,4.5,12,6.0,Egg sushi,estimate,
+SushiFish,Fish Sushi,0.1,0.1,unchanged,0.1,19,143,5,20.0,0,3.5,10,7.0,Fish sushi,estimate,
+SwallowtailCaterpillar,Caterpillar,0.1,0.002,typical,0.002,27,2.3,3,0.08,20.24,0.12,27.55,0.22,Raw caterpillar,estimate,
+SweetPotato,Sweet Potato,0.2,0.2,unchanged,0.18,70,155,14.52,36.2,0.15,0.09,2.88,2.83,Sweet potato,"usda, looked up","Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+TVDinner,TV Dinner,0.4,0.312,"looked up: 11 oz, Swanson turkey dinner of the 1960s",0.312,670,406,81,46.8,25,15.6,30,21.8,Frozen dinner,estimate,
+Taco,Taco,0.3,0.1,typical hard-shell taco,0.1,400,226,80,19.9,28,12.7,32,8.86,Meat taco,"usda, looked up","Fast foods, taco with beef, cheese and lettuce, hard shell"
+TacoRecipe,Taco,0.1,0.1,typical hard-shell taco,0.1,55,226,8.4,19.9,3,12.7,0.8,8.86,Meat taco,"usda, looked up","Fast foods, taco with beef, cheese and lettuce, hard shell"
+TacoShell,Taco Shell,0.1,0.013,typical hard shell,0.013,55,61.9,8.4,8.25,3,2.83,0.8,0.83,Baked taco shell,"usda, looked up","Taco shells, baked"
+Tadpole,Tadpole,0.1,0.003,typical,0.003,90,2.19,2.11,0.0,1.9,0.01,17.41,0.49,Frog meat,"usda, looked up","Frog legs, raw"
+TatoDots,Tato Dots,0.2,0.2,unchanged,0.2,203,384,35.97,54.6,5.19,18.1,3.35,4.26,"Tater tots, oven-heated","usda, looked up","Potato puffs, frozen, oven-heated"
+Teabag2,Tea Bag,0.1,0.002,typical bag,0.002,,0.0,,0.0,,0.0,,0.0,Tea bag (no food value),estimate,
+Tequila,Tequila,1,0.6,estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g,,,,,,,,,,,,
+Termites,Termites,0.01,0.01,small handful,0.01,2.5,35.0,0,0.4,0.5,2.8,0.5,1.5,Raw termites,estimate,
+Thistle,Thistles,0.1,0.05,"bunch; one find gives 3 to 6 of these, so 150 to 300 g",0.05,45,8.5,18,2.04,0,0.05,3,0.35,Thistle (cardoon),"usda, looked up","Cardoon, raw"
+Thyme,Thyme,0.1,0.021,"looked up: 0.75 oz, the standard pack of fresh herbs",0.021,0.1,21.2,0,5.12,0,0.35,0,1.17,Fresh thyme / oregano,"usda, looked up","Thyme, fresh"
+ThymeDried,Thyme (Dried),0.1,0.003,linked: the 21 g fresh bunch after losing about 85% water,0.003,0.1,8.28,0,1.92,0,0.22,0,0.27,Dried thyme,"usda, looked up","Spices, thyme, dried"
+TinCanEmpty,Tin Can,0.2,0.05,estimate: steel tin for 0.3 kg of food,,,,,,,,,,,,
+TinnedBeans,Canned Beans,0.8,0.35,0.3 kg of food or water and the tin,0.3,170,282,33,63.3,1,1.11,7,14.2,Canned baked beans,"usda, looked up","Beans, baked, canned, plain or vegetarian"
+TinnedBeans_Box,Box of Canned Beans,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+TinnedSoup,Canned Vegetable Soup,0.8,0.35,0.3 kg of food or water and the tin,0.3,125,177,20,29.3,2.5,4.74,7.5,5.16,"Vegetable soup, condensed","usda, looked up","Soup, vegetarian vegetable, canned, condensed"
+TinnedSoupOpen,Canned Vegetable Soup (Open),0.8,0.35,0.3 kg of food or water and the tin,0.3,125,177,20,29.3,2.5,4.74,7.5,5.16,"Vegetable soup, condensed","usda, looked up","Soup, vegetarian vegetable, canned, condensed"
+TinnedSoup_Box,Box of Canned Vegetable Soup,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+Toast,Toast,0.1,0.135,linked: the bread slices after losing water,0.135,177,392,33,73.6,2.22,5.4,5.9,12.2,"White bread, toasted","usda, looked up","Bread, white, commercially prepared, toasted"
+Tofu,Tofu,0.3,0.4,label 14 oz block,0.4,30,304,1,7.48,1,19.1,5,32.3,"Tofu, regular","usda, looked up","Tofu, raw, regular, prepared with calcium sulfate"
+TofuFried,Tofu (Fried),0.3,0.3,unchanged,0.3,35,810,3,26.6,1,60.6,5,56.4,Fried tofu,"usda, looked up","Tofu, fried"
+Tomato,Tomato,0.2,0.2,unchanged,0.19,14,34.2,3.5,7.39,0.2,0.38,1.3,1.67,Tomato,"usda, looked up","Tomatoes, red, ripe, raw, year round average"
+TomatoPaste,Tomato Paste,0.2,0.17,"looked up: USDA, 6 oz can",0.17,120,139,32,32.1,8,0.8,0,7.34,Tomato paste,"usda, looked up","Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)"
+Tortilla,Tortilla,0.1,0.05,typical 8 inch flour tortilla,0.05,40,148,0,24.6,2,3.79,2,4.0,Flour tortilla,"usda, looked up","Tortillas, ready-to-bake or -fry, flour, shelf stable"
+TortillaChips,Tortilla Chips,0.2,0.17,label 6 oz bag,0.17,420,802,42,115,40,35.2,2.5,12.1,Tortilla chips,"usda, looked up","Snacks, tortilla chips, plain, white corn, salted"
+TortillaChipsBaked,Tortilla Chips,0.2,0.035,linked: 1 tortilla minus its water,0.035,120,154,0,23.8,6,5.25,6,2.62,Baked tortilla chips,estimate,
+TunaTin,Canned Tuna,0.3,0.15,0.1 kg of food and the tin,0.1,370,198,0,0.0,34,8.21,15,29.1,"Light tuna in oil, drained","usda, looked up","Fish, tuna, light, canned in oil, drained solids"
+TunaTinOpen,Canned Tuna (Open),0.3,0.15,0.1 kg of food and the tin,0.1,370,198,0,0.0,34,8.21,15,29.1,"Light tuna in oil, drained","usda, looked up","Fish, tuna, light, canned in oil, drained solids"
+TunaTin_Box,Box of Canned Tuna,1.5,1.1,linked: 6 tins of 0.15 kg and the box,,,,,,,,,,,,
+TurkeyEgg,Turkey Egg,0.1,0.09,typical,0.0792,71,135,0.37,0.91,4.54,9.41,5.78,10.8,Turkey egg,"usda, looked up","Egg, turkey, whole, fresh, raw"
+TurkeyFillet,Turkey Fillet,0.3,0.9,typical half breast,0.9,230,1026,0,0.0,10,21.0,32,210,"Turkey breast, raw","usda, looked up","Turkey, retail parts, breast, meat only, raw"
+TurkeyLegs,Turkey Leg,0.3,0.9,typical whole leg,0.657,230,946,0,0.0,9,44.2,38,128,"Turkey leg with skin, raw","usda, looked up","Turkey, all classes, leg, meat and skin, raw"
+TurkeyWhole,Turkey (Whole),1.3,5.5,typical raw bird,4.125,1821,5940,0,5.78,53.3,233,104.2,893,"Whole turkey with skin, raw","usda, looked up","Turkey, whole, meat and skin, raw"
+TurkeyWings,Turkey Wing,0.3,0.35,typical,0.2275,200,448,0,0.0,10,28.0,32,46.0,"Turkey wing with skin, raw","usda, looked up","Turkey, all classes, wing, meat and skin, raw"
+Turnip,Turnip,0.2,0.2,unchanged,0.162,70,45.4,14.52,10.4,0.15,0.16,2.88,1.46,Turnip,"usda, looked up","Turnips, raw"
+Venison,Venison,0.5,0.5,unchanged,0.5,440,600,0,0.0,18.7,12.1,62.62,115,"Venison, raw","usda, looked up","Game meat, deer, raw"
+Vermouth,Vermouth,1,0.55,"estimate: 1 L bottle, as wine",,,,,,,,,,,,
+Vinegar2,Vinegar,0.2,0.2,unchanged,0.2,0,36.0,0,0.08,0,0.0,0,0.0,Vinegar,"usda, looked up","Vinegar, distilled"
+Vinegar_Jug,Jug of Vinegar,2,2,unchanged,2.0,0,360,0,0.8,0,0.0,0,0.0,Vinegar,"usda, looked up","Vinegar, distilled"
+Violets,Violets,0.1,0.05,bunch,0.05,27,17.5,7,3.5,0,0.2,1,1.25,Violet leaves,estimate,
+Vodka,Vodka,1,0.6,estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g,,,,,,,,,,,,
+Waffles,Waffles,0.3,0.3,unchanged,0.3,80,873,13,98.7,4,42.3,3,23.7,Waffles,"usda, looked up","Waffles, plain, prepared from recipe"
+WafflesRecipe,Waffles,0.3,0.3,unchanged,0.3,80,873,13,98.7,4,42.3,3,23.7,Waffles,"usda, looked up","Waffles, plain, prepared from recipe"
+Walleye,Walleye,0.4,0.4,unchanged,0.16,159,149,1,0.0,1,1.95,35,30.6,Walleye,"usda, looked up","Fish, pike, walleye, raw"
+Wasabi,Wasabi,0.2,0.045,label tube,0.045,,49.1,,10.6,,0.28,,2.16,Wasabi root,"usda, looked up","Wasabi, root, raw"
+WaterBottle,Water Bottle,0.1,0.04,estimate: 1 L plastic bottle,,,,,,,,,,,,
+WaterPotForgedPasta,Cooking Pot with Pasta,3,3,unchanged,0.0757,560,281,109.3,56.5,2.66,1.14,18.66,9.87,71 g dry pasta (recipe),"usda, looked up","Pasta, dry, enriched"
+WaterPotForgedRice,Cooking Pot with Rice,3,3,unchanged,0.1512,480,552,108,121,0,1.0,12,10.8,143 g dry rice (recipe),"usda, looked up","Rice, white, long-grain, regular, raw, enriched"
+WaterPotPasta,Cooking Pot with Pasta,3,3,unchanged,0.0757,560,281,109.3,56.5,2.66,1.14,18.66,9.87,71 g dry pasta (recipe),"usda, looked up","Pasta, dry, enriched"
+WaterPotRice,Cooking Pot with Rice,3,3,unchanged,0.1512,480,552,108,121,0,1.0,12,10.8,143 g dry rice (recipe),"usda, looked up","Rice, white, long-grain, regular, raw, enriched"
+WaterRationCan,Water Ration Can,0.8,0.35,0.3 kg of food or water and the tin,,,,,,,,,,,,
+WaterRationCanEmpty,Tin Can,0.2,0.05,estimate: steel tin for 0.3 kg of food,,,,,,,,,,,,
+WaterRationCan_Box,Box of Water Ration Cans,4,2.3,linked: 6 tins of 0.35 kg and the box,,,,,,,,,,,,
+WaterSaucepanPasta,Saucepan with Pasta,3,3,unchanged,0.0757,560,281,109.3,56.5,2.66,1.14,18.66,9.87,71 g dry pasta (recipe),"usda, looked up","Pasta, dry, enriched"
+WaterSaucepanPastaCopper,Copper Saucepan with Pasta,3,3,unchanged,0.0757,560,281,109.3,56.5,2.66,1.14,18.66,9.87,71 g dry pasta (recipe),"usda, looked up","Pasta, dry, enriched"
+WaterSaucepanRice,Saucepan with Rice,3,3,unchanged,0.1512,480,552,108,121,0,1.0,12,10.8,143 g dry rice (recipe),"usda, looked up","Rice, white, long-grain, regular, raw, enriched"
+WaterSaucepanRiceCopper,Copper Saucepan with Rice,3,3,unchanged,0.1512,480,552,108,121,0,1.0,12,10.8,143 g dry rice (recipe),"usda, looked up","Rice, white, long-grain, regular, raw, enriched"
+Watermelon,Watermelon,3,7,typical,3.64,1355,1092,341.11,275,6.78,5.46,27.56,22.2,Watermelon,"usda, looked up","Watermelon, raw"
+WatermelonSliced,Watermelon Slice,0.3,0.7,linked: 1/10 of the watermelon,0.364,135.5,109,34.11,27.5,0.67,0.55,2.75,2.22,Watermelon,"usda, looked up","Watermelon, raw"
+WatermelonSmashed,Watermelon Chunks,0.6,1.4,linked: 1/5 of the watermelon,0.728,271,218,68.2,55.0,1.35,1.09,5.51,4.44,Watermelon,"usda, looked up","Watermelon, raw"
+WheatSeed,Wheat Seeds,0.02,0.02,unchanged,0.02,,65.4,,14.2,,0.31,,2.52,Wheat grain,"usda, looked up","Wheat, hard red winter"
+Whiskey,Bottle of Whiskey,0.7,0.6,estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g,,,,,,,,,,,,
+WhiteBass,White Bass,0.4,0.4,unchanged,0.16,159,155,1,0.0,1,3.73,35,28.3,Striped bass,"usda, looked up","Fish, bass, striped, raw"
+WhiteCrappie,White Crappie,0.4,0.4,unchanged,0.16,159,142,1,0.0,1,1.12,35,31.0,Sunfish,"usda, looked up","Fish, sunfish, pumpkin seed, raw"
+WildEggs,Wild Eggs,0.1,0.06,typical large egg in its shell,0.0528,63,75.5,0.32,0.38,4.18,5.02,5.55,6.63,Whole egg,"usda, looked up","Egg, whole, raw, fresh"
+WildGarlic2,Wild Garlic,0.1,0.05,bunch,0.05,0.1,20.0,0,3.75,0,0.3,0,1.4,Fresh leaves / flowers,estimate,
+WildGarlicDried,Wild Garlic (Dried),0.1,0.0075,linked: the 50 g fresh bunch after losing about 85% water,0.0075,0.1,21.8,0,4.5,0,0.3,0,1.05,Dried leaves / flowers,estimate,
+Wine,White Wine,0.3,0.55,estimate for 1 L: a 750 ml bottle is 400 to 550 g,,,,,,,,,,,,
+Wine2,Red Wine,0.3,0.55,estimate for 1 L: a 750 ml bottle is 400 to 550 g,,,,,,,,,,,,
+Wine2Open,Red Wine (Open),0.3,0.55,estimate for 1 L: a 750 ml bottle is 400 to 550 g,,,,,,,,,,,,
+WineAged,Bottle of Fine Red Wine,1,0.55,estimate for 1 L: a 750 ml bottle is 400 to 550 g,,,,,,,,,,,,
+WineBox,Boxed Red Wine,0.2,0.03,estimate: 1 L carton,,,,,,,,,,,,
+WineOpen,White Wine (Open),0.3,0.55,estimate for 1 L: a 750 ml bottle is 400 to 550 g,,,,,,,,,,,,
+WineRed_Boxed,Box of Red Wine,6.5,9.6,linked: 6 full bottles of 1.55 kg and the box,,,,,,,,,,,,
+WineScrewtop,Cheap Red Wine,1,0.55,estimate for 1 L: a 750 ml bottle is 400 to 550 g,,,,,,,,,,,,
+WineWhite_Boxed,Box of White Wine,6.5,9.6,linked: 6 full bottles of 1.55 kg and the box,,,,,,,,,,,,
+WinterBerry,Berries,0.1,0.1,handful; one find gives 1 to 4 of these,0.1,23,50.0,5,12.0,0,0.4,4,0.9,Wild berries,estimate,
+Worm,Worm,0.01,0.003,typical,0.003,3,1.95,0,0.06,0.1,0.05,0.5,0.32,Earthworm / leech,estimate,
+Yeast,Yeast,0.2,0.007,label 1/4 oz packet,,,,,,,,,,,,
+YellowPerch,Yellow Perch,0.4,0.4,unchanged,0.16,159,146,1,0.0,1,1.47,35,31.0,Perch,"usda, looked up","Fish, perch, mixed species, raw"
+Yoghurt,Yogurt,0.3,0.3,unchanged,0.3,30,183,1,14.0,1,9.75,5,10.4,"Whole-milk yogurt, plain","usda, looked up","Yogurt, plain, whole milk"
+Zucchini,Zucchini,0.3,0.3,unchanged,0.285,33,48.4,6.1,8.86,0.63,0.91,2.37,3.45,Zucchini,"usda, looked up","Squash, summer, zucchini, includes skin, raw"
+cheese_powdered,Cheese Powder,0.1,0.042,estimate: 1.5 oz packet,0.042,130,202,20.7,14.7,9.7,11.8,21,8.4,Cheese powder,estimate,

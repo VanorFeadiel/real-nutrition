@@ -1,0 +1,80 @@
+# Food groups. Letters with tenths of the food's mass: S5P3V2 = half starch, 30% protein food, 20% vegetables. A single letter = all of it.
+# V vegetables and mushrooms, F fruit, S starch, P protein foods (meat, fish, eggs, beans, tofu), D dairy, J junk (candy, pastry, chips, alcohol), N neutral (butter, lard, herbs, condiments)
+# +H = its fat is healthy fat (all of it, or +H4 = 40%). It comes on top of the food's own group and is counted in grams of fat, not of food.
+# "type X" lines use the game's own FoodType. "item" lines win over them. "base" = what the dish itself adds to its ingredients. "fluid" = drinks.
+type V = Vegetables Vegetable Greens HotPepper Mushroom
+type F = Fruits Berry Citrus
+type F5N5 = Juice
+type S = Bread Rice Pasta Thickener
+type P = Insect Meat Seafood Egg Poultry Beef Sausage Game Venison Bacon DogFood CatFood Bean
+type P+H = Fish Roe
+type N+H = Nut Seed Oil
+type D = Cheese Milk
+type J = Candy Chocolate Sugar
+type N = Dressing Herb Coffee Tea Stock Cocoa
+
+# starch
+item S = Potato CannedPotato CannedPotato2 CannedPotatoOpen CannedPotato_Box BagelPlain BagelPoppy BagelSesame BaguetteDough Biscuit BreadDough Dough BunsHamburger BunsHotdog Cornbread Crackers Cereal OatsRaw Oatmeal
+item S = BarleySeed RyeSeed WheatSeed PancakeMix Pancakes PancakesCraft PancakesRecipe Waffles WafflesRecipe PieDough RicePaper TacoShell Tortilla Toast Pretzel Muffintray_Biscuit PotatoPancakes GrahamCrackers
+item S = PastaBowl PastaBowlClay PastaPan PastaPanCopper PastaPot PastaPotForged RiceBowl RiceBowlClay RicePan RicePanCopper RicePot RicePotForged WaterPotPasta WaterPotForgedPasta WaterSaucepanPasta WaterSaucepanPastaCopper
+item S8D2 = CerealBowl
+item S5J5 = FrenchFries TatoDots Fries Frozen_FrenchFries Frozen_TatoDots
+# protein foods
+item P+H = AligatorGar BlackCrappie WhiteCrappie BlueCatfish ChannelCatfish FlatheadCatfish Bluegill FreshwaterDrum GreenSunfish RedearSunfish LargemouthBass SmallmouthBass SpottedBass StripedBass WhiteBass Muskellunge Paddlefish Sauger Walleye YellowPerch
+item P+H = BaitFish FishRoeSac CannedRoe CannedSardines CannedSardines_Box TunaTin TunaTin_Box Soybeans SoybeansSeed Tofu
+item P = FishFried TofuFried TinnedBeans TinnedBeans_Box DriedLentils Tadpole Leech Mussels Ladybug CannedCornedBeef CannedCornedBeef_Box Dogfood Dogfood_Box CatTreats Animal_Brain Animal_Brain_Small ChickenFoot ChickenFried
+item P = DeadBird DeadMouse DeadMousePups DeadMousePupsSkinned DeadMouseSkinned DeadRabbit DeadRat DeadRatBaby DeadRatBabySkinned DeadRatSkinned DeadSquirrel RatKing DehydratedMeatStick EggCarton HotdogPack PorkRinds
+item P7S3 = Frozen_ChickenNuggets Frozen_FishFingers Corndog ChickenNuggets FishFingers
+# vegetables
+item V = CannedBellPepper CannedBroccoli CannedCabbage CannedCarrots CannedCarrots2 CannedCarrots_Box CannedCorn CannedCorn_Box CannedEggplant CannedLeek CannedPeas CannedPeas_Box CannedRedRadish CannedTomato CannedTomato2 CannedTomato_Box
+item V = GriddlePanFriedVegetables PanFriedVegetables PanFriedVegetables2 PanFriedVegetablesForged HalloweenPumpkin Pumpkin PumpkinSliced PumpkinSmashed Squash Pickles Marinara TomatoPaste Seaweed Salad SaladClay Dip_Salsa
+item V7D3 = CannedMushroomSoup CannedMushroomSoup_Box CannedMushroomSoupOpen
+# fruit
+item F = FruitSalad FruitSaladClay CannedFruitCocktail CannedFruitCocktail_Box CannedPeaches CannedPeaches_Box CannedPineapple CannedPineapple_Box
+item F5N5 = CannedFruitBeverage CannedFruitBeverage_Box
+item F3J7 = JamFruit JamMarmalade CandiedApple PieApple PieBlueberry
+# healthy fats
+item N+H = PeanutButter SeedPaste SeedPasteBowl SesameOil
+item V+H = Avocado Guacamole Olives
+# dairy
+item D = CannedMilk CannedMilk_Box Yoghurt SourCream
+item D5J5 = Icecream IcecreamMelted ConeIcecream ConeIcecreamMelted ConeIcecreamToppings Dip_NachoCheese
+# mixed dishes
+item S4P3V3 = CannedBolognese CannedBolognese_Box CannedBologneseOpen
+item P8V2 = CannedChili CannedChili_Box CannedChiliOpen
+item S7D3 = Macandcheese Macandcheese_Box
+item S5P3V2 = Burger BurgerRecipe Burrito BurritoRecipe Taco TacoRecipe Sandwich BaguetteSandwich MeatSteamBun Springroll TVDinner Pie PiePrep PieWholeRaw
+item S6D2V2 = Pizza PizzaWhole PizzaRecipe
+item S6V2P2 = NoodleSoup RamenBowl
+item S7V3 = Perogies
+item P4V4S2 = CabbageRoll
+item V5P3S2 = SoupBowl SoupBowlClay PotOfSoup PotOfSoupRecipe PotForgedSoupRecipe BucketOfSoup TinnedSoup TinnedSoup_Box TinnedSoupOpen StewBowl StewBowlClay PotOfStew PotForgedStew BucketOfStew MysteryCan MysteryCan_Box DentedCan DentedCan_Box
+item S7P3 = Onigiri SushiEgg
+item S7P3+H = Maki SushiFish
+# junk
+item J = BakingTray_Muffin BakingTray_Muffin_Recipe CakeBatter CakeBlackForest CakeCarrot CakeCheeseCake CakeChocolate CakePrep CakeRaw CakeRedVelvet CakeSlice CakeStrawberryShortcake CandyPackage ChocoCakes Chocolate ChocolateCoveredCoffeeBeans Chocolate_HeartBox
+item J = CinnamonRoll Cone CookieChocolateChip CookieChocolateChipDough CookieJelly CookiesChocolate CookiesChocolateDough CookiesOatmeal CookiesOatmealDough CookiesShortbread CookiesShortbreadDough CookiesSugar CookiesSugarDough Creamocle Creamocle_Melted
+item J = Crisps Crisps2 Crisps3 Crisps4 CrispyRiceSquare Croissant Cupcake Danish DoughnutChocolate DoughnutFrosted DoughnutJelly DoughnutPlain FudgeePop FudgeePop_Melted Gingerbreadman Gum HiHis IcecreamSandwich IcecreamSandwich_Melted Icing JellyRoll LemonBar
+item J = Lollipop MapleSyrup Honey Marshmallows MintCandy Modjeska MuffinFruit MuffinGeneric Painauchocolat Peppermint PieKeyLime PieLemonMeringue PiePumpkin PieWholeRawSweet Plonkies Popsicle Popsicle_Melted QuaggaCakes ScoutCookies Smore SnoGlobes TortillaChips
+item S5J5 = Popcorn TortillaChipsBaked
+item S5J5+H4 = GranolaBar
+# neutral
+item N = BBQSauce BalsamicVinegar RiceVinegar Butter Margarine Lard Gravy GravyMix Hotsauce Ketchup Mustard MayonnaiseFull RemouladeFull Dip_Ranch Soysauce Wasabi Salt SeasoningSalt Pepper PowderedGarlic PowderedOnion Yeast
+item N = GingerPickled GingerRoot Ginseng Comfrey ComfreyDried Plantain PlantainDried Poppies Violets
+
+base S = Sandwich BaguetteSandwich BurgerRecipe BurritoRecipe TacoRecipe PizzaRecipe PizzaWhole Pizza PastaPan PastaPanCopper PastaPot PastaPotForged PastaBowl PastaBowlClay RicePan RicePanCopper RicePot RicePotForged RiceBowl RiceBowlClay
+base S = BreadDough Bread BreadSlices Toast WafflesRecipe Waffles PancakesRecipe Pancakes Oatmeal Pie PieWholeRaw
+base J = CakeRaw CakeSlice PieWholeRawSweet BakingTray_Muffin_Recipe MuffinGeneric ConeIcecreamToppings
+
+fluid D = CowMilk AnimalMilk SheepMilk
+fluid D5J5 = MilkChocolate
+fluid F5N5 = JuiceApple JuiceCranberry JuiceGrape JuiceLemon JuiceOrange
+fluid V5N5 = JuiceTomato
+fluid J = Beer Wine Champagne Port Sherry Cider Brandy Gin Rum Scotch Tequila Vodka Vermouth Whiskey CoffeeLiqueur Curacao Mead Grenadine Cola GingerAle SodaLime SodaPop SodaGrape SodaBlueberry SodaBubblegum SodaPineapple SodaStrewberry Honey SimpleSyrup JuiceFruitpunch SpiffoJuice
+fluid N = Coffee Tea Water TaintedWater CarbonatedWater ColaDiet
+# Isolated Isle and Lost Province. Every fish counts as fatty fish, as the game's own: a lean one just has little fat to count.
+Base F = Blackberry Blueberry Raspberry Cranberry Blackcurrant Redcurrant Gooseberry Elderberry Cloudberry Lingonberry Chokecherry BlackHuckleberry ClammyGroundCherry Juneberry Crowberry Bearberry Bunchberry TwistedStalk Hawberry Sumac
+Base P+H = AtlanticCod Haddock Pollack AtlanticHalibut SummerFlounder WinterFlounder AtlanticHerring AtlanticMackerel AtlanticSalmon StripedBass2 BrookTrout BrownTrout WhitePerch BrownBullheadCatfish SpinyDogfish RainbowSmelt AtlanticTomcod Gaspereau Lumpfish
+Base P = SoftShellClam Quahog BlueMussel Oyster2 Scallop Periwinkle AtlanticLobster SnowCrab GreenCrab LobsterMeat SnowCrabMeat GreenCrabMeat CookedSoftShellClam CookedQuahog CookedBlueMussel CookedOyster CookedScallop CookedPeriwinkle CookedLobster CookedSnowCrab CookedGreenCrab
+Base V = SugarKelp Kombu IrishMoss Dulse Rockweed Bladderwrack SeaLettuce SeaGrapes
+Base V = lp_CantharellusCibarius lp_GrifolaFondosa lp_MorchellaElata lp_AuriculariaAuricula lp_PleurotusLevis lp_CraterellusCornucopioides lp_LaetiporusSulphureus lp_BoletusEdulis lp_{TremellaMesenterica,PhaeotremellaFoliacea,GuepiniaHelvelloides} lp_{AgaricusArvensis,AgaricusCampestris} lp_{CalvatiaGigantea,CoprinellusMicaceus,CoprinusComatus,GomphidiusGlutinosus,GomphidiusSubroseus,HericiumAmericanum,HericiumCoralloides,HericiumErinaceus,HydnumRepandum,HypomycesLactifluorum,LactariusDeliciosus,LycoperdonPerlatum,MacrolepiotaProcera,MarasmiusOreades,RussulaClaroflava,RussulaLutea,RussulaXerampelina,SuillusGrevillei} lp_{AmanitaBisporigera,AmanitaBrunnescens,AmanitaMuscaria,AmanitaPhalloides,AmanitaVirosa,CantharellulaUmbonata,ChlorophyllumRhacodes,CollybiaNuda,ConocybeTenera,CoprinopsisAtramentaria,CortinariusEvernius,CortinariusMucosus,CrepidotusCesatii,CyptotramaChrysopepla,GalerinaMarginata,GenusGliophorus,HypholomaFasciculare,LaccariaLaccata,LacrymariaLacrymabunda,LactariusTabidus,LepiotaBrunneoincarnata,LepiotaClypeolaria,LycogalaEpidendrum,MycenaGalopus,OmphalotusIlludens,PanellusStipticus,PsilocybeSemilanceata,RussulaEmetica,SarcodonImbricatus,SclerodermaCitrinum,TricholomopsisDecora,TubariaFurfuracea} lp_{FomesExcavatus,FomitopsisBetulina,FomitopsisMounceae,GanodermaApplanatum,GanodermaTsugae,InonotusObliquus,IrpexLacteus,PhaeolusSchweinitzii,TrametesOchracea,TrametesVersicolor}

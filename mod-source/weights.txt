@@ -1,0 +1,285 @@
+# Real weights (1 game weight = 1 kg).  item ids = weight in kg | why
+# Foods not listed here keep the game's own weight.
+# Label = net weight printed on the usual US package or bar. Typical = usual size of one piece. Linked = follows from a craft recipe.
+
+# --- chocolate bars and sweets
+Chocolate_Butterchunkers = 0.054 | label 1.9 oz bar
+Chocolate_Crackle = 0.044 | label 1.55 oz bar
+Chocolate_Deux = 0.051 | label 1.79 oz, two fingers
+Chocolate_GalacticDairy = 0.052 | label 1.84 oz bar
+Chocolate_RoysPBPucks = 0.042 | label 1.5 oz, two cups
+Chocolate_Smirkers = 0.053 | label 1.86 oz bar
+Chocolate_SnikSnak = 0.042 | label 1.5 oz bar
+Chocolate = 0.044 | label 1.55 oz milk chocolate bar
+Chocolate_Candy = 0.048 | label 1.69 oz bag
+CandiedApple = 0.2 | typical medium apple plus sugar shell
+Candycane = 0.015 | typical standard cane
+Lollipop = 0.015 | typical
+MintCandy Peppermint = 0.005 | typical, one wrapped mint
+CandyPackage = 0.1 | linked: opens into 5 lollipops and 5 mints
+RockCandy = 0.025 | typical stick
+Modjeska = 0.02 | typical, one wrapped piece
+Gum = 0.015 | label 5-stick pack
+Smore = 0.045 | typical: 2 graham squares, 1 marshmallow, chocolate
+ScoutCookies = 0.255 | label 9 oz box
+BeefJerky = 0.085 | label 3 oz bag
+DehydratedMeatStick = 0.028 | label giant stick
+GranolaBar = 0.042 | label 1.5 oz pouch
+ChocoCakes = 0.08 | label twin pack
+Plonkies = 0.08 | label twin pack
+QuaggaCakes = 0.075 | label twin pack
+SnoGlobes HiHis = 0.1 | label twin pack
+Cupcake = 0.06 | typical frosted cupcake
+SunflowerSeeds = 0.02 | typical handful; a dried head gives 10
+
+# --- frozen treats
+ConeIcecream ConeIcecreamMelted = 0.1 | typical: one scoop and cone
+ConeIcecreamToppings = 0.12 | typical: one scoop, cone and toppings
+Cone = 0.01 | typical sugar cone
+Creamocle Creamocle_Melted FudgeePop FudgeePop_Melted = 0.075 | label 2.5 fl oz bar
+Popsicle Popsicle_Melted = 0.055 | label 1.75 fl oz pop
+IcecreamSandwich IcecreamSandwich_Melted = 0.07 | label
+
+# --- baked goods
+Biscuit = 0.06 | typical 2.5 inch biscuit
+Muffintray_Biscuit = 1.4 | linked: 1 kg tray + raw dough for 6 biscuits
+CookieChocolateChip = 0.06 | 1/6 of a tray, from the recipe's ingredients
+CookiesChocolate CookiesOatmeal CookiesShortbread CookiesSugar = 0.05 | 1/6 of a tray, from the recipe's ingredients
+CookieJelly Gingerbreadman = 0.04 | typical large bakery cookie
+CookieChocolateChipDough = 1.36 | linked: 1 kg tray + raw dough for 6 cookies
+CookiesChocolateDough CookiesOatmealDough CookiesShortbreadDough CookiesSugarDough = 1.3 | linked: 1 kg tray + raw dough for 6 cookies
+BunsHamburger_single BunsHotdog_single = 0.05 | typical bun
+BunsHamburger BunsHotdog = 0.2 | linked: pack of 4 buns
+CinnamonRoll = 0.08 | typical
+Cornbread = 0.065 | typical piece
+CrispyRiceSquare = 0.025 | label single bar
+Croissant = 0.06 | typical medium croissant
+Danish Painauchocolat = 0.07 | typical
+DoughnutPlain = 0.05 | typical
+DoughnutChocolate = 0.055 | typical
+DoughnutFrosted = 0.06 | typical
+DoughnutJelly = 0.085 | typical
+LemonBar = 0.05 | typical
+MuffinGeneric = 0.1 | 1/6 of a tray, from the recipe's ingredients
+MuffinFruit = 0.08 | typical muffin
+CakeBlackForest CakeCarrot CakeCheeseCake CakeChocolate CakeRedVelvet CakeStrawberryShortcake = 0.12 | typical slice
+CakeSlice = 0.18 | 1/5 of a home-made cake
+Pie PieApple PieBlueberry PieKeyLime PieLemonMeringue PiePumpkin = 0.15 | typical slice, 1/8 of a 9 inch pie
+TacoShell = 0.013 | typical hard shell
+Tortilla = 0.05 | typical 8 inch flour tortilla
+TortillaChipsBaked = 0.035 | linked: 1 tortilla minus its water
+
+# --- single servings
+Pizza = 0.15 | linked: 1/6 of a 14 inch pizza
+PizzaWhole = 0.9 | typical 14 inch cheese pizza
+PizzaRecipe = 0.7 | linked: flour, cheese and sauce the recipe uses, before toppings
+Hotdog = 0.1 | typical: 50 g bun and 50 g wiener
+Taco TacoRecipe = 0.1 | typical hard-shell taco
+Fries = 0.15 | typical large restaurant portion
+Ramen = 0.085 | label 3 oz pack
+
+# --- pantry
+BouillonCube = 0.005 | typical cube
+GravyMix = 0.025 | label 0.87 oz packet
+RicePaper = 0.01 | typical sheet
+Seaweed = 0.01 | typical small pack of nori sheets
+SugarPacket = 0.004 | typical packet
+Teabag2 = 0.002 | typical bag
+Yeast = 0.007 | label 1/4 oz packet
+Macandcheese = 0.496 | linked: opens into the 0.454 kg macaroni and 0.042 kg cheese powder items
+Processedcheese = 0.021 | typical slice
+Wasabi = 0.045 | label tube
+
+# --- eggs
+Egg EggBoiled WildEggs = 0.06 | typical large egg in its shell
+EggPoached = 0.05 | typical large egg without shell
+TurkeyEgg = 0.09 | typical
+EggCarton = 0.75 | linked: 12 eggs and the carton
+
+# --- fresh and dried herbs, flowers, spices
+Lavender Roses Poppies BlackSage CommonMallow Comfrey Plantain WildGarlic2 Violets GrapeLeaves = 0.05 | bunch
+BasilDried ChivesDried CilantroDried OreganoDried ParsleyDried RosemaryDried SageDried ThymeDried MintHerbDried ChamomileDried MarigoldDried = 0.003 | linked: the 21 g fresh bunch after losing about 85% water
+BlackSageDried CommonMallowDried ComfreyDried PlantainDried WildGarlicDried LavenderPetalsDried RosePetalsDried = 0.0075 | linked: the 50 g fresh bunch after losing about 85% water
+Seasoning_Basil Seasoning_Chives Seasoning_Cilantro Seasoning_Oregano Seasoning_Parsley Seasoning_Rosemary Seasoning_Sage Seasoning_Thyme = 0.02 | typical contents of a small spice jar
+PowderedGarlic PowderedOnion = 0.085 | label 3 oz jar
+FourLeafClover = 0.001 | typical
+Ginseng = 0.03 | typical root
+
+# --- small fruit and vegetables
+BerryBlack BerryBlue BerryGeneric1 BerryGeneric2 BerryGeneric3 BerryGeneric4 BerryGeneric5 BerryPoisonIvy BeautyBerry HollyBerry WinterBerry = 0.1 | handful; one find gives 1 to 4 of these
+Avocado = 0.2 | typical
+Garlic = 0.05 | typical head
+RedRadish = 0.02 | typical, one radish
+PepperHabanero = 0.008 | typical, one pepper
+PepperJalapeno = 0.014 | typical, one pepper
+PepperHabaneroDried = 0.001 | linked: dried from one pepper
+PepperJalapenoDried = 0.0015 | linked: dried from one pepper
+PoppySeed = 0.02 | typical seeds from a few dried pods
+PumpkinSeed = 0.05 | typical kernels from one pumpkin
+Acorn Rosehips = 0.035 | small handful; one find gives 3 to 6 of these, so 105 to 210 g
+
+# --- sliced and small meats
+Hotdog_single = 0.05 | typical wiener
+HotdogPack = 0.2 | linked: pack of 4 wieners
+BaconRashers = 0.075 | linked: 1/4 of the 0.3 kg bacon pack
+BaconBits = 0.019 | linked: 1/4 of a rasher
+BaloneySlice = 0.033 | linked: 1/6 of the 0.2 kg baloney
+SalamiSlice = 0.025 | linked: 1/4 of the 0.1 kg salami
+HamSlice = 0.25 | linked: 1/12 of the 3 kg ham, a thick ham steak
+ChickenWings = 0.1 | typical, one raw wing
+ChickenFillet = 0.2 | typical, one raw breast
+ChickenFoot = 0.035 | typical
+FrogMeat = 0.05 | typical pair of legs
+DeadMouse DeadMouseSkinned = 0.025 | typical
+DeadMousePups DeadMousePupsSkinned = 0.01 | typical litter
+Crayfish = 0.05 | typical large crayfish
+
+# --- insects and other small animals
+AmericanLadyCaterpillar BandedWoolyBearCaterpillar MonarchCaterpillar SawflyLarva SilkMothCaterpillar SwallowtailCaterpillar = 0.002 | typical
+Centipede Centipede2 Millipede Millipede2 Cockroach Grasshopper = 0.002 | typical
+Cricket Ladybug Pillbug = 0.001 | 1 g, the smallest weight used here (one is lighter)
+Maggots = 0.02 | small handful
+Termites = 0.01 | small handful
+Worm Leech Tadpole = 0.003 | typical
+Slug Slug2 = 0.005 | typical
+Snail = 0.01 | typical
+
+# --- cans: same weight as the other cans so mystery cans and boxes stay consistent
+Macandcheese_Box = 3.2 | linked: 6 packs of 0.496 kg and the box
+
+# --- version 1.1: larger foods
+Cabbage = 0.9 | typical medium head
+Cauliflower = 0.7 | typical medium head with leaves
+Broccoli = 0.5 | typical head with stalk
+Lettuce = 0.4 | typical head
+Eggplant = 0.5 | typical
+Daikon = 0.4 | typical
+Spinach = 0.3 | bunch
+Squash = 1 | typical butternut squash
+SugarBeet = 0.7 | typical
+BellPepper = 0.15 | typical
+GreenOnions = 0.1 | bunch
+Pickles = 0.065 | typical, one pickle
+Tofu = 0.4 | label 14 oz block
+Pumpkin = 4 | typical carving pumpkin
+PumpkinSliced = 0.4 | linked: 1/10 of the pumpkin
+PumpkinSmashed = 0.8 | linked: 1/5 of the pumpkin
+HalloweenPumpkin = 3 | linked: the 4 kg pumpkin, hollowed out
+Watermelon = 7 | typical
+WatermelonSliced = 0.7 | linked: 1/10 of the watermelon
+WatermelonSmashed = 1.4 | linked: 1/5 of the watermelon
+Pineapple = 1.5 | typical with crown and skin
+Grapefruit = 0.5 | typical
+Grapes = 0.4 | bunch
+Cherry = 0.1 | handful
+Apple Pear = 0.2 | typical
+Banana Orange = 0.18 | typical with skin
+Mango = 0.3 | typical
+Lemon = 0.11 | typical
+Lime = 0.08 | typical
+Dandelions Nettles Thistle = 0.05 | bunch; one find gives 3 to 6 of these, so 150 to 300 g
+Bread = 0.45 | label 1 lb loaf
+BreadSlices = 0.15 | linked: 1/3 of the loaf, about 5 slices
+Toast = 0.135 | linked: the bread slices after losing water
+BreadDough = 0.5 | linked: raw dough for the 0.45 kg loaf
+Flour2 Cornflour2 = 2 | label 2 kg bag; dough recipes then use a realistic amount of flour
+Coffee2 = 0.2 | label 7 oz jar of instant coffee
+DriedBlackBeans DriedChickpeas DriedKidneyBeans DriedLentils DriedSplitPeas DriedWhiteBeans = 0.9 | label 2 lb bag
+OilOlive OilVegetable = 0.45 | label 16 fl oz bottle
+ChickenWhole = 1.5 | typical raw bird
+Chicken = 0.35 | typical whole leg
+TurkeyWhole = 5.5 | typical raw bird
+TurkeyLegs = 0.9 | typical whole leg
+TurkeyWings = 0.35 | typical
+TurkeyFillet = 0.9 | typical half breast
+Ham = 3 | whole ham; the mod's recipe cuts 12 slices
+Salmon = 2 | small whole fish
+Lobster = 0.6 | typical 1.25 lb lobster
+Mussels = 0.3 | handful with shells
+Oysters = 0.5 | half a dozen small oysters with shells
+
+# --- version 1.2: dishes. The empty pan is part of the weight. The game adds 60% of the weight of each food put in the dish.
+CakeBatter = 0.95 | recipe: 267 g flour, 182 g sugar, 100 g fat, 2 eggs and 250 ml of milk
+CakePrep CakeRaw = 1.95 | 1 kg pan + 0.95 kg batter
+Guacamole = 0.12 | recipe: 1 avocado, 1 onion and 1 tomato make 5 portions
+PieDough = 0.45 | recipe: 333 g flour, fat and water
+PiePrep PieWholeRaw PieWholeRawSweet = 1.45 | 1 kg pan + 0.45 kg dough
+BakingTray_Muffin BakingTray_Muffin_Recipe = 1.6 | 1 kg tray + 6 muffins of 0.1 kg
+ShrimpFriedCraft = 0.2 | recipe: shrimp and 100 g flour
+
+# --- version 1.24: empty bottles, cans and cartons of drinks. The game adds 1 kg for each litre in them.
+# Looked up = from web sources (2026-12-29); estimate = scaled from those, or a typical size.
+BeerCan Pop Pop2 Pop3 SodaCan BeerCanEmpty PopEmpty Pop2Empty Pop3Empty = 0.015 | looked up: aluminium can, 14 to 17 g
+BeerBottle BeerImported BeerEmpty = 0.2 | looked up: 12 oz longneck, 180 to 200 g
+Wine Wine2 WineOpen Wine2Open WineAged WineScrewtop = 0.55 | estimate for 1 L: a 750 ml bottle is 400 to 550 g
+Port Sherry Vermouth Cider Grenadine = 0.55 | estimate: 1 L bottle, as wine
+Brandy CoffeeLiquer Curacao Gin Rum Scotch Tequila Vodka Whiskey = 0.6 | estimate for 1 L: a 750 ml bottle of spirits is 500 to 700 g
+BottleCrafted = 0.5 | estimate: 1 L glass bottle
+PopBottle PopBottleRare = 0.065 | looked up: 2 L plastic bottle, about 68 g before they were made lighter
+JuiceCranberry JuiceFruitpunch JuiceGrape JuiceLemon JuiceOrange JuiceTomato SimpleSyrup = 0.05 | estimate: 1 L plastic bottle
+WaterBottle MilkBottle = 0.04 | estimate: 1 L plastic bottle
+Milk WineBox = 0.03 | estimate: 1 L carton
+Milk_Personalsized MilkChocolate_Personalsized JuiceBox JuiceBoxApple JuiceBoxFruitpunch JuiceBoxOrange = 0.01 | estimate: small carton
+FountainCup FountainCupWater PlasticCup = 0.01 | estimate: disposable cup
+BeerPack = 3.1 | linked: 6 full bottles of 0.5 kg and the carrier
+BeerCanPack = 1.9 | linked: 6 full cans of 0.315 kg and the ring
+WineWhite_Boxed WineRed_Boxed = 9.6 | linked: 6 full bottles of 1.55 kg and the box
+
+# --- version 1.25: food tins. The food in them is the same as before; only the metal is lighter (it was 0.2 kg).
+TinCanEmpty WaterRationCanEmpty = 0.05 | estimate: steel tin for 0.3 kg of food
+CannedBolognese CannedBologneseOpen CannedCarrots2 CannedCarrotsOpen CannedChili CannedChiliOpen CannedCornedBeef CannedCornedBeefOpen CannedCorn CannedCornOpen CannedFruitCocktail CannedFruitCocktailOpen CannedFruitBeverage CannedFruitBeverageOpen CannedMilk CannedMilkOpen CannedMushroomSoup CannedMushroomSoupOpen CannedPeaches CannedPeachesOpen CannedPeas CannedPeasOpen CannedPineapple CannedPineappleOpen CannedPotato2 CannedPotatoOpen CannedTomato2 CannedTomatoOpen Dogfood DogfoodOpen TinnedBeans OpenBeans TinnedSoup TinnedSoupOpen MysteryCan DentedCan WaterRationCan = 0.35 | 0.3 kg of food or water and the tin
+CannedSardines CannedSardinesOpen TunaTin TunaTinOpen = 0.15 | 0.1 kg of food and the tin
+CannedBolognese_Box CannedCarrots_Box CannedChili_Box CannedCornedBeef_Box CannedCorn_Box CannedFruitCocktail_Box CannedFruitBeverage_Box CannedMilk_Box CannedMushroomSoup_Box CannedPeaches_Box CannedPeas_Box CannedPineapple_Box CannedPotato_Box CannedTomato_Box Dogfood_Box TinnedBeans_Box TinnedSoup_Box MysteryCan_Box DentedCan_Box WaterRationCan_Box = 2.3 | linked: 6 tins of 0.35 kg and the box
+CannedSardines_Box TunaTin_Box = 1.1 | linked: 6 tins of 0.15 kg and the box
+
+# --- version 1.33: the 75 weights that still came from an earlier comparison with another mod, worked out again from packages and pieces.
+# Looked up = seen in a store listing, a museum record or USDA's portion weights (2026-12-30). Label = usual US package, not looked up. Typical and estimate as above.
+Basil Chives Cilantro MintHerb Oregano Parsley Rosemary Sage Thyme = 0.021 | looked up: 0.75 oz, the standard pack of fresh herbs
+Chamomile Marigold = 0.021 | typical small bunch, as the fresh herbs
+LemonGrass = 0.067 | looked up: USDA, 1 cup chopped
+GingerRoot = 0.05 | estimate: a 3 inch piece, from USDA's 2.2 g a slice
+Peach = 0.155 | looked up: USDA medium peach, 150 g, plus the stone
+CandyCaramels = 0.048 | label 1.7 oz bag
+CandyCorn = 0.12 | looked up: 4.2 oz bag
+CandyGummyfish = 0.088 | looked up: 3.1 oz box
+CandyMolasses = 0.056 | typical: 8 wrapped pieces of 7 g
+CandyNovapops = 0.032 | looked up: 1.14 oz roll of hard candy
+HardCandies = 0.04 | typical: 8 wrapped pieces of 5 g
+Jujubes = 0.156 | looked up: 5.5 oz box
+LicoriceBlack LicoriceRed = 0.07 | label 2.5 oz pack
+Marshmallows = 0.056 | typical handful: 8 large ones of 7 g
+ChocolateCoveredCoffeeBeans = 0.043 | label 1.5 oz bag
+Crackers = 0.113 | label: one sleeve, a quarter of a 1 lb box
+Crisps Crisps2 Crisps3 Crisps4 TortillaChips = 0.17 | label 6 oz bag
+Popcorn = 0.094 | looked up: 3.3 oz microwave bag
+PorkRinds = 0.085 | label 3 oz bag
+Peanuts DriedApricots = 0.17 | label 6 oz bag
+Dip_NachoCheese Dip_Ranch = 0.255 | label 9 oz
+Icecream IcecreamMelted = 0.265 | label: a pint, 4 half cups of 66 g
+Icing = 0.12 | label 4.25 oz tube
+TVDinner = 0.312 | looked up: 11 oz, Swanson turkey dinner of the 1960s
+Frozen_ChickenNuggets Frozen_FishFingers Frozen_FrenchFries Frozen_TatoDots = 0.6 | linked: the game opens a bag into 3 portions of 0.2 kg
+MincedMeat = 0.454 | label 1 lb pack
+MeatPatty = 0.454 | linked: the game makes it from a whole pack of ground beef
+Caviar = 0.057 | looked up: 2 oz tin
+Cereal = 0.34 | label 12 oz box
+OatsRaw = 0.51 | label 18 oz canister
+Pasta Macaroni = 0.454 | label 1 lb box
+Rice Cornmeal2 = 0.907 | label 2 lb bag
+PancakeMix = 0.454 | label 1 lb box
+CocoaPowder = 0.227 | label 8 oz tin
+cheese_powdered = 0.042 | estimate: 1.5 oz packet
+Sugar SugarBrown = 0.454 | label 1 lb box
+SugarCubes = 0.012 | typical: 5 cubes of 2.3 g
+Salt = 0.113 | label 4 oz shaker
+Pepper = 0.085 | label 3 oz tin
+Cinnamon = 0.067 | looked up: 2.37 oz jar
+Capers = 0.1 | label 3.5 oz jar
+Honey JamFruit JamMarmalade PeanutButter = 0.34 | label 12 oz jar
+Hotsauce = 0.15 | label 5 fl oz bottle
+Ketchup = 0.397 | looked up: 14 oz bottle
+Mustard = 0.227 | looked up: 8 oz bottle
+Marinara = 0.397 | label 14 oz jar; about what 2 tomatoes and 0.1 L of water give
+MapleSyrup = 0.315 | label 8 fl oz bottle
+Margarine = 0.227 | label 8 oz tub
+TomatoPaste = 0.17 | looked up: USDA, 6 oz can

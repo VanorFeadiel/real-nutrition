@@ -1,0 +1,465 @@
+module Base
+{
+	fluid CowMilk
+	{
+		Properties
+		{
+			Calories = 629.0,
+			Carbohydrates = 49.5,
+			Lipids = 33.5,
+			Proteins = 32.5,
+		}
+	}
+
+	fluid AnimalMilk
+	{
+		Properties
+		{
+			Calories = 629.0,
+			Carbohydrates = 49.5,
+			Lipids = 33.5,
+			Proteins = 32.5,
+		}
+	}
+
+	fluid SheepMilk
+	{
+		Properties
+		{
+			Calories = 1119.0,
+			Carbohydrates = 55.5,
+			Lipids = 72.5,
+			Proteins = 62.0,
+		}
+	}
+
+	fluid MilkChocolate
+	{
+		Properties
+		{
+			Calories = 877.0,
+			Carbohydrates = 109.0,
+			Lipids = 35.8,
+			Proteins = 33.5,
+		}
+	}
+
+	fluid Beer
+	{
+		Properties
+		{
+			Calories = 432.0,
+			Carbohydrates = 35.6,
+			Lipids = 0.0,
+			Proteins = 4.6,
+		}
+	}
+
+	fluid Wine
+	{
+		Properties
+		{
+			Calories = 828.0,
+			Carbohydrates = 27.1,
+			Lipids = 0.0,
+			Proteins = 0.7,
+		}
+	}
+
+	fluid Champagne
+	{
+		Properties
+		{
+			Calories = 828.0,
+			Carbohydrates = 27.1,
+			Lipids = 0.0,
+			Proteins = 0.7,
+		}
+	}
+
+	fluid Port
+	{
+		Properties
+		{
+			Calories = 1595.0,
+			Carbohydrates = 136.0,
+			Lipids = 0.0,
+			Proteins = 2.0,
+		}
+	}
+
+	fluid Sherry
+	{
+		Properties
+		{
+			Calories = 1515.0,
+			Carbohydrates = 116.0,
+			Lipids = 0.0,
+			Proteins = 2.0,
+		}
+	}
+
+	fluid Cider
+	{
+		Properties
+		{
+			Calories = 560.0,
+			Carbohydrates = 59.2,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Brandy
+	{
+		Properties
+		{
+			Calories = 2171.0,
+			Carbohydrates = 0.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Gin
+	{
+		Properties
+		{
+			Calories = 2171.0,
+			Carbohydrates = 0.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Rum
+	{
+		Properties
+		{
+			Calories = 2171.0,
+			Carbohydrates = 0.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Scotch
+	{
+		Properties
+		{
+			Calories = 2171.0,
+			Carbohydrates = 0.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Tequila
+	{
+		Properties
+		{
+			Calories = 2171.0,
+			Carbohydrates = 0.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Vodka
+	{
+		Properties
+		{
+			Calories = 2171.0,
+			Carbohydrates = 0.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Whiskey
+	{
+		Properties
+		{
+			Calories = 2171.0,
+			Carbohydrates = 0.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid CoffeeLiqueur
+	{
+		Properties
+		{
+			Calories = 3440.0,
+			Carbohydrates = 220.0,
+			Lipids = 165.0,
+			Proteins = 29.5,
+		}
+	}
+
+	fluid Grenadine
+	{
+		Properties
+		{
+			Calories = 3626.0,
+			Carbohydrates = 905.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Cola
+	{
+		Properties
+		{
+			Calories = 436.0,
+			Carbohydrates = 108.0,
+			Lipids = 2.6,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid GingerAle
+	{
+		Properties
+		{
+			Calories = 351.0,
+			Carbohydrates = 90.3,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid SodaLime
+	{
+		Properties
+		{
+			Calories = 427.0,
+			Carbohydrates = 108.0,
+			Lipids = 0.0,
+			Proteins = 0.9,
+		}
+	}
+
+	fluid SodaPop
+	{
+		Properties
+		{
+			Calories = 427.0,
+			Carbohydrates = 108.0,
+			Lipids = 0.0,
+			Proteins = 0.9,
+		}
+	}
+
+	fluid SodaGrape
+	{
+		Properties
+		{
+			Calories = 451.0,
+			Carbohydrates = 117.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid SodaBlueberry
+	{
+		Properties
+		{
+			Calories = 503.0,
+			Carbohydrates = 129.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid SodaBubblegum
+	{
+		Properties
+		{
+			Calories = 503.0,
+			Carbohydrates = 129.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid SodaPineapple
+	{
+		Properties
+		{
+			Calories = 503.0,
+			Carbohydrates = 129.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid SodaStrewberry
+	{
+		Properties
+		{
+			Calories = 503.0,
+			Carbohydrates = 129.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Coffee
+	{
+		Properties
+		{
+			Calories = 10.0,
+			Carbohydrates = 0.0,
+			Lipids = 0.2,
+			Proteins = 1.2,
+		}
+	}
+
+	fluid Tea
+	{
+		Properties
+		{
+			Calories = 10.0,
+			Carbohydrates = 3.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Honey
+	{
+		Properties
+		{
+			Calories = 4356.0,
+			Carbohydrates = 1181.0,
+			Lipids = 0.0,
+			Proteins = 4.3,
+		}
+	}
+
+	fluid JuiceApple
+	{
+		Properties
+		{
+			Calories = 482.0,
+			Carbohydrates = 118.0,
+			Lipids = 1.4,
+			Proteins = 1.1,
+		}
+	}
+
+	fluid JuiceCranberry
+	{
+		Properties
+		{
+			Calories = 577.0,
+			Carbohydrates = 145.0,
+			Lipids = 1.1,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid JuiceFruitpunch
+	{
+		Properties
+		{
+			Calories = 503.0,
+			Carbohydrates = 125.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid SpiffoJuice
+	{
+		Properties
+		{
+			Calories = 503.0,
+			Carbohydrates = 125.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid JuiceGrape
+	{
+		Properties
+		{
+			Calories = 641.0,
+			Carbohydrates = 158.0,
+			Lipids = 1.4,
+			Proteins = 4.0,
+		}
+	}
+
+	fluid JuiceLemon
+	{
+		Properties
+		{
+			Calories = 227.0,
+			Carbohydrates = 71.1,
+			Lipids = 2.5,
+			Proteins = 3.6,
+		}
+	}
+
+	fluid JuiceOrange
+	{
+		Properties
+		{
+			Calories = 472.0,
+			Carbohydrates = 109.0,
+			Lipids = 2.1,
+			Proteins = 7.3,
+		}
+	}
+
+	fluid JuiceTomato
+	{
+		Properties
+		{
+			Calories = 175.0,
+			Carbohydrates = 36.3,
+			Lipids = 3.0,
+			Proteins = 8.7,
+		}
+	}
+
+	fluid Curacao
+	{
+		Properties
+		{
+			Calories = 3130.0,
+			Carbohydrates = 236.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid Mead
+	{
+		Properties
+		{
+			Calories = 490.0,
+			Carbohydrates = 40.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+	fluid SimpleSyrup
+	{
+		Properties
+		{
+			Calories = 2380.0,
+			Carbohydrates = 615.0,
+			Lipids = 0.0,
+			Proteins = 0.0,
+		}
+	}
+
+}
