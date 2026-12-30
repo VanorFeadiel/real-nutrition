@@ -1,6 +1,6 @@
 # Real Nutrition for Project Zomboid (Build 42)
 
-Food that weighs and feeds what it should, and a body that notices how you eat. Not published yet.
+Food that weighs and feeds what it should, and a body that notices how you eat. **In testing**, and not on the Steam Workshop yet.
 
 | Folder | What it is |
 |---|---|
@@ -20,7 +20,7 @@ Food that weighs and feeds what it should, and a body that notices how you eat. 
 
 Copy `RealWeightsNutrition` and `RealNutrition` into `Zomboid\mods` in your user folder, then switch both on in the game's mod list.
 
-Made for single player and tested on 42.23. Multiplayer has not been tested. Do not use it with Real Calories or other mods that replace hunger, thirst or nutrition.
+Made for single player on 42.23. The automatic tests pass, but the latest versions have had little testing in actual play, so back up your save first. Multiplayer has not been tested. Do not use it with Real Calories or other mods that replace hunger, thirst or nutrition.
 
 ## Supported mods
 
