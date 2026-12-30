@@ -24,9 +24,50 @@ The game adds 1 kg for each litre inside. Alcohol+ gives about the weight of a f
 
 Every bottle and can by name: [mod-food-values.csv](mod-food-values.csv) (the lines that start with AlcoholPlus). Cocktail glasses keep their weight.
 
-## Nutrition of 46 drinks and cocktails
+## Nutrition of 28 cocktails, per glass
 
-Per litre: kcal / g of carbohydrates / g of fat / g of protein.
+A cocktail is a glass of 0.2 L, always full. **These are the values of one whole glass**: kcal / g of carbohydrates / g of fat / g of protein. Drinking half gives half.
+
+The new values are what the recipe uses up. Alcohol alone gives about 130 kcal for each 60 ml of spirits; the rest is liqueur, sugar, juice and soda. The game cannot take less than about 15 g of sugar at a time, so the cocktails made with sugar are sweeter than in a real bar.
+
+| Cocktail | In Alcohol+ | With this mod | What the recipe uses |
+|---|---|---|---|
+| Sex on the Beach | 44 / 6 / 0 / 0 | 262 / 32 / 1 / 2 | 60 ml vodka + 70 ml orange juice + 70 ml cranberry juice + 1 whole peach |
+| Negroni Sbagliato | 38 / 3 / 0 / 0 | 224 / 15 / 0 / 0 | 60 ml aperitif + 60 ml vermouth + 80 ml champagne |
+| Negroni | 42 / 3 / 0 / 0 | 288 / 13 / 0 / 0 | 60 ml gin + 60 ml aperitif + 60 ml vermouth |
+| Aperol Spritz | 32 / 4 / 0 / 0 | 174 / 14 / 0 / 0 | 60 ml aperitif + 100 ml champagne + 40 ml water |
+| Mojito | 36 / 4 / 0 / 0 | 266 / 35 / 0 / 1 | 60 ml rum + 40 ml lemon juice + 80 ml water + 1 bunch mint + 30 g sugar |
+| Margarita | 40 / 4 / 0 / 0 | 267 / 13 / 0 / 0 | 60 ml tequila + 40 ml curacao + 50 ml lemon juice |
+| Cosmopolitan | 39 / 4 / 0 / 0 | 266 / 18 / 0 / 0 | 60 ml vodka + 30 ml curacao + 60 ml cranberry juice + 30 ml lemon juice |
+| Tequila Sunrise | 43 / 5 / 0 / 0 | 286 / 38 / 0 / 1 | 60 ml tequila + 100 ml orange juice + 30 ml grenadine |
+| Old Fashioned | 42 / 2 / 0 / 0 | 380 / 36 / 0 / 0 | 100 ml whiskey + 30 ml aperitif + 30 g sugar |
+| Whiskey Sour | 40 / 4 / 0 / 0 | 283 / 29 / 0 / 0 | 80 ml whiskey + 60 ml lemon juice + 40 ml simple syrup |
+| Long Island Iced Tea | 52 / 5 / 0 / 0 | 295 / 9 / 0 / 0 | 30 ml vodka + 30 ml gin + 30 ml rum + 30 ml tequila + 80 ml cola |
+| Espresso Martini | 43 / 4 / 0 / 0 | 303 / 11 / 8 / 2 | 60 ml vodka + 50 ml coffee liqueur + 70 ml coffee |
+| White Russian | 62 / 5 / 0 / 0 | 387 / 17 / 13 / 4 | 60 ml vodka + 60 ml coffee liqueur + 80 ml milk |
+| Bloody Mary | 34 / 3 / 0 / 0 | 156 / 6 / 0 / 1 | 60 ml vodka + 120 ml tomato juice + 20 ml lemon juice |
+| Cuba Libre | 39 / 5 / 0 / 0 | 187 / 14 / 0 / 0 | 60 ml rum + 120 ml cola + 20 ml lemon juice |
+| Blue Lagoon | 40 / 5 / 0 / 0 | 298 / 20 / 0 / 0 | 60 ml vodka + 40 ml curacao + 100 ml lime soda |
+| Pina Colada | 58 / 7 / 0 / 0 | 273 / 23 / 0 / 0 | 60 ml rum + 40 ml fruit liqueur + 100 ml pineapple soda |
+| Caipirinha | 40 / 4 / 0 / 0 | 311 / 37 / 0 / 0 | 80 ml cachaca + 1 whole lime + 30 g sugar |
+| Irish Coffee | 42 / 4 / 0 / 0 | 215 / 17 / 1 / 1 | 60 ml whiskey + 100 ml coffee + 40 ml milk + 15 g sugar |
+| Moscow Mule | 36 / 4 / 0 / 0 | 200 / 20 / 0 / 0 | 60 ml vodka + 140 ml ginger ale + 1 whole lime |
+| Gin and Tonic | 30 / 2 / 0 / 0 | 200 / 20 / 0 / 0 | 60 ml gin + 140 ml tonic water + 1 whole lime |
+| Fernet con Cola | 35 / 5 / 0 / 0 | 211 / 23 / 0 / 0 | 60 ml herbal liqueur + 140 ml cola |
+| Dark 'n' Stormy | 39 / 5 / 0 / 0 | 200 / 20 / 0 / 0 | 60 ml rum + 140 ml ginger ale + 1 whole lime |
+| Black Russian | 48 / 4 / 0 / 0 | 380 / 13 / 10 / 2 | 80 ml vodka + 60 ml coffee liqueur |
+| Spritz Veneziano | 29 / 3 / 0 / 0 | 174 / 14 / 0 / 0 | 60 ml aperitif + 100 ml champagne + 40 ml water |
+| Paloma | 35 / 4 / 0 / 0 | 200 / 20 / 0 / 0 | 60 ml tequila + 140 ml tonic water + 1 whole lime |
+| Grog | 30 / 3 / 0 / 0 | 252 / 22 / 0 / 0 | 80 ml rum + 120 ml water + 1 whole lime + 15 g sugar |
+| Yorsh | 38 / 2 / 0 / 0 | 191 / 5 / 0 / 1 | 140 ml beer + 60 ml vodka |
+
+The game stores these values per litre, which is five glasses. The files of both mods have them that way: a Mojito is 1329 kcal per litre, so 266 a glass.
+
+The fat in Espresso Martini, White Russian and Black Russian comes from the game's own coffee liqueur, which is the kind made with cream.
+
+## Nutrition of 18 other drinks, per litre
+
+A litre is about 23 shots of 44 ml: divide by that for a shot, or by 3 for a small beer. kcal / g of carbohydrates / g of fat / g of protein.
 
 | Drink | In Alcohol+ | With this mod | Based on |
 |---|---|---|---|
@@ -48,36 +89,6 @@ Per litre: kcal / g of carbohydrates / g of fat / g of protein.
 | Wheat beer, 5.2% | 460 / 38 / 0 / 0 | 451 / 38 / 0 / 5 | 5.2% alcohol; the mod's carbs, protein as in beer |
 | Kvass, 1.2% | 320 / 55 / 0 / 0 | 282 / 55 / 0 / 1 | 1.2% alcohol; the mod's carbs; Ochakovo is listed at 24 to 30 kcal per 100 ml |
 | Mead, 14%: Alcohol+ makes the game's mead stronger | 1450 / 95 / 0 / 0 | 1133 / 95 / 0 / 0 | 14.0% alcohol; the mod's 95 g of sugar |
-| Sex on the Beach | 220 / 28 / 0 / 0 | 1309 / 160 / 2.97 / 9.34 | sum of the ingredients: Vodka .06 + JuiceOrange .07 + JuiceCranberry .07 + Peach 1 |
-| Negroni Sbagliato | 190 / 16 / 0 / 0 | 1119 / 74.7 / 0 / 0.28 | sum of the ingredients: Aperitif .06 + Vermouth .06 + Champagne .08 |
-| Negroni | 210 / 14 / 0 / 0 | 1439 / 63.9 / 0 / 0 | sum of the ingredients: Gin .06 + Aperitif .06 + Vermouth .06 |
-| Aperol Spritz | 160 / 18 / 0 / 0 | 869 / 67.6 / 0 / 0.35 | sum of the ingredients: Aperitif .06 + Champagne .1 + Water .04 |
-| Mojito | 180 / 22 / 0 / 0 | 1329 / 174 / 1.26 / 4.18 | sum of the ingredients: Rum .06 + JuiceLemon .04 + Water .08 + MintHerb 1 + Sugar 2u |
-| Margarita | 200 / 18 / 0 / 0 | 1334 / 65 / 0.62 / 0.9 | sum of the ingredients: Tequila .06 + Curacao .04 + JuiceLemon .05 |
-| Cosmopolitan | 195 / 19 / 0 / 0 | 1328 / 89.4 / 0.69 / 0.54 | sum of the ingredients: Vodka .06 + Curacao .03 + JuiceCranberry .06 + JuiceLemon .03 |
-| Tequila Sunrise | 215 / 26 / 0 / 0 | 1431 / 190 / 1.05 / 3.67 | sum of the ingredients: Tequila .06 + JuiceOrange .1 + Grenadine .03 |
-| Old Fashioned | 210 / 10 / 0 / 0 | 1899 / 178 / 0 / 0 | sum of the ingredients: Whiskey .1 + Aperitif .03 + Sugar 2u |
-| Whiskey Sour | 200 / 20 / 0 / 0 | 1413 / 144 / 0.74 / 1.08 | sum of the ingredients: Whiskey .08 + JuiceLemon .06 + SimpleSyrup .04 |
-| Long Island Iced Tea | 260 / 24 / 0 / 0 | 1477 / 43 / 1.04 / 0 | sum of the ingredients: Vodka .03 + Gin .03 + Rum .03 + Tequila .03 + Cola .08 |
-| Espresso Martini | 215 / 22 / 0 / 0 | 1515 / 55 / 41.4 / 7.78 | sum of the ingredients: Vodka .06 + CoffeeLiqueur .05 + Coffee .07 |
-| White Russian | 310 / 24 / 0 / 0 | 1935 / 85.8 / 63 / 21.8 | sum of the ingredients: Vodka .06 + CoffeeLiqueur .06 + CowMilk .08 |
-| Bloody Mary | 170 / 16 / 0 / 0 | 779 / 28.9 / 2.03 / 5.6 | sum of the ingredients: Vodka .06 + JuiceTomato .12 + JuiceLemon .02 |
-| Cuba Libre | 195 / 24 / 0 / 0 | 936 / 71.6 / 1.8 / 0.36 | sum of the ingredients: Rum .06 + Cola .12 + JuiceLemon .02 |
-| Blue Lagoon | 200 / 24 / 0 / 0 | 1491 / 101 / 0 / 0.47 | sum of the ingredients: Vodka .06 + Curacao .04 + SodaLime .1 |
-| Pina Colada | 290 / 34 / 0 / 0 | 1367 / 116 / 0 / 0 | sum of the ingredients: Rum .06 + FruitLiqueur .04 + SodaPineapple .1 |
-| Caipirinha | 200 / 18 / 0 / 0 | 1555 / 187 / 0.67 / 2.35 | sum of the ingredients: Cachaca .08 + Lime 1 + Sugar 2u |
-| Irish Coffee | 210 / 18 / 0 / 0 | 1075 / 85.5 / 6.8 / 7.1 | sum of the ingredients: Whiskey .06 + Coffee .1 + CowMilk .04 + Sugar 1u |
-| Moscow Mule | 180 / 22 / 0 / 0 | 998 / 98.5 / 0.67 / 2.35 | sum of the ingredients: Vodka .06 + GingerAle .14 + Lime 1 |
-| Gin and Tonic | 150 / 12 / 0 / 0 | 998 / 98.8 / 0.67 / 2.35 | sum of the ingredients: Gin .06 + TonicWater .14 + Lime 1 |
-| Fernet con Cola | 175 / 24 / 0 / 0 | 1055 / 115 / 1.82 / 0 | sum of the ingredients: HerbalLiqueur .06 + Cola .14 |
-| Dark 'n' Stormy | 195 / 24 / 0 / 0 | 998 / 98.5 / 0.67 / 2.35 | sum of the ingredients: Rum .06 + GingerAle .14 + Lime 1 |
-| Black Russian | 240 / 18 / 0 / 0 | 1901 / 66 / 49.5 / 8.84 | sum of the ingredients: Vodka .08 + CoffeeLiqueur .06 |
-| Spritz Veneziano | 145 / 14 / 0 / 0 | 869 / 67.6 / 0 / 0.35 | sum of the ingredients: Aperitif .06 + Champagne .1 + Water .04 |
-| Paloma | 175 / 22 / 0 / 0 | 998 / 98.8 / 0.67 / 2.35 | sum of the ingredients: Tequila .06 + TonicWater .14 + Lime 1 |
-| Grog | 150 / 16 / 0 / 0 | 1262 / 111 / 0.67 / 2.35 | sum of the ingredients: Rum .08 + Water .12 + Lime 1 + Sugar 1u |
-| Yorsh | 190 / 12 / 0 / 0 | 954 / 24.9 / 0 / 3.23 | sum of the ingredients: Beer .14 + Vodka .06 |
-
-The fat in Espresso Martini, White Russian and Black Russian comes from the game's own coffee liqueur, which is the kind made with cream.
 
 ## Food groups
 
