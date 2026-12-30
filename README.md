@@ -25,7 +25,7 @@ Made for single player on 42.23. The automatic tests pass, but the latest versio
 ## Supported mods
 
 - **Isolated Isle** and **Lost Province**, with permission from their author, Oppolla.
-- **Alcohol+**, with permission from its author, tropiks. See [what changes](alcohol-plus-changes.md).
+- **Alcohol+**, with or without its two 1993 Lore Accurate add-ons, with permission from its author, tropiks. See [what changes](alcohol-plus-changes.md).
 
 None of their files are included: you still need their mods. Please report weight or nutrition problems here, not to them.
 

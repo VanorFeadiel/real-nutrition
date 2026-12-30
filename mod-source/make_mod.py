@@ -7,7 +7,7 @@ Hunger is only changed for the whole ham.
 import itertools, csv, glob, json, os, re, shutil, sys
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(H)
 PZ = r"C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid\media"
-MODID, NAME, VERSION = "RealWeightsNutrition", "Real Weights and Nutrition", "1.33.1"
+MODID, NAME, VERSION = "RealWeightsNutrition", "Real Weights and Nutrition", "1.34"
 OUT = os.path.join(ROOT, MODID)
 
 def parse(path):
@@ -287,6 +287,35 @@ def food_table(mod):
 MOD_FOODS = {os.path.basename(p)[:-4]: food_table(os.path.basename(p)[:-4]) for p in sorted(glob.glob(os.path.join(H, "mods", "foods", "*.txt")))}
 # After the foods: some drinks are sums of them (powders).
 MOD_DRINKS = {os.path.basename(p)[:-4]: drink_table(os.path.join("mods", os.path.basename(p)), FLUID) for p in sorted(glob.glob(os.path.join(H, "mods", "*.txt")))}
+# Recipes of other mods that use other amounts with ours: text of the recipe, the text it gets. Fruit without ItemCount is taken by hunger units: 2 of a lime are a wedge of 16 g, 3 of a peach a quarter of it.
+# The cocktails of Alcohol+: all that goes in must fit in the 0.2 L of the glass. They poured 0.2 L and then added a whole lime or peach, and up to 30 g of sugar; one unit (15 g) is the least the game can take.
+SUGAR, LIME = ("item 2 tags[base:sugar]", "item 1 tags[base:sugar]"), ("item 1 [Base.Lime] flags[ItemCount]", "item 2 [Base.Lime]")
+NEW_AMOUNTS = {"AlcoholPlus": {
+    "MakeCocktail_SexOnTheBeach": [("-fluid 0.07 [JuiceOrange", "-fluid 0.05 [JuiceOrange"), ("-fluid 0.07 [JuiceCranberry", "-fluid 0.05 [JuiceCranberry"), ("item 1 [Base.Peach] flags[ItemCount]", "item 3 [Base.Peach]")],
+    "MakeCocktail_Mojito": [("-fluid 0.08 [Water", "-fluid 0.06 [Water"), SUGAR], "MakeCocktail_OldFashioned": [SUGAR], "MakeCocktail_Caipirinha": [SUGAR], "MakeCocktail_IrishCoffee": [("-fluid 0.1 [Coffee", "-fluid 0.09 [Coffee")],
+    "MakeCocktail_MoscowMule": [("-fluid 0.14 [GingerAle", "-fluid 0.12 [GingerAle"), LIME], "MakeCocktail_DarkAndStormy": [("-fluid 0.14 [GingerAle", "-fluid 0.12 [GingerAle"), LIME],
+    "MakeCocktail_GinAndTonic": [("-fluid 0.14 [TonicWater", "-fluid 0.12 [TonicWater"), LIME], "MakeCocktail_Paloma": [("-fluid 0.14 [TonicWater", "-fluid 0.12 [TonicWater"), LIME],
+    "MakeCocktail_Grog": [("-fluid 0.12 [Water", "-fluid 0.09 [Water"), LIME],
+}}
+VOLUME = {}   # cocktail: ml in the glass, with that mod's recipe and with ours
+def check_glasses(mod="AlcoholPlus", glass=200):
+    """every cocktail: our changes find their text once, the drinks table has what the recipe uses, and it all fits in the glass"""
+    t = open(os.path.join(WORKSHOP, MOD_DIRS[mod], "media", "scripts", "AlcoholPlus_Recipes.txt"), encoding="utf-8-sig").read(); seen = set()
+    for m in re.finditer(r"craftRecipe (MakeCocktail_(\w+))\s*\{(.*?)outputs", t, re.S):
+        texts = [m[3], m[3]]; seen.add(m[1])
+        for a, b in NEW_AMOUNTS[mod].get(m[1], []): assert texts[1].count(a) == 1, (m[1], a, texts[1].count(a)); texts[1] = texts[1].replace(a, b)
+        ml = []
+        for x in texts:
+            use = {n: float(q) for q, n in re.findall(r"-fluid ([\d.]+) \[(\w+)", x)}; v = sum(use.values()) * 1000
+            for q, n, whole in re.findall(r"item (\d+) \[Base\.(\w+)\]( flags\[ItemCount\])?", x):
+                k = float(q) / (1 if whole else abs(num(n, "hungerchange"))); use[n] = q if whole else q + "u"; v += k * weight(n) * 1000   # fruit: 1 g takes about 1 ml
+            for q in re.findall(r"item (\d+) tags\[base:sugar\]", x): use["Sugar"] = q + "u"; v += float(q) / abs(num("Sugar", "hungerchange")) * weight("Sugar") * 620   # dissolved: 0.62 ml a gram
+            ml.append(v)
+        table_ = {n: q if q[-1] == "u" or n in ("Peach", "Lime", "MintHerb") else float(q) for n, q in (p.split() for p in MOD_DRINKS[mod]["Cocktail_" + m[2]][1].split(": ")[1].split(" + "))}
+        same = {("Water" if n == "CarbonatedWater" else n): q for n, q in use.items()}; assert table_ == same, (m[1], table_, same)
+        assert ml[1] <= glass, (m[1], ml); VOLUME[m[2]] = ml
+    assert set(NEW_AMOUNTS[mod]) <= seen and len(seen) == 28, len(seen)
+if "AlcoholPlus" in MOD_DRINKS: check_glasses()
 def build():
     g = lambda x: f"{x:g}"
     if os.path.isdir(OUT): shutil.rmtree(OUT)
@@ -314,6 +343,8 @@ def build():
     ld = os.path.join(OUT, "42", "media", "lua", "shared"); os.makedirs(ld)
     rows = "\n".join(f"\t{m} = {{\n" + "\n".join(f"\t\t{i} = {{ {', '.join(f'{r(x):.1f}' for x in v)} }}," for i, (v, _) in d.items()) + "\n\t}," for m, d in MOD_DRINKS.items())
     food_rows = "\n".join(f"\t[\"{m}\"] = {{\n" + "\n".join(f'\t\t["{i}"] = {{ {"false" if e["w"] is None else g(e["w"])}{"".join(", " + g(r(x)) for x in e["vals"] or [])}{", " + g(e["hunger"]) if e.get("hunger") else ""} }},' for i, e in d.items()) + "\n\t}," for m, d in MOD_FOODS.items())
+    lua_find = lambda x: re.sub(r"\\? ", "%s+", re.sub(r"([-.\[\]()+*?^$%])", r"%\1", x))   # as a pattern of the game's Lua, whatever the spaces
+    amount_rows = "\n".join(f"\t{m} = {{\n" + "\n".join(f"\t\t{n} = {{ " + ", ".join(f'{{ "{lua_find(a)}", "{b}" }}' for a, b in e) + " }," for n, e in d.items()) + "\n\t}," for m, d in NEW_AMOUNTS.items())
     open(os.path.join(ld, "RealWeightsNutrition_OtherMods.lua"), "w", newline="\n").write(f"""-- Generated by make_mod.py: real nutrition for food and drinks added by other mods, used only when that mod is on.
 -- Runs after the game has read every mod's scripts, so the order of the mods doesn't matter.
 RealWeightsNutrition = RealWeightsNutrition or {{}};
@@ -333,6 +364,11 @@ local TWINS = {{ {", ".join(f'["{a}"] = "{b[0]}"' for a, b in TWINS.items())} }}
 
 -- mod id = {{ item = the empty shell it leaves, where that mod names one that doesn't exist }}
 local SHELLS = {{ {", ".join(f'["{m}"] = {{ ' + ", ".join(f'["{i}"] = "{x}"' for i, x in d.items()) + " }" for m, d in SHELLS.items())} }};
+
+-- mod id = {{ recipe = {{ text to find in it, what it becomes }}... }}: other amounts, so that all of it fits in the glass
+local AMOUNTS = {{
+{amount_rows}
+}};
 
 local function isOn(id)
 	local mods = getActivatedMods();
@@ -369,6 +405,31 @@ local function setShell(name, shell)
 	return true;
 end
 
+-- The game keeps the text of each recipe it has loaded. That text is loaded again with only our changes, so whatever else that mod has in it stays.
+local function loadAgain(recipe, name, texts)
+	recipe:PreReload();   -- this clears its name too
+	for _, text in ipairs(texts) do recipe:Load(name, text) end
+	recipe:OnScriptsLoaded(nil);
+end
+
+-- Other amounts in a recipe. If any of them is not the one we know, the recipe is left alone.
+function RealWeightsNutrition.setAmounts(name, changes)
+	local recipe = ScriptManager.instance:getCraftRecipe(name);
+	if not recipe then return false end
+	local bodies, texts, found = recipe:getLoadedScriptBodies(), {{}}, {{}};
+	for i = 1, bodies:size() - 1, 2 do   -- in pairs: the mod it comes from, then its text
+		local text = bodies:get(i);
+		for k, c in ipairs(changes) do
+			local new, n = string.gsub(text, c[1], c[2]);
+			text = new; found[k] = (found[k] or 0) + n;
+		end
+		texts[#texts + 1] = text;
+	end
+	for k in ipairs(changes) do if found[k] ~= 1 then return false end end
+	loadAgain(recipe, name, texts);
+	return true;
+end
+
 local function setAll(id, list, set, what)
 	local done, missing = 0, 0;
 	for name, v in pairs(list or {{}}) do
@@ -388,6 +449,7 @@ for id, foods in pairs(FOODS) do
 	if isOn(id) or TWINS[id] and isOn(TWINS[id]) then
 		setAll(isOn(id) and id or TWINS[id], foods, setFood, "foods");
 		setAll(id, SHELLS[id], setShell, "empty shells");
+		setAll(id, AMOUNTS[id], RealWeightsNutrition.setAmounts, "recipe amounts");
 	end
 end
 """)

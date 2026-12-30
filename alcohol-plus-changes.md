@@ -1,6 +1,6 @@
 # What Real Weights and Nutrition changes in Alcohol+
 
-Only while the game runs, and only when both mods are on. No file of Alcohol+ is changed or included. Alcohol strengths, recipes, names, icons and spawns stay as tropiks made them.
+Only while the game runs, and only when both mods are on. No file of Alcohol+ is changed or included. Alcohol strengths, names, icons and spawns stay as tropiks made them. Ten cocktail recipes use smaller amounts, listed below; if the recipe in Alcohol+ changes, ours leaves it alone. Works the same with the add-ons Lore Accurate (AlcoholPlus_Lore1993) and Lore Accurate Lite (AlcoholPlus_Lore1993_Lite): they only choose which drinks spawn, and we don't touch that.
 
 ## Empty weight of 664 bottles and cans
 
@@ -28,19 +28,19 @@ Every bottle and can by name: [mod-food-values.csv](mod-food-values.csv) (the li
 
 A cocktail is a glass of 0.2 L, always full. **These are the values of one whole glass**: kcal / g of carbohydrates / g of fat / g of protein. Drinking half gives half.
 
-The new values are what the recipe uses up. Alcohol alone gives about 130 kcal for each 60 ml of spirits; the rest is liqueur, sugar, juice and soda. The game cannot take less than about 15 g of sugar at a time, so the cocktails made with sugar are sweeter than in a real bar.
+The new values are what the recipe uses up. Alcohol alone gives about 130 kcal for each 60 ml of spirits; the rest is liqueur, sugar, juice and soda. The game cannot take less than about 15 g of sugar at a time, and a drink can't be told apart by its brand, so a substitute the recipe allows (diet cola, lime soda) gives the same values.
 
 | Cocktail | In Alcohol+ | With this mod | What the recipe uses |
 |---|---|---|---|
-| Sex on the Beach | 44 / 6 / 0 / 0 | 262 / 32 / 1 / 2 | 60 ml vodka + 70 ml orange juice + 70 ml cranberry juice + 1 whole peach |
+| Sex on the Beach | 44 / 6 / 0 / 0 | 197 / 16 / 0 / 1 | 60 ml vodka + 50 ml orange juice + 50 ml cranberry juice + a quarter peach |
 | Negroni Sbagliato | 38 / 3 / 0 / 0 | 224 / 15 / 0 / 0 | 60 ml aperitif + 60 ml vermouth + 80 ml champagne |
 | Negroni | 42 / 3 / 0 / 0 | 288 / 13 / 0 / 0 | 60 ml gin + 60 ml aperitif + 60 ml vermouth |
 | Aperol Spritz | 32 / 4 / 0 / 0 | 174 / 14 / 0 / 0 | 60 ml aperitif + 100 ml champagne + 40 ml water |
-| Mojito | 36 / 4 / 0 / 0 | 266 / 35 / 0 / 1 | 60 ml rum + 40 ml lemon juice + 80 ml water + 1 bunch mint + 30 g sugar |
+| Mojito | 36 / 4 / 0 / 0 | 207 / 20 / 0 / 1 | 60 ml rum + 40 ml lemon juice + 60 ml water + 1 bunch mint + 15 g sugar |
 | Margarita | 40 / 4 / 0 / 0 | 267 / 13 / 0 / 0 | 60 ml tequila + 40 ml curacao + 50 ml lemon juice |
 | Cosmopolitan | 39 / 4 / 0 / 0 | 266 / 18 / 0 / 0 | 60 ml vodka + 30 ml curacao + 60 ml cranberry juice + 30 ml lemon juice |
 | Tequila Sunrise | 43 / 5 / 0 / 0 | 286 / 38 / 0 / 1 | 60 ml tequila + 100 ml orange juice + 30 ml grenadine |
-| Old Fashioned | 42 / 2 / 0 / 0 | 380 / 36 / 0 / 0 | 100 ml whiskey + 30 ml aperitif + 30 g sugar |
+| Old Fashioned | 42 / 2 / 0 / 0 | 321 / 21 / 0 / 0 | 100 ml whiskey + 30 ml aperitif + 15 g sugar |
 | Whiskey Sour | 40 / 4 / 0 / 0 | 283 / 29 / 0 / 0 | 80 ml whiskey + 60 ml lemon juice + 40 ml simple syrup |
 | Long Island Iced Tea | 52 / 5 / 0 / 0 | 295 / 9 / 0 / 0 | 30 ml vodka + 30 ml gin + 30 ml rum + 30 ml tequila + 80 ml cola |
 | Espresso Martini | 43 / 4 / 0 / 0 | 303 / 11 / 8 / 2 | 60 ml vodka + 50 ml coffee liqueur + 70 ml coffee |
@@ -49,19 +49,36 @@ The new values are what the recipe uses up. Alcohol alone gives about 130 kcal f
 | Cuba Libre | 39 / 5 / 0 / 0 | 187 / 14 / 0 / 0 | 60 ml rum + 120 ml cola + 20 ml lemon juice |
 | Blue Lagoon | 40 / 5 / 0 / 0 | 298 / 20 / 0 / 0 | 60 ml vodka + 40 ml curacao + 100 ml lime soda |
 | Pina Colada | 58 / 7 / 0 / 0 | 273 / 23 / 0 / 0 | 60 ml rum + 40 ml fruit liqueur + 100 ml pineapple soda |
-| Caipirinha | 40 / 4 / 0 / 0 | 311 / 37 / 0 / 0 | 80 ml cachaca + 1 whole lime + 30 g sugar |
-| Irish Coffee | 42 / 4 / 0 / 0 | 215 / 17 / 1 / 1 | 60 ml whiskey + 100 ml coffee + 40 ml milk + 15 g sugar |
-| Moscow Mule | 36 / 4 / 0 / 0 | 200 / 20 / 0 / 0 | 60 ml vodka + 140 ml ginger ale + 1 whole lime |
-| Gin and Tonic | 30 / 2 / 0 / 0 | 200 / 20 / 0 / 0 | 60 ml gin + 140 ml tonic water + 1 whole lime |
+| Caipirinha | 40 / 4 / 0 / 0 | 252 / 22 / 0 / 0 | 80 ml cachaca + 1 whole lime + 15 g sugar |
+| Irish Coffee | 42 / 4 / 0 / 0 | 215 / 17 / 1 / 1 | 60 ml whiskey + 90 ml coffee + 40 ml milk + 15 g sugar |
+| Moscow Mule | 36 / 4 / 0 / 0 | 176 / 12 / 0 / 0 | 60 ml vodka + 120 ml ginger ale + a wedge of lime (a fifth) |
+| Gin and Tonic | 30 / 2 / 0 / 0 | 176 / 12 / 0 / 0 | 60 ml gin + 120 ml tonic water + a wedge of lime (a fifth) |
 | Fernet con Cola | 35 / 5 / 0 / 0 | 211 / 23 / 0 / 0 | 60 ml herbal liqueur + 140 ml cola |
-| Dark 'n' Stormy | 39 / 5 / 0 / 0 | 200 / 20 / 0 / 0 | 60 ml rum + 140 ml ginger ale + 1 whole lime |
+| Dark 'n' Stormy | 39 / 5 / 0 / 0 | 176 / 12 / 0 / 0 | 60 ml rum + 120 ml ginger ale + a wedge of lime (a fifth) |
 | Black Russian | 48 / 4 / 0 / 0 | 380 / 13 / 10 / 2 | 80 ml vodka + 60 ml coffee liqueur |
 | Spritz Veneziano | 29 / 3 / 0 / 0 | 174 / 14 / 0 / 0 | 60 ml aperitif + 100 ml champagne + 40 ml water |
-| Paloma | 35 / 4 / 0 / 0 | 200 / 20 / 0 / 0 | 60 ml tequila + 140 ml tonic water + 1 whole lime |
-| Grog | 30 / 3 / 0 / 0 | 252 / 22 / 0 / 0 | 80 ml rum + 120 ml water + 1 whole lime + 15 g sugar |
+| Paloma | 35 / 4 / 0 / 0 | 176 / 12 / 0 / 0 | 60 ml tequila + 120 ml tonic water + a wedge of lime (a fifth) |
+| Grog | 30 / 3 / 0 / 0 | 236 / 17 / 0 / 0 | 80 ml rum + 90 ml water + a wedge of lime (a fifth) + 15 g sugar |
 | Yorsh | 38 / 2 / 0 / 0 | 191 / 5 / 0 / 1 | 140 ml beer + 60 ml vodka |
 
-The game stores these values per litre, which is five glasses. The files of both mods have them that way: a Mojito is 1329 kcal per litre, so 266 a glass.
+The game stores these values per litre, which is five glasses. The files of both mods have them that way: a Mojito is 1036 kcal per litre, so 207 a glass.
+
+## Changes to 10 recipes
+
+Everything that goes in must fit in the 200 ml glass. These recipes poured up to 200 ml of liquid and then added fruit or sugar, or used more sugar than needed. The other 18 already fit and are not changed. No amount of alcohol was changed.
+
+| Cocktail | What changes | In the glass, before | With this mod |
+|---|---|---|---|
+| Sex on the Beach | orange juice 70 to 50 ml, cranberry juice 70 to 50 ml, a quarter peach instead of a whole one | 355 ml | 199 ml |
+| Mojito | water or soda 80 to 60 ml, sugar 30 to 15 g | 220 ml | 190 ml |
+| Old Fashioned | sugar 30 to 15 g | 149 ml | 139 ml |
+| Caipirinha | sugar 30 to 15 g | 179 ml | 169 ml |
+| Irish Coffee | coffee 100 to 90 ml | 209 ml | 199 ml |
+| Moscow Mule | ginger ale 140 to 120 ml, a wedge of lime instead of a whole one | 280 ml | 196 ml |
+| Dark 'n' Stormy | ginger ale 140 to 120 ml, a wedge of lime instead of a whole one | 280 ml | 196 ml |
+| Gin and Tonic | tonic water or other soda 140 to 120 ml, a wedge of lime instead of a whole one | 280 ml | 196 ml |
+| Paloma | tonic water or other soda 140 to 120 ml, a wedge of lime instead of a whole one | 280 ml | 196 ml |
+| Grog | water or soda 120 to 90 ml, a wedge of lime instead of a whole one | 289 ml | 195 ml |
 
 The fat in Espresso Martini, White Russian and Black Russian comes from the game's own coffee liqueur, which is the kind made with cream.
 

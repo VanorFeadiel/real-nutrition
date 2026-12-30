@@ -23,15 +23,15 @@ local DRINKS = {
 		WheatBeer = { 451.0, 38.0, 0.0, 5.0 },
 		Kvass = { 282.0, 55.0, 0.0, 1.0 },
 		Mead = { 1133.0, 95.0, 0.0, 0.0 },
-		Cocktail_SexOnTheBeach = { 1309.0, 160.0, 3.0, 9.3 },
+		Cocktail_SexOnTheBeach = { 986.0, 81.1, 1.3, 3.5 },
 		Cocktail_NegroniSbagliato = { 1119.0, 74.7, 0.0, 0.3 },
 		Cocktail_Negroni = { 1439.0, 63.9, 0.0, 0.0 },
 		Cocktail_AperolSpritz = { 869.0, 67.6, 0.0, 0.3 },
-		Cocktail_Mojito = { 1329.0, 174.0, 1.3, 4.2 },
+		Cocktail_Mojito = { 1036.0, 98.7, 1.3, 4.2 },
 		Cocktail_Margarita = { 1334.0, 65.0, 0.6, 0.9 },
 		Cocktail_Cosmopolitan = { 1328.0, 89.4, 0.7, 0.5 },
 		Cocktail_TequilaSunrise = { 1431.0, 190.0, 1.1, 3.7 },
-		Cocktail_OldFashioned = { 1899.0, 178.0, 0.0, 0.0 },
+		Cocktail_OldFashioned = { 1606.0, 103.0, 0.0, 0.0 },
 		Cocktail_WhiskeySour = { 1413.0, 144.0, 0.7, 1.1 },
 		Cocktail_LongIslandIcedTea = { 1477.0, 43.0, 1.0, 0.0 },
 		Cocktail_EspressoMartini = { 1515.0, 55.0, 41.4, 7.8 },
@@ -40,16 +40,16 @@ local DRINKS = {
 		Cocktail_CubaLibre = { 936.0, 71.6, 1.8, 0.4 },
 		Cocktail_BlueLagoon = { 1491.0, 101.0, 0.0, 0.5 },
 		Cocktail_PinaColada = { 1367.0, 116.0, 0.0, 0.0 },
-		Cocktail_Caipirinha = { 1555.0, 187.0, 0.7, 2.4 },
-		Cocktail_IrishCoffee = { 1075.0, 85.5, 6.8, 7.1 },
-		Cocktail_MoscowMule = { 998.0, 98.5, 0.7, 2.4 },
-		Cocktail_GinAndTonic = { 998.0, 98.8, 0.7, 2.4 },
+		Cocktail_Caipirinha = { 1262.0, 111.0, 0.7, 2.4 },
+		Cocktail_IrishCoffee = { 1075.0, 85.5, 6.8, 7.0 },
+		Cocktail_MoscowMule = { 882.0, 61.2, 0.1, 0.5 },
+		Cocktail_GinAndTonic = { 882.0, 61.5, 0.1, 0.5 },
 		Cocktail_FernetConCola = { 1055.0, 115.0, 1.8, 0.0 },
-		Cocktail_DarkAndStormy = { 998.0, 98.5, 0.7, 2.4 },
+		Cocktail_DarkAndStormy = { 882.0, 61.2, 0.1, 0.5 },
 		Cocktail_BlackRussian = { 1901.0, 66.0, 49.5, 8.8 },
 		Cocktail_SpritzVeneziano = { 869.0, 67.6, 0.0, 0.3 },
-		Cocktail_Paloma = { 998.0, 98.8, 0.7, 2.4 },
-		Cocktail_Grog = { 1262.0, 111.0, 0.7, 2.4 },
+		Cocktail_Paloma = { 882.0, 61.5, 0.1, 0.5 },
+		Cocktail_Grog = { 1182.0, 82.7, 0.1, 0.5 },
 		Cocktail_Yorsh = { 954.0, 24.9, 0.0, 3.2 },
 	},
 };
@@ -878,6 +878,22 @@ local TWINS = { ["Isolated Isle"] = "Lost Province" };
 -- mod id = { item = the empty shell it leaves, where that mod names one that doesn't exist }
 local SHELLS = { ["Isolated Isle"] = { ["Base.Quahog"] = "Base.ClamShell", ["Base.CookedQuahog"] = "Base.ClamShell", ["Base.BlueMussel"] = "Base.MusselShell", ["Base.CookedBlueMussel"] = "Base.MusselShell", ["Base.Oyster2"] = "Base.OysterShell" } };
 
+-- mod id = { recipe = { text to find in it, what it becomes }... }: other amounts, so that all of it fits in the glass
+local AMOUNTS = {
+	AlcoholPlus = {
+		MakeCocktail_SexOnTheBeach = { { "%-fluid%s+0%.07%s+%[JuiceOrange", "-fluid 0.05 [JuiceOrange" }, { "%-fluid%s+0%.07%s+%[JuiceCranberry", "-fluid 0.05 [JuiceCranberry" }, { "item%s+1%s+%[Base%.Peach%]%s+flags%[ItemCount%]", "item 3 [Base.Peach]" } },
+		MakeCocktail_Mojito = { { "%-fluid%s+0%.08%s+%[Water", "-fluid 0.06 [Water" }, { "item%s+2%s+tags%[base:sugar%]", "item 1 tags[base:sugar]" } },
+		MakeCocktail_OldFashioned = { { "item%s+2%s+tags%[base:sugar%]", "item 1 tags[base:sugar]" } },
+		MakeCocktail_Caipirinha = { { "item%s+2%s+tags%[base:sugar%]", "item 1 tags[base:sugar]" } },
+		MakeCocktail_IrishCoffee = { { "%-fluid%s+0%.1%s+%[Coffee", "-fluid 0.09 [Coffee" } },
+		MakeCocktail_MoscowMule = { { "%-fluid%s+0%.14%s+%[GingerAle", "-fluid 0.12 [GingerAle" }, { "item%s+1%s+%[Base%.Lime%]%s+flags%[ItemCount%]", "item 2 [Base.Lime]" } },
+		MakeCocktail_DarkAndStormy = { { "%-fluid%s+0%.14%s+%[GingerAle", "-fluid 0.12 [GingerAle" }, { "item%s+1%s+%[Base%.Lime%]%s+flags%[ItemCount%]", "item 2 [Base.Lime]" } },
+		MakeCocktail_GinAndTonic = { { "%-fluid%s+0%.14%s+%[TonicWater", "-fluid 0.12 [TonicWater" }, { "item%s+1%s+%[Base%.Lime%]%s+flags%[ItemCount%]", "item 2 [Base.Lime]" } },
+		MakeCocktail_Paloma = { { "%-fluid%s+0%.14%s+%[TonicWater", "-fluid 0.12 [TonicWater" }, { "item%s+1%s+%[Base%.Lime%]%s+flags%[ItemCount%]", "item 2 [Base.Lime]" } },
+		MakeCocktail_Grog = { { "%-fluid%s+0%.12%s+%[Water", "-fluid 0.09 [Water" }, { "item%s+1%s+%[Base%.Lime%]%s+flags%[ItemCount%]", "item 2 [Base.Lime]" } },
+	},
+};
+
 local function isOn(id)
 	local mods = getActivatedMods();
 	return mods:contains(id) or mods:contains("\\" .. id);
@@ -913,6 +929,31 @@ local function setShell(name, shell)
 	return true;
 end
 
+-- The game keeps the text of each recipe it has loaded. That text is loaded again with only our changes, so whatever else that mod has in it stays.
+local function loadAgain(recipe, name, texts)
+	recipe:PreReload();   -- this clears its name too
+	for _, text in ipairs(texts) do recipe:Load(name, text) end
+	recipe:OnScriptsLoaded(nil);
+end
+
+-- Other amounts in a recipe. If any of them is not the one we know, the recipe is left alone.
+function RealWeightsNutrition.setAmounts(name, changes)
+	local recipe = ScriptManager.instance:getCraftRecipe(name);
+	if not recipe then return false end
+	local bodies, texts, found = recipe:getLoadedScriptBodies(), {}, {};
+	for i = 1, bodies:size() - 1, 2 do   -- in pairs: the mod it comes from, then its text
+		local text = bodies:get(i);
+		for k, c in ipairs(changes) do
+			local new, n = string.gsub(text, c[1], c[2]);
+			text = new; found[k] = (found[k] or 0) + n;
+		end
+		texts[#texts + 1] = text;
+	end
+	for k in ipairs(changes) do if found[k] ~= 1 then return false end end
+	loadAgain(recipe, name, texts);
+	return true;
+end
+
 local function setAll(id, list, set, what)
 	local done, missing = 0, 0;
 	for name, v in pairs(list or {}) do
@@ -932,5 +973,6 @@ for id, foods in pairs(FOODS) do
 	if isOn(id) or TWINS[id] and isOn(TWINS[id]) then
 		setAll(isOn(id) and id or TWINS[id], foods, setFood, "foods");
 		setAll(id, SHELLS[id], setShell, "empty shells");
+		setAll(id, AMOUNTS[id], RealWeightsNutrition.setAmounts, "recipe amounts");
 	end
 end
