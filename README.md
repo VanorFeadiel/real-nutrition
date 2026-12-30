@@ -35,6 +35,6 @@ python mod-source/make_mod.py
 python nutrition-system-source/make_system.py
 ```
 
-## Permissions
+## License
 
-See [LICENSE.md](LICENSE.md): ask for permission, with one exception.
+[MIT](LICENSE.md): use, change and share it, as long as the copyright line and license text stay with it. This covers my own work only, not content that belongs to The Indie Stone or other modders. The food data in `usda.tsv` and `vitamin-c.tsv` is from the USDA and is in the public domain.

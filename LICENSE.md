@@ -1,15 +1,21 @@
-# Ask for permission, with one exception
+MIT License
 
-You need my permission to modify this mod, reuse parts of it or redistribute it.
+Copyright (c) 2026 VanorFeadiel
 
-**Exception:** if your own mod is public and its Workshop page is marked "Credit where it's due" or "Free-For-All", you may modify this mod or reuse parts of it in yours without asking. You must:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-- credit me and link to this mod's page, both in your description and in your mod's files;
-- keep that label on your mod for as long as it contains my work;
-- say that the parts taken from this mod stay under these same terms.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-If your mod has any other label, or none, please ask first.
-
-**Always allowed:** changing this mod for your own personal use, and publishing compatibility patches that need this mod and contain none of its files.
-
-These terms cover my own work only, not content that belongs to The Indie Stone or other modders.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
