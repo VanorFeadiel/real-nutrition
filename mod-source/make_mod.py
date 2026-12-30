@@ -7,7 +7,7 @@ Hunger is only changed for the whole ham.
 import itertools, csv, glob, json, os, re, shutil, sys
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(H)
 PZ = r"C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid\media"
-MODID, NAME, VERSION = "RealWeightsNutrition", "Real Weights and Nutrition", "1.33"
+MODID, NAME, VERSION = "RealWeightsNutrition", "Real Weights and Nutrition", "1.33.1"
 OUT = os.path.join(ROOT, MODID)
 
 def parse(path):
@@ -205,7 +205,7 @@ def drink_table(fn, known):
 
 # Foods from other mods, one file per mod in mods\foods, named after the mod id. The format is explained in FORMAT.md.
 WORKSHOP = r"C:\Program Files (x86)\Steam\steamapps\workshop\content\108600"
-MOD_DIRS = {"Isolated Isle": r"3683274299\mods\Isolated Isle\common"}
+MOD_DIRS = {"Isolated Isle": r"3683274299\mods\Isolated Isle\common", "AlcoholPlus": r"3851705649\mods\AlcoholPlus\42"}
 ITEM_FILES = {}   # mod id: script files with other names than usual
 TWINS = {"Isolated Isle": ("Lost Province", r"3815128534\mods\Lost Province\common")}   # another mod with the same foods: one table for both
 SIZES = {"can": (.35, .3, 2.3), "can4": (.25, .2, 1.7), "can3": (.23, .2, 1.6), "tin": (.08, .05, .7), "jar": (.8, .6, None), "bigjar": (1.2, 1.0, None)}   # weight, food in it, box of 6
@@ -292,7 +292,7 @@ def build():
     if os.path.isdir(OUT): shutil.rmtree(OUT)
     sd = os.path.join(OUT, "42", "media", "scripts"); os.makedirs(sd); os.makedirs(os.path.join(OUT, "common"))
     open(os.path.join(OUT, "common", "readme.txt"), "w").write("Required by Build 42 mod loading. Nothing is shared between versions.\n")
-    info = f"name={NAME}\nid={MODID}\ndescription=Real calories, carbohydrates, fat and protein for vanilla food and drinks, with 1 weight = 1 kg. Foods get their real weight, from candy bars to whole pumpkins, and foraged plants come as a handful or bunch. Bottles, cans, cartons and food tins have their real empty weight. Home-made food has the calories of its ingredients. Also covers the berries, fish, seaweed, shellfish and mushrooms of Isolated Isle and Lost Province, when those mods are on. Do not use together with Real Calories.\nmodversion={VERSION}\nversionMin=42.0\nincompatible=\\b42RealCalories\n"
+    info = f"name={NAME}\nid={MODID}\ndescription=Real calories, carbohydrates, fat and protein for vanilla food and drinks, with 1 weight = 1 kg. Foods get their real weight, from candy bars to whole pumpkins, and foraged plants come as a handful or bunch. Bottles, cans, cartons and food tins have their real empty weight. Home-made food has the calories of its ingredients. Also covers the drinks, cocktails and bottles of Alcohol+, and the berries, fish, seaweed, shellfish and mushrooms of Isolated Isle and Lost Province, when those mods are on. Do not use together with Real Calories.\nmodversion={VERSION}\nversionMin=42.0\nincompatible=\\b42RealCalories\n"
     open(os.path.join(OUT, "42", "mod.info"), "w", newline="\n").write(info)
     L = ["module Base", "{"]
     for i, e in items.items():

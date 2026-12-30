@@ -1,0 +1,52 @@
+# Alcohol+ (Workshop 3851705649, mod id AlcoholPlus). The file name is the mod id: these values are only used when that mod is on.
+# The mod has 664 bottles and cans, but they all hold one of the liquids below or one of the game's own (Beer, Vodka..., see drinks.txt).
+# All values end up per litre. Alcohol strengths are the mod's own.
+# U: fluid ids = name | USDA entry (pattern) | kg per litre | U
+# E: fluid ids = name | source | kcal, carbs, fat, protein per litre | E
+# A: fluid ids = name | why these amounts | share of alcohol, then g of carbs, fat, protein per litre | A      kcal = alcohol x 789 g/L x 6.93 + carbs x 3.87 + fat x 9 + protein x 4
+# R: fluid ids = name | what the recipe puts in: litres of a drink, "Lime 1" = one whole, "Sugar 2u" = two recipe units | litres in the glass | R
+Raki = Raki, ouzo, pastis, 45% | ^Alcoholic beverage, distilled, all .* 90 proof$ | 0.940 | U
+Cachaca Cognac = Spirits, 40% | ^Alcoholic beverage, distilled, all .* 80 proof$ | 0.940 | U
+RoseWine = Rose wine | ^Alcoholic beverages, wine, rose$ | 0.997 | U
+TonicWater = Tonic water | ^Beverages, carbonated, tonic water$ | 1.031 | U
+CreamLiqueur = Irish cream, 17% | Baileys label: 314 kcal per 100 ml | 3140 217 136 28 | E
+HerbalLiqueur = Herbal liqueur, 35% | Jagermeister label: 250 kcal and 13.2 g of sugar per 100 ml | 2500 132 0 0 | E
+Baijiu = Baijiu, 53% | no sugar | 0.53 0 0 0 | A
+Mezcal = Mezcal, 42% | no sugar | 0.42 0 0 0 | A
+Absinthe = Absinthe, 68% | the mod's 10 g of sugar | 0.68 10 0 0 | A
+Soju = Soju, 16.5% | the mod's 12 g of sugar | 0.165 12 0 0 | A
+Sake = Sake, 15.6% | USDA's carbs and protein for sake; its calories are for a stronger, undiluted one | 0.156 50 0 5 | A
+Aperitif = Aperitif, 15% | the mod's 180 g of sugar, between published figures for Aperol and Campari | 0.15 180 0 0 | A
+FruitLiqueur = Fruit liqueur, 24% | the mod's 260 g of sugar, between limoncello (220) and Disaronno (320) | 0.24 260 0 0 | A
+Stout = Stout and dark beer, 4.5% | the mod's carbs, protein as in Guinness | 0.045 36 0 3 | A
+WheatBeer = Wheat beer, 5.2% | the mod's carbs, protein as in beer | 0.052 38 0 5 | A
+Kvass = Kvass, 1.2% | the mod's carbs; Ochakovo is listed at 24 to 30 kcal per 100 ml | 0.012 55 0 1 | A
+Mead = Mead, 14%: Alcohol+ makes the game's mead stronger | the mod's 95 g of sugar | 0.14 95 0 0 | A
+Cocktail_SexOnTheBeach = Sex on the Beach | Vodka .06 + JuiceOrange .07 + JuiceCranberry .07 + Peach 1 | 0.2 | R
+Cocktail_NegroniSbagliato = Negroni Sbagliato | Aperitif .06 + Vermouth .06 + Champagne .08 | 0.2 | R
+Cocktail_Negroni = Negroni | Gin .06 + Aperitif .06 + Vermouth .06 | 0.2 | R
+Cocktail_AperolSpritz = Aperol Spritz | Aperitif .06 + Champagne .1 + Water .04 | 0.2 | R
+Cocktail_Mojito = Mojito | Rum .06 + JuiceLemon .04 + Water .08 + MintHerb 1 + Sugar 2u | 0.2 | R
+Cocktail_Margarita = Margarita | Tequila .06 + Curacao .04 + JuiceLemon .05 | 0.2 | R
+Cocktail_Cosmopolitan = Cosmopolitan | Vodka .06 + Curacao .03 + JuiceCranberry .06 + JuiceLemon .03 | 0.2 | R
+Cocktail_TequilaSunrise = Tequila Sunrise | Tequila .06 + JuiceOrange .1 + Grenadine .03 | 0.2 | R
+Cocktail_OldFashioned = Old Fashioned | Whiskey .1 + Aperitif .03 + Sugar 2u | 0.2 | R
+Cocktail_WhiskeySour = Whiskey Sour | Whiskey .08 + JuiceLemon .06 + SimpleSyrup .04 | 0.2 | R
+Cocktail_LongIslandIcedTea = Long Island Iced Tea | Vodka .03 + Gin .03 + Rum .03 + Tequila .03 + Cola .08 | 0.2 | R
+Cocktail_EspressoMartini = Espresso Martini | Vodka .06 + CoffeeLiqueur .05 + Coffee .07 | 0.2 | R
+Cocktail_WhiteRussian = White Russian | Vodka .06 + CoffeeLiqueur .06 + CowMilk .08 | 0.2 | R
+Cocktail_BloodyMary = Bloody Mary | Vodka .06 + JuiceTomato .12 + JuiceLemon .02 | 0.2 | R
+Cocktail_CubaLibre = Cuba Libre | Rum .06 + Cola .12 + JuiceLemon .02 | 0.2 | R
+Cocktail_BlueLagoon = Blue Lagoon | Vodka .06 + Curacao .04 + SodaLime .1 | 0.2 | R
+Cocktail_PinaColada = Pina Colada | Rum .06 + FruitLiqueur .04 + SodaPineapple .1 | 0.2 | R
+Cocktail_Caipirinha = Caipirinha | Cachaca .08 + Lime 1 + Sugar 2u | 0.2 | R
+Cocktail_IrishCoffee = Irish Coffee | Whiskey .06 + Coffee .1 + CowMilk .04 + Sugar 1u | 0.2 | R
+Cocktail_MoscowMule = Moscow Mule | Vodka .06 + GingerAle .14 + Lime 1 | 0.2 | R
+Cocktail_GinAndTonic = Gin and Tonic | Gin .06 + TonicWater .14 + Lime 1 | 0.2 | R
+Cocktail_FernetConCola = Fernet con Cola | HerbalLiqueur .06 + Cola .14 | 0.2 | R
+Cocktail_DarkAndStormy = Dark 'n' Stormy | Rum .06 + GingerAle .14 + Lime 1 | 0.2 | R
+Cocktail_BlackRussian = Black Russian | Vodka .08 + CoffeeLiqueur .06 | 0.2 | R
+Cocktail_SpritzVeneziano = Spritz Veneziano | Aperitif .06 + Champagne .1 + Water .04 | 0.2 | R
+Cocktail_Paloma = Paloma | Tequila .06 + TonicWater .14 + Lime 1 | 0.2 | R
+Cocktail_Grog = Grog | Rum .08 + Water .12 + Lime 1 + Sugar 1u | 0.2 | R
+Cocktail_Yorsh = Yorsh | Beer .14 + Vodka .06 | 0.2 | R

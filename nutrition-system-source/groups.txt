@@ -71,6 +71,8 @@ fluid D5J5 = MilkChocolate
 fluid F5N5 = JuiceApple JuiceCranberry JuiceGrape JuiceLemon JuiceOrange
 fluid V5N5 = JuiceTomato
 fluid J = Beer Wine Champagne Port Sherry Cider Brandy Gin Rum Scotch Tequila Vodka Vermouth Whiskey CoffeeLiqueur Curacao Mead Grenadine Cola GingerAle SodaLime SodaPop SodaGrape SodaBlueberry SodaBubblegum SodaPineapple SodaStrewberry Honey SimpleSyrup JuiceFruitpunch SpiffoJuice
+# drinks from Alcohol+ (Mead is the game's own)
+fluid J = Raki Cachaca Cognac RoseWine TonicWater CreamLiqueur HerbalLiqueur Baijiu Mezcal Absinthe Soju Sake Aperitif FruitLiqueur Stout WheatBeer Kvass Cocktail_SexOnTheBeach Cocktail_NegroniSbagliato Cocktail_Negroni Cocktail_AperolSpritz Cocktail_Mojito Cocktail_Margarita Cocktail_Cosmopolitan Cocktail_TequilaSunrise Cocktail_OldFashioned Cocktail_WhiskeySour Cocktail_LongIslandIcedTea Cocktail_EspressoMartini Cocktail_WhiteRussian Cocktail_BloodyMary Cocktail_CubaLibre Cocktail_BlueLagoon Cocktail_PinaColada Cocktail_Caipirinha Cocktail_IrishCoffee Cocktail_MoscowMule Cocktail_GinAndTonic Cocktail_FernetConCola Cocktail_DarkAndStormy Cocktail_BlackRussian Cocktail_SpritzVeneziano Cocktail_Paloma Cocktail_Grog Cocktail_Yorsh
 fluid N = Coffee Tea Water TaintedWater CarbonatedWater ColaDiet
 # Isolated Isle and Lost Province. Every fish counts as fatty fish, as the game's own: a lean one just has little fat to count.
 Base F = Blackberry Blueberry Raspberry Cranberry Blackcurrant Redcurrant Gooseberry Elderberry Cloudberry Lingonberry Chokecherry BlackHuckleberry ClammyGroundCherry Juneberry Crowberry Bearberry Bunchberry TwistedStalk Hawberry Sumac

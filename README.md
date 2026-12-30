@@ -24,11 +24,14 @@ Made for single player on 42.23. The automatic tests pass, but the latest versio
 
 ## Supported mods
 
-Isolated Isle and Lost Province, with permission from their author, Oppolla. None of their files are included. Please report weight or nutrition problems here, not to them.
+- **Isolated Isle** and **Lost Province**, with permission from their author, Oppolla.
+- **Alcohol+**, with permission from its author, tropiks. See [what changes](alcohol-plus-changes.md).
+
+None of their files are included: you still need their mods. Please report weight or nutrition problems here, not to them.
 
 ## Build
 
-Needs Python 3, the game, and a subscription to Isolated Isle. Paths are at the top of each script.
+Needs Python 3, the game, and subscriptions to Isolated Isle and Alcohol+. Paths are at the top of each script.
 
 ```
 python mod-source/make_mod.py
