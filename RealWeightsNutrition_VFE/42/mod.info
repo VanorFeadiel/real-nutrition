@@ -1,0 +1,6 @@
+name=Real Weights and Nutrition: Vanilla Foods Expanded add-on
+id=RealWeightsNutritionVFE
+description=Real weights and nutrition for the food, drinks and dishes of Vanilla Foods Expanded by JiizzJacuzzii, Aatheom and Tenhats, made with their permission. It needs their mod and contains nothing of it: only the names of the items it changes and the new values. With Real Nutrition it also gives their food groups and vitamin C. Please report nutrition problems here, not to them.
+modversion=1.0
+versionMin=42.0
+require=\RealWeightsNutrition,\VanillaFoodsExpanded

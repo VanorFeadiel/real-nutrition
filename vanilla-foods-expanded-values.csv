@@ -1,0 +1,2506 @@
+﻿item,weight_kg,kcal,carbs_g,fat_g,protein_g,based_on
+VFX.SourdoughStarter,0.67,607,127,1.63,17.2,what its recipe uses
+VFX.SourdoughStarterUnfed,0.4,,,,,weight only
+VFX.DeadSourdoughStarter,0.4,,,,,weight only
+VFX.Apricot,0.04,17.9,4.13,0.15,0.52,"USDA: Apricots, raw"
+VFX.GreenKiwi,0.08,42.5,10.2,0.36,0.79,"USDA: Kiwifruit, green, raw"
+VFX.GoldKiwi,0.09,49.3,12.4,0.22,0.8,"USDA: Kiwifruit, ZESPRI SunGold, raw"
+VFX.Papaya,0.3,80.0,20.1,0.48,0.87,"USDA: Papayas, raw"
+VFX.Plum,0.07,30.3,7.5,0.18,0.46,"USDA: Plums, raw"
+VFX.Pomegranate,0.5,232,52.4,3.28,4.68,"USDA: Pomegranates, raw"
+VFX.Figs,0.05,37.0,9.6,0.15,0.38,"USDA: Figs, raw"
+VFX.Nectarines,0.15,60.1,14.5,0.44,1.45,"USDA: Nectarines, raw"
+VFX.Tangerines,0.12,47.1,11.8,0.28,0.72,"USDA: Tangerines, (mandarin oranges), raw"
+VFX.MandarinOrange,0.11,43.1,10.8,0.25,0.66,"USDA: Tangerines, (mandarin oranges), raw"
+VFX.Cranberries,0.1,46.0,12.0,0.13,0.46,"USDA: Cranberries, raw"
+VFX.BagCranberries,0.35,156,40.8,0.44,1.56,"USDA: Cranberries, raw"
+VFX.PunnetBlackberries,0.25,98.9,22.1,1.13,3.2,"USDA: Blackberries, raw"
+VFX.PunnetBlueberries,0.32,171,43.5,0.99,2.22,"USDA: Blueberries, raw"
+VFX.PunnetRaspberries,0.22,104,23.8,1.3,2.4,"USDA: Raspberries, raw"
+VFX.BagGreenBeans,0.3,81.8,18.4,0.58,4.83,"USDA: Beans, snap, green, raw"
+VFX.SnowPeas,0.2,79.0,14.2,0.38,5.26,"USDA: Peas, edible-podded, raw"
+VFX.Beetroot,0.2,77.4,17.2,0.31,2.9,"USDA: Beets, raw"
+VFX.Asparagus,0.2,32.0,6.21,0.19,3.52,"USDA: Asparagus, raw"
+VFX.RedCabbage,0.9,223,53.1,1.15,10.3,"USDA: Cabbage, red, raw"
+VFX.BokChoy,0.3,34.3,5.76,0.53,3.96,"USDA: Cabbage, chinese (pak-choi), raw"
+VFX.Collard,0.3,72.0,12.2,1.37,6.79,"USDA: Collards, raw"
+VFX.Celery,0.45,56.1,11.9,0.68,2.76,"USDA: Celery, raw"
+VFX.MashedPotato,0.3,339,50.4,12.7,5.58,"USDA: Potatoes, mashed, home-prepared, whole milk and butter added"
+VFX.FryingPanFriedEgg,1.55,75.5,0.38,5.02,6.63,what its recipe uses
+VFX.FryingPanFriedEggForged,1.55,75.5,0.38,5.02,6.63,what its recipe uses
+VFX.EggFried,0.05,75.5,0.38,5.02,6.63,what its recipe uses
+VFX.FryingPanScrambledEggs,1.6,151,0.76,10.0,13.3,what its recipe uses
+VFX.FryingPanScrambledEggsForged,1.6,151,0.76,10.0,13.3,what its recipe uses
+VFX.PlateScrambledEggs,1.1,151,0.76,10.0,13.3,what its recipe uses
+VFX.DeviledEgg,0.034,84.2,0.34,7.56,3.45,what its recipe uses
+VFX.Allspice,0.05,132,36.0,4.34,3.04,"USDA: Spices, allspice, ground"
+VFX.BayLeaves,0.02,62.6,15.0,1.67,1.52,"USDA: Spices, bay leaf"
+VFX.Cardamom,0.05,156,34.2,3.35,5.4,"USDA: Spices, cardamom"
+VFX.CayennePepper,0.05,159,28.3,8.65,6.0,"USDA: Spices, pepper, red or cayenne"
+VFX.Cloves,0.05,137,32.8,6.5,2.98,"USDA: Spices, cloves, ground"
+VFX.Cumin,0.05,188,22.1,11.2,8.9,"USDA: Spices, cumin seed"
+VFX.CurryPowder,0.05,162,27.9,7.0,7.15,"USDA: Spices, curry powder"
+VFX.Dill,0.02,50.6,11.2,0.87,4.0,"USDA: Spices, dill weed, dried"
+VFX.FennelSeeds,0.05,172,26.2,7.45,7.9,"USDA: Spices, fennel seed"
+VFX.GroundGinger,0.05,168,35.8,2.12,4.49,"USDA: Spices, ginger, ground"
+VFX.MustardPowder,0.05,254,14.1,18.1,13.1,"USDA: Spices, mustard seed, ground"
+VFX.Nutmeg,0.05,262,24.6,18.1,2.92,"USDA: Spices, nutmeg, ground"
+VFX.OnionFlakes,0.05,174,41.6,0.23,4.47,"USDA: Onions, dehydrated flakes"
+VFX.Paprika,0.05,141,27.0,6.45,7.05,"USDA: Spices, paprika"
+VFX.SmokedPaprika,0.05,141,27.0,6.45,7.05,"USDA: Spices, paprika"
+VFX.WhitePepper,0.05,148,34.3,1.06,5.2,"USDA: Spices, pepper, white"
+VFX.PoultrySeasoning,0.05,154,32.8,3.77,4.79,"USDA: Spices, poultry seasoning"
+VFX.PumpkinSpiceSeasoning,0.05,171,34.6,6.3,2.88,"USDA: Spices, pumpkin pie spice"
+VFX.ChiliFlakes,0.022,72.9,15.7,1.31,2.38,what its recipe uses
+VFX.GroundChili,0.022,72.9,15.7,1.31,2.38,what its recipe uses
+VFX.GaramMasala,0.05,165,27.5,6.5,6.5,"estimate: Mix of cumin, coriander, cardamom, pepper"
+VFX.ChineseFiveSpice,0.05,155,30.0,4.5,4.5,"estimate: Mix of anise, fennel, cinnamon, cloves, pepper"
+VFX.ItalianHerbsSeasoning,0.02,53.0,9.0,1.2,1.6,estimate: Mix of dried herbs
+VFX.CinnamonSugar,0.05,180,48.0,0.1,0.4,"estimate: Four parts sugar, one part cinnamon"
+VFX.CelerySalt,0.1,98.0,10.0,6.0,4.5,"estimate: Three parts salt, one part celery seed"
+VFX.GarlicSalt,0.1,83.0,18.0,0.2,4.0,"estimate: Three parts salt, one part garlic powder"
+VFX.OldBaySeasoning,0.1,130,18.0,5.0,5.0,estimate: Mostly celery salt
+VFX.CajunSeasoning,0.05,95.0,17.5,2.5,3.5,"estimate: Paprika, garlic, pepper, salt"
+VFX.LemonPepperSeasoning,0.05,80.0,15.0,1.0,2.5,"estimate: Pepper, lemon peel, salt"
+VFX.SteakhouseSeasoning,0.05,70.0,14.0,1.0,3.0,"estimate: Salt, pepper, garlic"
+VFX.TexMexSeasoning,0.05,110,19.0,4.0,4.0,"estimate: Chili powder, cumin, salt"
+VFX.RanchSeasoning,0.05,130,25.0,1.0,5.0,"estimate: Buttermilk powder, salt, herbs"
+VFX.BarbequeRub,0.05,125,27.5,1.5,2.0,"estimate: Brown sugar, paprika, salt"
+VFX.MemphisBarbequeRub,0.05,125,27.5,1.5,2.0,"estimate: Brown sugar, paprika, salt"
+VFX.SesameSeeds,0.02,115,4.69,9.93,3.55,"USDA: Seeds, sesame seeds, whole, dried"
+VFX.SaltCan,0.5,0.0,0.0,0.0,0.0,"USDA: Salt, table"
+VFX.ThistleDried,0.005,8.5,2.04,0.05,0.35,what its recipe uses
+VFX.BeefBouillonCube,0.005,8.5,0.81,0.2,0.87,"USDA: Soup, beef broth, cubed, dry"
+VFX.FishBouillonCube,0.005,8.5,0.8,0.2,0.85,estimate: Like the beef cube
+VFX.VegetableBouillonCube,0.005,8.5,0.8,0.2,0.85,estimate: Like the beef cube
+VFX.BoxChickenBouillonCube,0.06,,,,,weight only
+VFX.BoxBeefBouillonCube,0.06,,,,,weight only
+VFX.BoxFishBouillonCube,0.06,,,,,weight only
+VFX.BoxVegetableBouillonCube,0.06,,,,,weight only
+VFX.Ranch,0.2,860,11.8,89.1,2.64,"USDA: Salad dressing, ranch dressing, regular"
+VFX.TartarSauce,0.2,422,26.6,33.4,2.0,"USDA: Sauce, tartar, ready-to-serve"
+VFX.CocktailSauce,0.2,256,56.4,2.1,2.72,"USDA: Sauce, cocktail, ready-to-serve"
+VFX.AppleSauce,0.2,136,35.0,0.34,0.32,"USDA: Applesauce, canned, sweetened, without salt"
+VFX.CranberrySauce,0.2,318,80.8,0.3,1.8,"USDA: Cranberry sauce, canned, sweetened"
+VFX.Horseradish,0.2,96.0,22.6,1.38,2.36,"USDA: Horseradish, prepared"
+VFX.CaesarSaladDressing,0.2,1084,6.6,116,4.34,"USDA: Salad dressing, caesar dressing, regular"
+VFX.Vinaigrette,0.2,898,5.0,100,0.0,"USDA: Salad dressing, home recipe, vinegar and oil"
+VFX.LemonJuice,0.2,34.0,11.2,0.14,0.9,"USDA: Lemon juice from concentrate, canned or bottled"
+VFX.LimeJuice,0.2,42.0,13.4,0.46,0.5,"USDA: Lime juice, canned or bottled, unsweetened"
+VFX.HoneyBBQSauce,0.2,370,90.0,0.8,1.4,estimate: Barbecue sauce with honey
+VFX.Aioli,0.2,1340,4.0,146,2.0,estimate: Garlic mayonnaise
+VFX.ChipotleSauce,0.2,920,10.0,96.0,2.0,"estimate: Creamy, two thirds mayonnaise"
+VFX.BuffaloSauce,0.2,500,10.0,50.0,1.0,"estimate: Hot sauce and butter, as on the wings"
+VFX.SweetChiliSauce,0.2,460,112,0.6,1.0,"estimate: Sugar, chili, vinegar"
+VFX.DijonMustard,0.2,220,12.0,14.0,12.0,estimate: Mustard
+VFX.SpicyBrownMustard,0.2,200,12.0,12.0,12.0,estimate: Mustard
+VFX.HoneyMustard,0.2,410,86.0,5.0,5.0,"estimate: Mustard with honey, no mayonnaise"
+VFX.SweetOnionRelish,0.2,260,64.0,0.8,1.2,"estimate: Onions, sugar, vinegar"
+VFX.TomatoRelish,0.2,240,56.0,0.6,2.4,"estimate: Tomatoes, sugar, vinegar"
+VFX.ChickenThighs,0.175,273,0.22,20.4,20.9,what its recipe uses
+VFX.ChickenDrumsticks,0.175,273,0.22,20.4,20.9,what its recipe uses
+VFX.BeefBrisket,0.5,1265,2.8,95.3,92.1,"USDA: Beef, brisket, whole, separable lean and fat, trimmed to 1/8"" fat, all grades, raw"
+VFX.BeefShortRibs,0.5,1365,1.4,127,50.4,"USDA: Beef, rib, shortribs, separable lean and fat, choice, raw"
+VFX.BeefShank,0.5,384,0.0,11.6,65.2,"USDA: Beef, shank crosscuts, separable lean only, trimmed to 1/4"" fat, choice, raw"
+VFX.PorkBelly,0.3,1554,0.0,159,28.0,"USDA: Pork, fresh, belly, raw"
+VFX.PorkRibs,0.5,900,0.0,76.0,50.3,"USDA: Pork, fresh, spareribs, separable lean and fat, raw"
+VFX.LambLeg,1,1840,0.0,137,143,"USDA: Lamb, leg, whole (shank and sirloin), separable lean and fat, trimmed to 1/4"" fat, choice, raw"
+VFX.VealCutlet,0.3,351,0.0,9.3,63.0,"estimate: Veal cutlet, raw"
+VFX.DuckBreast,0.2,422,0.0,30.4,34.8,"USDA: Duck, wild, meat and skin, raw"
+VFX.SmokedSalmon,0.3,351,0.0,13.0,54.8,"USDA: Fish, salmon, chinook, smoked, (lox), regular"
+VFX.ImitationCrab,0.3,285,45.0,1.38,22.9,"USDA: Crustaceans, crab, alaska king, imitation, made from surimi"
+VFX.BlackPudding,0.2,758,2.58,69.0,29.2,USDA: Blood sausage
+VFX.Giblets,0.2,248,3.6,8.94,35.8,"USDA: Chicken, broilers or fryers, giblets, raw"
+VFX.WingBuffalo,0.11,128,0.5,9.44,9.46,what its recipe uses
+VFX.WingBBQ,0.11,120,4.0,7.04,9.56,what its recipe uses
+VFX.WingHoneyBBQ,0.11,125,5.5,7.04,9.56,what its recipe uses
+VFX.WingGarlicParmesan,0.105,135,0.4,9.94,10.3,what its recipe uses
+VFX.WingSpicyCajun,0.1,106,0.5,7.04,9.56,what its recipe uses
+VFX.WingRanch,0.11,146,0.6,11.4,9.56,what its recipe uses
+VFX.WingHot,0.1,107,0.6,7.04,9.56,what its recipe uses
+VFX.WingCrispy,0.103,114,2.6,6.94,9.56,what its recipe uses
+VFX.WingCaribbeanJerk,0.103,113,2.4,7.04,9.56,what its recipe uses
+VFX.BagWingsBuffalo,0.9,1025,4.0,75.5,75.7,what its recipe uses
+VFX.BagWingsBBQ,0.9,961,32.0,56.3,76.5,what its recipe uses
+VFX.BagWingsHoneyBBQ,0.9,1001,44.0,56.3,76.5,what its recipe uses
+VFX.BagWingsGarlicParmesan,0.86,1081,3.2,79.5,82.1,what its recipe uses
+VFX.BagWingsSpicyCajun,0.82,849,4.0,56.3,76.5,what its recipe uses
+VFX.BagWingsRanch,0.9,1169,4.8,91.5,76.5,what its recipe uses
+VFX.BagWingsHot,0.82,857,4.8,56.3,76.5,what its recipe uses
+VFX.BagWingsCrispy,0.84,913,20.8,55.5,76.5,what its recipe uses
+VFX.BagWingsCaribbeanJerk,0.84,905,19.2,56.3,76.5,what its recipe uses
+VFX.BagWingsNatural,0.82,825,0.0,55.5,75.7,what its recipe uses
+VFX.PorkSausage,0.1,288,0.93,24.8,15.4,"USDA: Pork sausage, link/patty, unprepared"
+VFX.BeefSausage,0.1,327,4.61,28.2,12.9,"USDA: Sausage, breakfast sausage, beef, pre-cooked, unprepared"
+VFX.BeefPorkSausage,0.1,308,2.8,26.5,14.1,"estimate: Half beef, half pork sausage"
+VFX.ChickenSausage,0.1,169,1.0,10.5,17.5,"estimate: Chicken sausage, raw"
+VFX.SmokedSausage,0.1,320,2.42,28.7,12.0,"USDA: Sausage, smoked link sausage, pork and beef"
+VFX.SpicySausage,0.1,290,2.97,24.3,13.9,"USDA: Sausage, Italian, pork, mild, raw"
+VFX.Chorizo,0.1,296,3.78,25.1,13.6,"USDA: Sausage, pork, chorizo, link or ground, raw"
+VFX.CheeseSausage,0.1,328,1.51,29.0,14.1,"USDA: Cheesefurter, cheese smokie, pork, beef"
+VFX.PorkSausagePack,0.4,1152,3.72,99.2,61.6,what its recipe uses
+VFX.BeefSausagePack,0.4,1308,18.4,113,51.6,what its recipe uses
+VFX.BeefPorkSausagePack,0.4,1232,11.2,106,56.4,what its recipe uses
+VFX.ChickenSausagePack,0.4,676,4.0,42.0,70.0,what its recipe uses
+VFX.SmokedSausagePack,0.4,1280,9.68,115,48.0,what its recipe uses
+VFX.SpicySausagePack,0.4,1160,11.9,97.0,55.6,what its recipe uses
+VFX.ChorizoPack,0.4,1184,15.1,100,54.5,what its recipe uses
+VFX.CheeseSausagePack,0.4,1312,6.04,116,56.4,what its recipe uses
+VFX.GroundChicken,0.3,429,0.12,24.3,52.2,"USDA: Chicken, ground, raw"
+VFX.GroundPork,0.3,789,0.0,63.6,50.6,"USDA: Pork, fresh, ground, raw"
+VFX.GroundLamb,0.3,846,0.0,70.2,49.8,"USDA: Lamb, ground, raw"
+VFX.GroundTurkey,0.3,444,0.0,23.0,59.1,"USDA: Turkey, Ground, raw"
+VFX.GroundVenison,0.3,471,0.0,21.4,65.3,"USDA: Game meat, deer, ground, raw"
+VFX.GroundRabbit,0.3,408,0.0,16.6,60.1,"USDA: Game meat, rabbit, domesticated, composite of cuts, raw"
+VFX.GroundRodent,0.3,360,0.0,9.63,63.7,"USDA: Game meat, squirrel, raw"
+VFX.GroundSmallBird,0.3,576,0.0,36.2,58.9,"USDA: Quail, meat and skin, raw"
+VFX.GroundFish,0.3,342,0.0,11.1,56.6,"USDA: Fish, bass, fresh water, mixed species, raw"
+VFX.GroundSalmon,0.3,624,0.0,40.3,61.3,"USDA: Fish, salmon, Atlantic, farmed, raw"
+VFX.GroundFrog,0.3,219,0.0,0.9,49.2,"USDA: Frog legs, raw"
+VFX.PattyChicken,0.3,429,0.12,24.3,52.2,what its recipe uses
+VFX.PattyPork,0.225,592,0.0,47.7,38.0,what its recipe uses
+VFX.PattyLamb,0.3,846,0.0,70.2,49.8,what its recipe uses
+VFX.PattyTurkey,0.3,444,0.0,23.0,59.1,what its recipe uses
+VFX.PattyVenison,0.225,353,0.0,16.0,49.0,what its recipe uses
+VFX.PattyRabbit,0.3,408,0.0,16.6,60.1,what its recipe uses
+VFX.PattyRodent,0.3,360,0.0,9.63,63.7,what its recipe uses
+VFX.PattySmallBird,0.3,576,0.0,36.2,58.9,what its recipe uses
+VFX.PattyFish,0.36,410,0.0,13.3,67.9,what its recipe uses
+VFX.PattySalmon,0.3,624,0.0,40.3,61.3,what its recipe uses
+VFX.PattyFrog,0.3,219,0.0,0.9,49.2,what its recipe uses
+VFX.BeefMeatball,0.091,231,0.0,18.2,15.6,what its recipe uses
+VFX.BeefMeatballHomemade,0.091,231,0.0,18.2,15.6,what its recipe uses
+VFX.PorkMeatball,0.06,158,0.0,12.7,10.1,what its recipe uses
+VFX.PorkMeatballHomemade,0.06,158,0.0,12.7,10.1,what its recipe uses
+VFX.TurkeyMeatball,0.08,118,0.0,6.13,15.8,what its recipe uses
+VFX.TurkeyMeatballHomemade,0.08,118,0.0,6.13,15.8,what its recipe uses
+VFX.ChickenMeatball,0.08,114,0.03,6.48,13.9,what its recipe uses
+VFX.ChickenMeatballHomemade,0.08,114,0.03,6.48,13.9,what its recipe uses
+VFX.MeatballVenison,0.06,94.2,0.0,4.28,13.1,what its recipe uses
+VFX.MeatballRabbit,0.08,109,0.0,4.44,16.0,what its recipe uses
+VFX.MeatballRodent,0.08,96.0,0.0,2.57,17.0,what its recipe uses
+VFX.MeatballSmallBird,0.08,154,0.0,9.64,15.7,what its recipe uses
+VFX.MeatballFish,0.096,109,0.0,3.54,18.1,what its recipe uses
+VFX.MeatballSalmon,0.08,166,0.0,10.7,16.3,what its recipe uses
+VFX.MeatballFrog,0.08,58.4,0.0,0.24,13.1,what its recipe uses
+VFX.MeatballLamb,0.08,226,0.0,18.7,13.3,what its recipe uses
+VFX.VealMeatball,0.08,115,0.0,5.44,15.5,"estimate: Meatball, ground veal"
+VFX.BeefMeatballsBag,1.09,2768,0.0,218,187,what its recipe uses
+VFX.PorkMeatballsBag,0.72,1894,0.0,153,122,what its recipe uses
+VFX.VealMeatballsBag,0.96,1382,0.0,65.3,186,what its recipe uses
+VFX.TurkeyMeatballsBag,0.96,1421,0.0,73.5,189,what its recipe uses
+VFX.ChickenMeatballsBag,0.96,1373,0.38,77.8,167,what its recipe uses
+VFX.Seitan,0.3,345,13.8,4.5,57.6,"estimate: Seitan, wheat gluten and water"
+VFX.SlicedSeitan,0.03,34.5,1.38,0.45,5.76,what its recipe uses
+VFX.SlicedChicken,0.13,274,0.0,19.2,23.7,what its recipe uses
+VFX.SlicedTurkey,0.345,495,0.48,19.4,74.4,what its recipe uses
+VFX.CottageCheese,0.4,392,13.5,17.2,44.5,"USDA: Cheese, cottage, creamed, large or small curd"
+VFX.CreamCheese,0.2,700,11.0,68.9,12.3,"USDA: Cheese, cream"
+VFX.MozzarellaCheese,0.25,748,6.0,55.4,55.4,"USDA: Cheese, mozzarella, whole milk"
+VFX.SwissCheese,0.3,1179,4.32,93.0,80.9,"USDA: Cheese, swiss"
+VFX.BrieCheese,0.3,1002,1.35,83.0,62.2,"USDA: Cheese, brie"
+VFX.CamembertCheese,0.3,900,1.38,72.8,59.4,"USDA: Cheese, camembert"
+VFX.GoatCheese,0.25,660,0.0,52.7,46.3,"USDA: Cheese, goat, soft type"
+VFX.FetaCheese,0.2,530,7.76,43.0,28.4,"USDA: Cheese, feta"
+VFX.BlueCheese,0.3,1059,7.02,86.2,64.2,"USDA: Cheese, blue"
+VFX.ParmesanCheese,0.2,784,6.44,50.0,71.5,"USDA: Cheese, parmesan, hard"
+VFX.HeavyCream,0.5,1700,14.2,180,14.2,"USDA: Cream, fluid, heavy whipping"
+VFX.WhippedCream,0.4,1028,50.0,88.9,12.8,"USDA: Cream, whipped, cream topping, pressurized"
+VFX.VanillaYogurtPot,0.8,680,110,10.0,39.4,"USDA: Yogurt, vanilla, low fat."
+VFX.StrawberryYogurtPot,0.8,816,152,8.64,35.0,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.BlueberryYogurtPot,0.8,816,152,8.64,35.0,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.PeachYogurtPot,0.8,816,152,8.64,35.0,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.RaspberryYogurtPot,0.8,816,152,8.64,35.0,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.MixedBerryYogurtPot,0.8,816,152,8.64,35.0,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.BananaYogurtPot,0.8,816,152,8.64,35.0,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.StrawberryYogurt,0.3,306,57.1,3.24,13.1,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.BlueberryYogurt,0.3,306,57.1,3.24,13.1,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.PeachYogurt,0.3,306,57.1,3.24,13.1,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.RaspberryYogurt,0.3,306,57.1,3.24,13.1,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.MixedBerryYogurt,0.3,306,57.1,3.24,13.1,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.BananaYogurt,0.3,306,57.1,3.24,13.1,"USDA: Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
+VFX.NaturalYogurtPot,0.8,488,37.3,26.0,27.8,"USDA: Yogurt, plain, whole milk"
+VFX.GreekYogurtPot,0.8,776,31.8,40.0,72.0,"USDA: Yogurt, Greek, plain, whole milk"
+VFX.EvaporatedMilkPreparationPot,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.EvaporatedMilkPreparationPotForged,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.EvaporatedMilkPot,1.6,943,74.2,50.3,48.7,what its recipe uses
+VFX.EvaporatedMilkPotForged,1.6,943,74.2,50.3,48.7,what its recipe uses
+VFX.EvaporatedMilkHomemade,0.9,943,74.2,50.3,48.7,what its recipe uses
+VFX.CulturedButtermilk,1.33,629,49.5,33.5,32.5,what its recipe uses
+VFX.CottageCheesePreparationPot,2.03,629,49.5,33.5,32.5,what its recipe uses
+VFX.CottageCheesePreparationPotForged,2.03,629,49.5,33.5,32.5,what its recipe uses
+VFX.CottageCheeseCurdPot,2.03,629,49.5,33.5,32.5,what its recipe uses
+VFX.CottageCheeseCurdPotForged,2.03,629,49.5,33.5,32.5,what its recipe uses
+VFX.CottageCheeseHomemade,0.4,398,7.4,30.0,23.8,"estimate: Curds of 1 L of milk, whey strained off"
+VFX.HeavyCreamHomemade,0.65,1502,12.5,160,9.71,what its recipe uses
+VFX.CreamCheeseHomemade,0.423,751,6.24,80.2,4.86,what its recipe uses
+VFX.SourCreamHomemade,0.334,450,3.75,48.1,2.91,what its recipe uses
+VFX.WhippedCreamHomemade,0.57,1336,158,80.2,4.86,what its recipe uses
+VFX.IcecreamHomemade,1.5,2733,362,131,39.9,what its recipe uses
+VFX.IcecreamHomemadeMelted,1.5,2733,362,131,39.9,what its recipe uses
+VFX.YogurtPreparationPan,1.32,377,29.7,20.1,19.5,what its recipe uses
+VFX.YogurtPreparationPanCopper,1.32,377,29.7,20.1,19.5,what its recipe uses
+VFX.YogurtHomemade,0.92,377,29.7,20.1,19.5,what its recipe uses
+VFX.GreekYogurtHomemade,0.6,279,9.0,19.5,17.1,"estimate: The same yogurt, whey strained off"
+VFX.MozzarellaCurdsPot,1.2,943,74.2,50.3,48.7,what its recipe uses
+VFX.MozzarellaCurdsPotForged,1.2,943,74.2,50.3,48.7,what its recipe uses
+VFX.MozzarellaCheeseHomemade,0.2,943,74.2,50.3,48.7,what its recipe uses
+VFX.SwissCheeseCurdsPot,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.SwissCheeseCurdsPotForged,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.ParmesanCheeseCurdsPot,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.ParmesanCheeseCurdsPotForged,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.CheddarCheeseCurdsPot,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.CheddarCheeseCurdsPotForged,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.FrenchCheeseCurdsPot,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.FrenchCheeseCurdsPotForged,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.BlueCheeseCurdsPot,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.BlueCheeseCurdsPotForged,2.55,943,74.2,50.3,48.7,what its recipe uses
+VFX.WheelSwissCheeseHomemade,0.2,943,74.2,50.3,48.7,what its recipe uses
+VFX.WheelParmesanCheeseHomemade,0.2,943,74.2,50.3,48.7,what its recipe uses
+VFX.WheelCheddarCheeseHomemade,0.2,943,74.2,50.3,48.7,what its recipe uses
+VFX.WheelBlueCheeseHomemade,0.2,943,74.2,50.3,48.7,what its recipe uses
+VFX.BrieCheeseHomemade,0.2,943,74.2,50.3,48.7,what its recipe uses
+VFX.CamembertCheeseHomemade,0.2,943,74.2,50.3,48.7,what its recipe uses
+VFX.SwissCheeseHomemade,0.04,189,14.8,10.1,9.74,what its recipe uses
+VFX.ParmesanCheeseHomemade,0.04,189,14.8,10.1,9.74,what its recipe uses
+VFX.CheddarCheeseHomemade,0.04,189,14.8,10.1,9.74,what its recipe uses
+VFX.BlueCheeseHomemade,0.04,189,14.8,10.1,9.74,what its recipe uses
+VFX.FetaCheeseCurdsPot,2.55,1678,83.3,109,92.9,what its recipe uses
+VFX.FetaCheeseCurdsPotForged,2.55,1678,83.3,109,92.9,what its recipe uses
+VFX.FetaCheeseHomemade,0.3,1678,83.3,109,92.9,what its recipe uses
+VFX.MozzarellaWhey,0.2,54.0,10.3,0.72,1.7,"USDA: Whey, sweet, fluid"
+VFX.SwissWhey,0.2,54.0,10.3,0.72,1.7,"USDA: Whey, sweet, fluid"
+VFX.FetaWhey,0.2,54.0,10.3,0.72,1.7,"USDA: Whey, sweet, fluid"
+VFX.ParmesanWhey,0.2,54.0,10.3,0.72,1.7,"USDA: Whey, sweet, fluid"
+VFX.CheddarWhey,0.2,54.0,10.3,0.72,1.7,"USDA: Whey, sweet, fluid"
+VFX.CannedSavoryMince,0.35,396,21.0,24.0,24.0,estimate: Beef mince in gravy
+VFX.CannedSavoryMinceOpen,0.35,396,21.0,24.0,24.0,estimate: Beef mince in gravy
+VFX.CannedSavoryMince_Box,2.3,,,,,weight only
+VFX.CannedBeefRavioli,0.35,291,39.8,10.2,9.72,"USDA: Ravioli, meat-filled, with tomato sauce or meat sauce, canned"
+VFX.CannedBeefRavioliOpen,0.35,291,39.8,10.2,9.72,"USDA: Ravioli, meat-filled, with tomato sauce or meat sauce, canned"
+VFX.CannedBeefRavioli_Box,2.3,,,,,weight only
+VFX.CannedSpinachRavioli,0.35,231,40.9,4.35,7.44,"USDA: Ravioli, cheese-filled, canned"
+VFX.CannedSpinachRavioliOpen,0.35,231,40.9,4.35,7.44,"USDA: Ravioli, cheese-filled, canned"
+VFX.CannedSpinachRavioli_Box,2.3,,,,,weight only
+VFX.CannedMushroomRavioli,0.35,231,40.9,4.35,7.44,"USDA: Ravioli, cheese-filled, canned"
+VFX.CannedMushroomRavioliOpen,0.35,231,40.9,4.35,7.44,"USDA: Ravioli, cheese-filled, canned"
+VFX.CannedMushroomRavioli_Box,2.3,,,,,weight only
+VFX.CannedSpaghettiAndMeatballs,0.35,300,34.3,12.3,13.1,"USDA: Spaghetti, with meatballs in tomato sauce, canned"
+VFX.CannedSpaghettiAndMeatballsOpen,0.35,300,34.3,12.3,13.1,"USDA: Spaghetti, with meatballs in tomato sauce, canned"
+VFX.CannedSpaghettiAndMeatballs_Box,2.3,,,,,weight only
+VFX.CannedSpaghetti,0.35,228,45.0,2.4,6.9,estimate: Canned spaghetti in tomato sauce
+VFX.CannedSpaghettiOpen,0.35,228,45.0,2.4,6.9,estimate: Canned spaghetti in tomato sauce
+VFX.CannedSpaghetti_Box,2.3,,,,,weight only
+VFX.CannedSloppyJoe,0.35,330,30.0,13.5,22.5,estimate: Ground beef in tomato sauce
+VFX.CannedSloppyJoeOpen,0.35,330,30.0,13.5,22.5,estimate: Ground beef in tomato sauce
+VFX.CannedSloppyJoe_Box,2.3,,,,,weight only
+VFX.CannedMeatloaf,0.35,510,24.0,30.0,36.0,estimate: Meatloaf in sauce
+VFX.CannedMeatloafOpen,0.35,510,24.0,30.0,36.0,estimate: Meatloaf in sauce
+VFX.CannedMeatloaf_Box,2.3,,,,,weight only
+VFX.CannedVegetarianChili,0.35,258,43.5,2.7,15.0,estimate: Bean chili without meat
+VFX.CannedVegetarianChiliOpen,0.35,258,43.5,2.7,15.0,estimate: Bean chili without meat
+VFX.CannedVegetarianChili_Box,2.3,,,,,weight only
+VFX.CannedRedBeansAndRice,0.35,297,51.0,4.5,12.9,estimate: Red beans and rice
+VFX.CannedRedBeansAndRiceOpen,0.35,297,51.0,4.5,12.9,estimate: Red beans and rice
+VFX.CannedRedBeansAndRice_Box,2.3,,,,,weight only
+VFX.CannedClamChowder,0.35,216,31.0,6.18,9.51,"USDA: Soup, clam chowder, new england, canned, condensed"
+VFX.CannedClamChowderOpen,0.35,216,31.0,6.18,9.51,"USDA: Soup, clam chowder, new england, canned, condensed"
+VFX.CannedClamChowder_Box,2.3,,,,,weight only
+VFX.CannedBroccoliCheddarSoup,0.35,261,23.1,15.9,6.3,"USDA: Soup, broccoli cheese, canned, condensed, commercial"
+VFX.CannedBroccoliCheddarSoupOpen,0.35,261,23.1,15.9,6.3,"USDA: Soup, broccoli cheese, canned, condensed, commercial"
+VFX.CannedBroccoliCheddarSoup_Box,2.3,,,,,weight only
+VFX.CannedChickenNoodleSoup,0.35,144,18.2,4.65,7.11,"USDA: Soup, chicken noodle, canned, condensed"
+VFX.CannedChickenNoodleSoupOpen,0.35,144,18.2,4.65,7.11,"USDA: Soup, chicken noodle, canned, condensed"
+VFX.CannedChickenNoodleSoup_Box,2.3,,,,,weight only
+VFX.CannedFrenchOnionSoup,0.35,138,20.0,4.26,9.18,"USDA: Soup, onion, canned, condensed"
+VFX.CannedFrenchOnionSoupOpen,0.35,138,20.0,4.26,9.18,"USDA: Soup, onion, canned, condensed"
+VFX.CannedFrenchOnionSoup_Box,2.3,,,,,weight only
+VFX.CannedLaksaNoodleSoup,0.35,288,24.0,18.0,7.5,estimate: Coconut curry noodle soup
+VFX.CannedLaksaNoodleSoupOpen,0.35,288,24.0,18.0,7.5,estimate: Coconut curry noodle soup
+VFX.CannedLaksaNoodleSoup_Box,2.3,,,,,weight only
+VFX.CannedLentilSoup,0.35,240,39.0,3.6,14.4,estimate: Lentil soup
+VFX.CannedLentilSoupOpen,0.35,240,39.0,3.6,14.4,estimate: Lentil soup
+VFX.CannedLentilSoup_Box,2.3,,,,,weight only
+VFX.CannedMinestroneSoup,0.35,204,27.5,6.15,10.4,"USDA: Soup, minestrone, canned, condensed"
+VFX.CannedMinestroneSoupOpen,0.35,204,27.5,6.15,10.4,"USDA: Soup, minestrone, canned, condensed"
+VFX.CannedMinestroneSoup_Box,2.3,,,,,weight only
+VFX.CannedPeaHamSoup,0.35,423,62.4,9.84,23.0,"USDA: Soup, pea, split with ham, canned, condensed"
+VFX.CannedPeaHamSoupOpen,0.35,423,62.4,9.84,23.0,"USDA: Soup, pea, split with ham, canned, condensed"
+VFX.CannedPeaHamSoup_Box,2.3,,,,,weight only
+VFX.CannedPotatoLeekSoup,0.35,222,38.4,5.64,4.53,"USDA: Soup, cream of potato, canned, condensed"
+VFX.CannedPotatoLeekSoupOpen,0.35,222,38.4,5.64,4.53,"USDA: Soup, cream of potato, canned, condensed"
+VFX.CannedPotatoLeekSoup_Box,2.3,,,,,weight only
+VFX.CannedPumpkinSoup,0.35,153,25.5,4.5,3.0,estimate: Pumpkin soup
+VFX.CannedPumpkinSoupOpen,0.35,153,25.5,4.5,3.0,estimate: Pumpkin soup
+VFX.CannedPumpkinSoup_Box,2.3,,,,,weight only
+VFX.CannedTomatoSoup,0.35,198,45.7,1.32,4.38,"USDA: Soup, tomato, canned, condensed"
+VFX.CannedTomatoSoupOpen,0.35,198,45.7,1.32,4.38,"USDA: Soup, tomato, canned, condensed"
+VFX.CannedTomatoSoup_Box,2.3,,,,,weight only
+VFX.CannedBeefMushroomStew,0.35,297,23.6,16.6,13.2,"USDA: Beef stew, canned entree"
+VFX.CannedBeefMushroomStewOpen,0.35,297,23.6,16.6,13.2,"USDA: Beef stew, canned entree"
+VFX.CannedBeefMushroomStew_Box,2.3,,,,,weight only
+VFX.CannedIrishStew,0.35,297,23.6,16.6,13.2,"USDA: Beef stew, canned entree"
+VFX.CannedIrishStewOpen,0.35,297,23.6,16.6,13.2,"USDA: Beef stew, canned entree"
+VFX.CannedIrishStew_Box,2.3,,,,,weight only
+VFX.CannedPepperSteakStew,0.35,297,23.6,16.6,13.2,"USDA: Beef stew, canned entree"
+VFX.CannedPepperSteakStewOpen,0.35,297,23.6,16.6,13.2,"USDA: Beef stew, canned entree"
+VFX.CannedPepperSteakStew_Box,2.3,,,,,weight only
+VFX.CannedSteakOnionStew,0.35,297,23.6,16.6,13.2,"USDA: Beef stew, canned entree"
+VFX.CannedSteakOnionStewOpen,0.35,297,23.6,16.6,13.2,"USDA: Beef stew, canned entree"
+VFX.CannedSteakOnionStew_Box,2.3,,,,,weight only
+VFX.CannedChiliBeanStew,0.35,309,39.6,11.3,18.4,"USDA: Chili with beans, canned"
+VFX.CannedChiliBeanStewOpen,0.35,309,39.6,11.3,18.4,"USDA: Chili with beans, canned"
+VFX.CannedChiliBeanStew_Box,2.3,,,,,weight only
+VFX.CannedVegetableStew,0.35,165,28.5,3.0,6.0,estimate: Vegetable stew
+VFX.CannedVegetableStewOpen,0.35,165,28.5,3.0,6.0,estimate: Vegetable stew
+VFX.CannedVegetableStew_Box,2.3,,,,,weight only
+VFX.CannedBlackBeans,0.35,273,49.8,0.87,18.1,"USDA: Beans, black turtle, mature seeds, canned"
+VFX.CannedBlackBeansOpen,0.35,273,49.8,0.87,18.1,"USDA: Beans, black turtle, mature seeds, canned"
+VFX.CannedBlackBeans_Box,2.3,,,,,weight only
+VFX.CannedChickpeas,0.35,264,40.5,5.85,14.8,"USDA: Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, solids and liquids"
+VFX.CannedChickpeasOpen,0.35,264,40.5,5.85,14.8,"USDA: Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, solids and liquids"
+VFX.CannedChickpeas_Box,2.3,,,,,weight only
+VFX.CannedKidneyBeans,0.35,243,44.4,1.08,15.7,"USDA: Beans, kidney, red, mature seeds, canned, solids and liquids"
+VFX.CannedKidneyBeansOpen,0.35,243,44.4,1.08,15.7,"USDA: Beans, kidney, red, mature seeds, canned, solids and liquids"
+VFX.CannedKidneyBeans_Box,2.3,,,,,weight only
+VFX.CannedLentils,0.35,276,46.5,0.9,21.0,estimate: Lentils
+VFX.CannedLentilsOpen,0.35,276,46.5,0.9,21.0,estimate: Lentils
+VFX.CannedLentils_Box,2.3,,,,,weight only
+VFX.CannedWhiteBeans,0.35,342,63.6,0.87,21.8,"USDA: Beans, white, mature seeds, canned"
+VFX.CannedWhiteBeansOpen,0.35,342,63.6,0.87,21.8,"USDA: Beans, white, mature seeds, canned"
+VFX.CannedWhiteBeans_Box,2.3,,,,,weight only
+VFX.CannedThreeBeanMix,0.35,261,45.0,2.61,16.2,"estimate: Average of black beans, kidney beans and chickpeas"
+VFX.CannedThreeBeanMixOpen,0.35,261,45.0,2.61,16.2,"estimate: Average of black beans, kidney beans and chickpeas"
+VFX.CannedThreeBeanMix_Box,2.3,,,,,weight only
+VFX.CannedSlicedMushroom,0.35,45.0,9.16,0.52,3.37,"USDA: Mushrooms, canned, drained solids"
+VFX.CannedSlicedMushroomOpen,0.35,45.0,9.16,0.52,3.37,"USDA: Mushrooms, canned, drained solids"
+VFX.CannedSlicedMushroom_Box,2.3,,,,,weight only
+VFX.CannedEdamameBeans,0.35,236,17.4,10.1,23.2,"USDA: Edamame, frozen, prepared"
+VFX.CannedEdamameBeansOpen,0.35,236,17.4,10.1,23.2,"USDA: Edamame, frozen, prepared"
+VFX.CannedEdamameBeans_Box,2.3,,,,,weight only
+VFX.CannedMixedVegetableMedley,0.35,108,21.4,0.75,4.26,"USDA: Vegetables, mixed, canned, solids and liquids"
+VFX.CannedMixedVegetableMedleyOpen,0.35,108,21.4,0.75,4.26,"USDA: Vegetables, mixed, canned, solids and liquids"
+VFX.CannedMixedVegetableMedley_Box,2.3,,,,,weight only
+VFX.CannedGreenBeans,0.35,45.0,9.81,0.51,2.16,"USDA: Beans, snap, green, canned, regular pack, solids and liquids"
+VFX.CannedGreenBeansOpen,0.35,45.0,9.81,0.51,2.16,"USDA: Beans, snap, green, canned, regular pack, solids and liquids"
+VFX.CannedGreenBeans_Box,2.3,,,,,weight only
+VFX.CannedSpinach,0.35,57.0,8.76,1.11,6.33,"USDA: Spinach, canned, regular pack, solids and liquids"
+VFX.CannedSpinachOpen,0.35,57.0,8.76,1.11,6.33,"USDA: Spinach, canned, regular pack, solids and liquids"
+VFX.CannedSpinach_Box,2.3,,,,,weight only
+VFX.CannedPumpkinPuree,0.35,102,24.3,0.84,3.3,"USDA: Pumpkin, canned, without salt"
+VFX.CannedPumpkinPureeOpen,0.35,102,24.3,0.84,3.3,"USDA: Pumpkin, canned, without salt"
+VFX.CannedPumpkinPuree_Box,2.3,,,,,weight only
+VFX.CannedCreamCorn,0.35,222,55.8,1.26,5.22,"USDA: Corn, sweet, white, canned, cream style, regular pack"
+VFX.CannedCreamCornOpen,0.35,222,55.8,1.26,5.22,"USDA: Corn, sweet, white, canned, cream style, regular pack"
+VFX.CannedCreamCorn_Box,2.3,,,,,weight only
+VFX.CannedCollard,0.25,52.0,7.6,0.8,3.8,estimate: Collard greens and their liquid
+VFX.CannedCollardOpen,0.25,52.0,7.6,0.8,3.8,estimate: Collard greens and their liquid
+VFX.CannedCollard_Box,1.7,,,,,weight only
+VFX.CannedPassionfruit,0.35,291,66.0,1.5,4.8,estimate: Passion fruit in syrup
+VFX.CannedPassionfruitOpen,0.35,291,66.0,1.5,4.8,estimate: Passion fruit in syrup
+VFX.CannedPassionfruit_Box,2.3,,,,,weight only
+VFX.CannedAppleSlices,0.35,201,50.4,1.29,0.54,"USDA: Apples, canned, sweetened, sliced, drained, heated"
+VFX.CannedAppleSlicesOpen,0.35,201,50.4,1.29,0.54,"USDA: Apples, canned, sweetened, sliced, drained, heated"
+VFX.CannedAppleSlices_Box,2.3,,,,,weight only
+VFX.CannedPearSlices,0.35,222,57.6,0.39,0.6,"USDA: Pears, canned, heavy syrup pack, solids and liquids"
+VFX.CannedPearSlicesOpen,0.35,222,57.6,0.39,0.6,"USDA: Pears, canned, heavy syrup pack, solids and liquids"
+VFX.CannedPearSlices_Box,2.3,,,,,weight only
+VFX.CannedMangoSlices,0.35,228,57.6,0.6,1.2,estimate: Fruit in heavy syrup
+VFX.CannedMangoSlicesOpen,0.35,228,57.6,0.6,1.2,estimate: Fruit in heavy syrup
+VFX.CannedMangoSlices_Box,2.3,,,,,weight only
+VFX.CannedLychees,0.35,228,57.6,0.6,1.2,estimate: Fruit in heavy syrup
+VFX.CannedLycheesOpen,0.35,228,57.6,0.6,1.2,estimate: Fruit in heavy syrup
+VFX.CannedLychees_Box,2.3,,,,,weight only
+VFX.CannedApricots,0.35,249,64.5,0.24,1.59,"USDA: Apricots, canned, heavy syrup pack, with skin, solids and liquids"
+VFX.CannedApricotsOpen,0.35,249,64.5,0.24,1.59,"USDA: Apricots, canned, heavy syrup pack, with skin, solids and liquids"
+VFX.CannedApricots_Box,2.3,,,,,weight only
+VFX.CannedMandarinOranges,0.25,122,32.4,0.2,0.9,"USDA: Tangerines, (mandarin oranges), canned, light syrup pack"
+VFX.CannedMandarinOrangesOpen,0.25,122,32.4,0.2,0.9,"USDA: Tangerines, (mandarin oranges), canned, light syrup pack"
+VFX.CannedMandarinOranges_Box,1.7,,,,,weight only
+VFX.CannedCranberrySauce,0.25,320,81.2,0.08,2.1,"USDA: Cranberry sauce, jellied, canned, OCEAN SPRAY"
+VFX.CannedCranberrySauceOpen,0.25,320,81.2,0.08,2.1,"USDA: Cranberry sauce, jellied, canned, OCEAN SPRAY"
+VFX.CannedCranberrySauce_Box,1.7,,,,,weight only
+VFX.CannedApplePieFilling,0.35,300,78.3,0.3,0.3,"USDA: Pie fillings, apple, canned"
+VFX.CannedApplePieFillingOpen,0.35,300,78.3,0.3,0.3,"USDA: Pie fillings, apple, canned"
+VFX.CannedApplePieFilling_Box,2.3,,,,,weight only
+VFX.CannedCherryPieFilling,0.35,345,84.0,0.21,1.11,"USDA: Pie fillings, canned, cherry"
+VFX.CannedCherryPieFillingOpen,0.35,345,84.0,0.21,1.11,"USDA: Pie fillings, canned, cherry"
+VFX.CannedCherryPieFilling_Box,2.3,,,,,weight only
+VFX.CannedBlueberryPieFilling,0.35,543,133,0.6,1.23,"USDA: Pie fillings, blueberry, canned"
+VFX.CannedBlueberryPieFillingOpen,0.35,543,133,0.6,1.23,"USDA: Pie fillings, blueberry, canned"
+VFX.CannedBlueberryPieFilling_Box,2.3,,,,,weight only
+VFX.CannedStrawberryPieFilling,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedStrawberryPieFillingOpen,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedStrawberryPieFilling_Box,2.3,,,,,weight only
+VFX.CannedPeachPieFilling,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedPeachPieFillingOpen,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedPeachPieFilling_Box,2.3,,,,,weight only
+VFX.CannedMixedBerryPieFilling,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedMixedBerryPieFillingOpen,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedMixedBerryPieFilling_Box,2.3,,,,,weight only
+VFX.CannedBlackberryPieFilling,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedBlackberryPieFillingOpen,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedBlackberryPieFilling_Box,2.3,,,,,weight only
+VFX.CannedRaspberryPieFilling,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedRaspberryPieFillingOpen,0.35,336,82.5,0.3,1.2,estimate: Fruit pie filling
+VFX.CannedRaspberryPieFilling_Box,2.3,,,,,weight only
+VFX.CannedLemonCreamPieFilling,0.35,387,81.0,6.0,2.4,estimate: Lemon cream filling
+VFX.CannedLemonCreamPieFillingOpen,0.35,387,81.0,6.0,2.4,estimate: Lemon cream filling
+VFX.CannedLemonCreamPieFilling_Box,2.3,,,,,weight only
+VFX.CannedChicken,0.23,330,0.0,15.9,43.6,"USDA: Chicken, canned, meat only, with broth"
+VFX.CannedChickenOpen,0.23,330,0.0,15.9,43.6,"USDA: Chicken, canned, meat only, with broth"
+VFX.CannedChicken_Box,1.6,,,,,weight only
+VFX.CannedHam,0.23,288,0.0,14.9,36.0,"USDA: Pork, cured, ham, extra lean and regular, canned, unheated"
+VFX.CannedHamOpen,0.23,288,0.0,14.9,36.0,"USDA: Pork, cured, ham, extra lean and regular, canned, unheated"
+VFX.CannedHam_Box,1.6,,,,,weight only
+VFX.CannedSalmon,0.23,258,0.0,9.94,39.4,"USDA: Fish, salmon, pink, canned, total can contents"
+VFX.CannedSalmonOpen,0.23,258,0.0,9.94,39.4,"USDA: Fish, salmon, pink, canned, total can contents"
+VFX.CannedSalmon_Box,1.6,,,,,weight only
+VFX.CannedAnchovies,0.08,105,0.0,4.86,14.5,"USDA: Fish, anchovy, european, canned in oil, drained solids"
+VFX.CannedAnchoviesOpen,0.08,105,0.0,4.86,14.5,"USDA: Fish, anchovy, european, canned in oil, drained solids"
+VFX.CannedAnchovies_Box,0.7,,,,,weight only
+VFX.CannedCatFood,0.23,190,6.0,10.0,19.0,estimate: Canned cat food
+VFX.CannedCatFoodOpen,0.23,190,6.0,10.0,19.0,estimate: Canned cat food
+VFX.CannedCatFood_Box,1.6,,,,,weight only
+VFX.CannedClams,0.25,170,7.08,1.91,29.0,"USDA: Mollusks, clam, mixed species, canned, drained solids"
+VFX.CannedClamsOpen,0.25,170,7.08,1.91,29.0,"USDA: Mollusks, clam, mixed species, canned, drained solids"
+VFX.CannedClams_Box,1.7,,,,,weight only
+VFX.CannedCrickets,0.23,145,4.0,6.5,18.0,"estimate: Crickets, half full"
+VFX.CannedSnails,0.23,108,2.4,1.68,19.3,"USDA: Mollusks, snail, raw"
+VFX.CannedWorms,0.23,78.0,2.4,1.8,12.6,"estimate: Earthworms, 60% of the can"
+VFX.CannedCoconutMilk,0.35,591,8.43,63.9,6.06,"USDA: Nuts, coconut milk, canned (liquid expressed from grated meat and water)"
+VFX.CannedCoconutMilkOpen,0.35,591,8.43,63.9,6.06,"USDA: Nuts, coconut milk, canned (liquid expressed from grated meat and water)"
+VFX.CannedCoconutCream,0.35,990,20.0,104,10.9,"USDA: Nuts, coconut cream, raw (liquid expressed from grated meat)"
+VFX.CannedCoconutCreamOpen,0.35,990,20.0,104,10.9,"USDA: Nuts, coconut cream, raw (liquid expressed from grated meat)"
+VFX.CannedBrownGravy,0.25,106,9.62,4.72,7.5,"USDA: Gravy, beef, canned, ready-to-serve"
+VFX.CannedBrownGravyOpen,0.25,106,9.62,4.72,7.5,"USDA: Gravy, beef, canned, ready-to-serve"
+VFX.CannedBrownGravy_Box,1.7,,,,,weight only
+VFX.CannedCountryGravy,0.25,152,12.0,10.0,3.6,estimate: White milk gravy
+VFX.CannedCountryGravyOpen,0.25,152,12.0,10.0,3.6,estimate: White milk gravy
+VFX.CannedCountryGravy_Box,1.7,,,,,weight only
+VFX.CannedPepperGravy,0.25,152,12.0,10.0,3.6,estimate: White milk gravy
+VFX.CannedPepperGravyOpen,0.25,152,12.0,10.0,3.6,estimate: White milk gravy
+VFX.CannedPepperGravy_Box,1.7,,,,,weight only
+VFX.CannedSausageGravy,0.25,210,12.0,15.0,7.0,estimate: White gravy with sausage
+VFX.CannedSausageGravyOpen,0.25,210,12.0,15.0,7.0,estimate: White gravy with sausage
+VFX.CannedSausageGravy_Box,1.7,,,,,weight only
+VFX.CannedMushroomGravy,0.25,100,10.9,5.42,2.52,"USDA: Gravy, mushroom, canned"
+VFX.CannedMushroomGravyOpen,0.25,100,10.9,5.42,2.52,"USDA: Gravy, mushroom, canned"
+VFX.CannedMushroomGravy_Box,1.7,,,,,weight only
+VFX.CannedChickenGravy,0.25,96.0,10.6,5.24,1.42,"USDA: Gravy, chicken, canned or bottled, ready-to-serve"
+VFX.CannedChickenGravyOpen,0.25,96.0,10.6,5.24,1.42,"USDA: Gravy, chicken, canned or bottled, ready-to-serve"
+VFX.CannedChickenGravy_Box,1.7,,,,,weight only
+VFX.CannedTurkeyGravy,0.25,102,10.2,4.2,5.2,"USDA: Gravy, turkey, canned, ready-to-serve"
+VFX.CannedTurkeyGravyOpen,0.25,102,10.2,4.2,5.2,"USDA: Gravy, turkey, canned, ready-to-serve"
+VFX.CannedTurkeyGravy_Box,1.7,,,,,weight only
+VFX.CannedPorkGravy,0.25,98.0,10.0,5.4,2.4,estimate: Pork gravy
+VFX.CannedPorkGravyOpen,0.25,98.0,10.0,5.4,2.4,estimate: Pork gravy
+VFX.CannedPorkGravy_Box,1.7,,,,,weight only
+VFX.CannedOnionGravy,0.25,84.0,11.0,3.4,2.4,estimate: Onion gravy
+VFX.CannedOnionGravyOpen,0.25,84.0,11.0,3.4,2.4,estimate: Onion gravy
+VFX.CannedOnionGravy_Box,1.7,,,,,weight only
+VFX.JarBlackOlives,1.2,696,36.2,65.4,5.04,"USDA: Olives, ripe, canned (small-extra large)"
+VFX.JarBlackOlivesOpen,1.2,696,36.2,65.4,5.04,"USDA: Olives, ripe, canned (small-extra large)"
+VFX.JarGreenOlives,1.2,870,23.0,91.8,6.18,"USDA: Olives, pickled, canned or bottled, green"
+VFX.JarGreenOlivesOpen,1.2,870,23.0,91.8,6.18,"USDA: Olives, pickled, canned or bottled, green"
+VFX.JarSundriedTomatoes,1.2,1278,140,84.5,30.4,"USDA: Tomatoes, sun-dried, packed in oil, drained"
+VFX.JarSundriedTomatoesOpen,1.2,1278,140,84.5,30.4,"USDA: Tomatoes, sun-dried, packed in oil, drained"
+VFX.JarPickledPeppers,1.2,132,27.4,2.4,4.8,"USDA: Peppers, hot pickled, canned"
+VFX.JarPickledPeppersOpen,1.2,132,27.4,2.4,4.8,"USDA: Peppers, hot pickled, canned"
+VFX.JarPickledEggs,1.2,864,9.0,60.0,72.0,"estimate: Pickled eggs, 12"
+VFX.JarPickledEggsOpen,1.2,864,9.0,60.0,72.0,"estimate: Pickled eggs, 12"
+VFX.JarPickleJuiceOpen,0.4,18.0,4.0,0.0,0.2,estimate: Pickle brine
+VFX.JarPickles,1.05,96.0,19.7,1.95,3.45,what its recipe uses
+VFX.JarApricots,0.8,173,40.0,1.4,5.04,"USDA: Apricots, raw"
+VFX.JarApricotsOpen,0.8,173,40.0,1.4,5.04,"USDA: Apricots, raw"
+VFX.JarPlums,0.8,166,41.0,1.01,2.52,"USDA: Plums, raw"
+VFX.JarPlumsOpen,0.8,166,41.0,1.01,2.52,"USDA: Plums, raw"
+VFX.JarGreenBeans,0.8,112,25.1,0.79,6.59,"USDA: Beans, snap, green, raw"
+VFX.JarGreenBeansOpen,0.8,112,25.1,0.79,6.59,"USDA: Beans, snap, green, raw"
+VFX.JarBeetroot,0.8,155,34.4,0.61,5.8,"USDA: Beets, raw"
+VFX.JarBeetrootOpen,0.8,155,34.4,0.61,5.8,"USDA: Beets, raw"
+VFX.JarCorn,0.8,310,67.3,4.86,11.8,"USDA: Corn, sweet, yellow, raw"
+VFX.JarCornOpen,0.8,310,67.3,4.86,11.8,"USDA: Corn, sweet, yellow, raw"
+VFX.JarPeach,0.8,140,34.3,0.9,3.28,"USDA: Peaches, yellow, raw"
+VFX.JarPeachOpen,0.8,140,34.3,0.9,3.28,"USDA: Peaches, yellow, raw"
+VFX.JarPear,0.8,205,54.7,0.5,1.3,"USDA: Pears, raw"
+VFX.JarPearOpen,0.8,205,54.7,0.5,1.3,"USDA: Pears, raw"
+VFX.JarCherry,0.8,227,57.6,0.72,3.82,"USDA: Cherries, sweet, raw"
+VFX.JarCherryOpen,0.8,227,57.6,0.72,3.82,"USDA: Cherries, sweet, raw"
+VFX.JarGreenPeas,0.8,292,51.8,1.44,19.5,"USDA: Peas, green, raw"
+VFX.JarGreenPeasOpen,0.8,292,51.8,1.44,19.5,"USDA: Peas, green, raw"
+VFX.JarSquash,0.8,162,42.1,0.36,3.6,"USDA: Squash, winter, butternut, raw"
+VFX.JarSquashOpen,0.8,162,42.1,0.36,3.6,"USDA: Squash, winter, butternut, raw"
+VFX.JarZucchini,0.8,61.2,11.2,1.15,4.36,"USDA: Squash, summer, zucchini, includes skin, raw"
+VFX.JarZucchiniOpen,0.8,61.2,11.2,1.15,4.36,"USDA: Squash, summer, zucchini, includes skin, raw"
+VFX.JarSweetPotato,0.8,310,72.4,0.18,5.65,"USDA: Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+VFX.JarSweetPotatoOpen,0.8,310,72.4,0.18,5.65,"USDA: Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+VFX.JarBrusselSprouts,0.8,155,32.2,1.08,12.2,"USDA: Brussels sprouts, raw"
+VFX.JarBrusselSproutsOpen,0.8,155,32.2,1.08,12.2,"USDA: Brussels sprouts, raw"
+VFX.JarPumpkin,0.8,93.6,23.4,0.36,3.6,"USDA: Pumpkin, raw"
+VFX.JarPumpkinOpen,0.8,93.6,23.4,0.36,3.6,"USDA: Pumpkin, raw"
+VFX.JarOnion,0.8,144,33.6,0.36,3.96,"USDA: Onions, raw"
+VFX.JarOnionOpen,0.8,144,33.6,0.36,3.96,"USDA: Onions, raw"
+VFX.JarPepperJalapeno,0.8,104,23.4,1.33,3.28,"USDA: Peppers, jalapeno, raw"
+VFX.JarPepperJalapenoOpen,0.8,104,23.4,1.33,3.28,"USDA: Peppers, jalapeno, raw"
+VFX.JarCucumber,0.8,54.0,13.1,0.4,2.34,"USDA: Cucumber, with peel, raw"
+VFX.JarCucumberOpen,0.8,54.0,13.1,0.4,2.34,"USDA: Cucumber, with peel, raw"
+VFX.JarGarlic,0.8,536,119,1.8,22.9,"USDA: Garlic, raw"
+VFX.JarGarlicOpen,0.8,536,119,1.8,22.9,"USDA: Garlic, raw"
+VFX.RolledOats,1.2,4548,812,78.2,158,"USDA: Cereals, oats, regular and quick, not fortified, dry"
+VFX.PowderedSugar,0.5,1945,499,0.0,0.0,"USDA: Sugars, powdered"
+VFX.VanillaExtract,0.12,67.2,17.3,0.0,0.04,"USDA: Vanilla extract, imitation, no alcohol"
+VFX.Sprinkles,0.1,480,82.0,16.0,0.5,estimate: Sugar sprinkles
+VFX.Molasses,0.5,1450,374,0.5,0.0,USDA: Molasses
+VFX.SugarBeetSugar,0.45,1757,454,0.0,0.0,what its recipe uses
+VFX.RyeFlour,2,6980,1509,30.4,218,"USDA: Rye flour, medium"
+VFX.BarleyFlour,2,6900,1490,32.0,210,USDA: Barley flour or meal
+VFX.OatFlour,0.3,1137,203,19.6,39.4,what its recipe uses
+VFX.AcornFlour,0.039,194,20.4,12.0,3.08,what its recipe uses
+VFX.CanisterGrits,0.7,2590,554,12.2,53.5,"USDA: Cereals, corn grits, white, regular and quick, enriched, dry"
+VFX.HomemadeGrits,2,7420,1592,24.0,176,"USDA: Cereals, corn grits, yellow, regular and quick, unenriched, dry"
+VFX.Breadcrumbs,0.099,399,74.1,5.0,13.3,what its recipe uses
+VFX.Croutons,0.15,610,110,9.9,17.8,"USDA: Croutons, plain"
+VFX.CroutonsGarlic,0.15,698,95.2,27.5,16.2,"USDA: Croutons, seasoned"
+VFX.CroutonsHerbButter,0.15,698,95.2,27.5,16.2,"USDA: Croutons, seasoned"
+VFX.CroutonsCheddar,0.15,698,95.2,27.5,16.2,"USDA: Croutons, seasoned"
+VFX.BagShreddedCoconut,0.2,1002,95.3,71.0,5.76,"USDA: Nuts, coconut meat, dried (desiccated), sweetened, shredded"
+VFX.BagFriedOnion,0.17,1003,68.0,78.2,8.5,estimate: French fried onions
+VFX.BoxInstantMashedPotato,0.2,,,,,weight only
+VFX.BakingPowder,0.25,,,,,weight only
+VFX.GravyMixCountry,0.03,,,,,weight only
+VFX.GravyMixPepper,0.03,,,,,weight only
+VFX.GravyMixMushroom,0.03,,,,,weight only
+VFX.GravyMixChicken,0.03,,,,,weight only
+VFX.GravyMixTurkey,0.03,,,,,weight only
+VFX.GravyMixPork,0.03,,,,,weight only
+VFX.GravyMixOnion,0.03,,,,,weight only
+VFX.SeasoningMixWingsBuffalo,0.04,120,24.8,1.2,2.4,"estimate: Packet of seasoning, mostly salt and spices"
+VFX.SeasoningMixWingsBBQ,0.04,120,24.8,1.2,2.4,"estimate: Packet of seasoning, mostly salt and spices"
+VFX.SeasoningMixWingsHoneyBBQ,0.04,120,24.8,1.2,2.4,"estimate: Packet of seasoning, mostly salt and spices"
+VFX.SeasoningMixWingsGarlicParmesan,0.04,120,24.8,1.2,2.4,"estimate: Packet of seasoning, mostly salt and spices"
+VFX.SeasoningMixWingsSpicyCajun,0.04,120,24.8,1.2,2.4,"estimate: Packet of seasoning, mostly salt and spices"
+VFX.SeasoningMixWingsRanch,0.04,120,24.8,1.2,2.4,"estimate: Packet of seasoning, mostly salt and spices"
+VFX.SeasoningMixWingsHot,0.04,120,24.8,1.2,2.4,"estimate: Packet of seasoning, mostly salt and spices"
+VFX.SeasoningMixWingsCaribbeanJerk,0.04,120,24.8,1.2,2.4,"estimate: Packet of seasoning, mostly salt and spices"
+VFX.SeasoningMixWingsCrispy,0.06,207,45.0,0.9,4.2,estimate: Packet of seasoned flour and starch
+VFX.BoxChickenStuffingMix,0.17,648,124,6.97,21.4,"USDA: Kraft, Stove Top Stuffing Mix Chicken Flavor"
+VFX.BoxTurkeyStuffingMix,0.17,656,130,5.78,18.7,"USDA: Bread, stuffing, dry mix"
+VFX.BoxHerbStuffingMix,0.17,656,130,5.78,18.7,"USDA: Bread, stuffing, dry mix"
+VFX.BoxCornbreadStuffingMix,0.17,661,130,7.14,17.0,"USDA: Bread, stuffing, cornbread, dry mix"
+VFX.BoxScallopedPotatoes,0.15,537,111,6.88,11.7,"USDA: Potatoes, scalloped, dry mix, unprepared"
+VFX.PumpkinSoupSachet,0.025,92.5,15.5,2.5,1.88,"estimate: Cream of pumpkin soup, dry"
+VFX.PeaAndHamSoupSachet,0.025,88.8,14.5,1.25,5.0,"estimate: Pea and ham soup, dry"
+VFX.ChickenNoodleSoupSachet,0.025,94.2,15.6,1.63,3.85,"USDA: Soup, chicken noodle, dry, mix"
+VFX.TomatoSoupSachet,0.025,93.8,17.8,1.5,2.33,"estimate: Tomato soup, dry"
+VFX.BowlPumpkinSoup,0.825,92.5,15.5,2.5,1.88,what its recipe uses
+VFX.BowlPeaAndHamSoup,0.825,88.8,14.5,1.25,5.0,what its recipe uses
+VFX.BowlChickenNoodleSoup,0.825,94.2,15.6,1.63,3.85,what its recipe uses
+VFX.BowlTomatoSoup,0.825,93.8,17.8,1.5,2.33,what its recipe uses
+VFX.MugPumpkinSoup,0.525,92.5,15.5,2.5,1.88,what its recipe uses
+VFX.MugPeaAndHamSoup,0.525,88.8,14.5,1.25,5.0,what its recipe uses
+VFX.MugChickenNoodleSoup,0.525,94.2,15.6,1.63,3.85,what its recipe uses
+VFX.MugTomatoSoup,0.525,93.8,17.8,1.5,2.33,what its recipe uses
+VFX.MugPumpkinSoup_Clay,0.525,92.5,15.5,2.5,1.88,what its recipe uses
+VFX.MugPeaAndHamSoup_Clay,0.525,88.8,14.5,1.25,5.0,what its recipe uses
+VFX.MugChickenNoodleSoup_Clay,0.525,94.2,15.6,1.63,3.85,what its recipe uses
+VFX.MugTomatoSoup_Clay,0.525,93.8,17.8,1.5,2.33,what its recipe uses
+VFX.MugPumpkinSoup_White,0.525,92.5,15.5,2.5,1.88,what its recipe uses
+VFX.MugPeaAndHamSoup_White,0.525,88.8,14.5,1.25,5.0,what its recipe uses
+VFX.MugChickenNoodleSoup_White,0.525,94.2,15.6,1.63,3.85,what its recipe uses
+VFX.MugTomatoSoup_White,0.525,93.8,17.8,1.5,2.33,what its recipe uses
+VFX.MugPumpkinSoup_Spiffo,0.525,92.5,15.5,2.5,1.88,what its recipe uses
+VFX.MugPeaAndHamSoup_Spiffo,0.525,88.8,14.5,1.25,5.0,what its recipe uses
+VFX.MugChickenNoodleSoup_Spiffo,0.525,94.2,15.6,1.63,3.85,what its recipe uses
+VFX.MugTomatoSoup_Spiffo,0.525,93.8,17.8,1.5,2.33,what its recipe uses
+VFX.BoxPumpkinSoupSachets,0.12,,,,,weight only
+VFX.BoxPeaAndHamSoupSachets,0.12,,,,,weight only
+VFX.BoxChickenNoodleSoupSachets,0.12,,,,,weight only
+VFX.BoxTomatoSoupSachets,0.12,,,,,weight only
+VFX.ChickenRamenFlavourSachet,0.008,16.0,2.0,0.4,0.96,"estimate: Soup powder, mostly salt"
+VFX.BeefRamenFlavourSachet,0.008,16.0,2.0,0.4,0.96,"estimate: Soup powder, mostly salt"
+VFX.ShrimpRamenFlavourSachet,0.008,16.0,2.0,0.4,0.96,"estimate: Soup powder, mostly salt"
+VFX.PorkRamenFlavourSachet,0.008,16.0,2.0,0.4,0.96,"estimate: Soup powder, mostly salt"
+VFX.HotAndSpicyRamenFlavourSachet,0.008,16.0,2.0,0.4,0.96,"estimate: Soup powder, mostly salt"
+VFX.SoySauceRamenFlavourSachet,0.008,16.0,2.0,0.4,0.96,"estimate: Soup powder, mostly salt"
+VFX.ChickenRamen,0.093,390,53.2,15.4,9.6,what its recipe uses
+VFX.BeefRamen,0.093,390,53.2,15.4,9.6,what its recipe uses
+VFX.ShrimpRamen,0.093,390,53.2,15.4,9.6,what its recipe uses
+VFX.PorkRamen,0.093,390,53.2,15.4,9.6,what its recipe uses
+VFX.HotAndSpicyRamen,0.093,390,53.2,15.4,9.6,what its recipe uses
+VFX.SoySauceRamen,0.093,390,53.2,15.4,9.6,what its recipe uses
+VFX.BowlChickenRamen,0.893,390,53.2,15.4,9.6,what its recipe uses
+VFX.BowlBeefRamen,0.893,390,53.2,15.4,9.6,what its recipe uses
+VFX.BowlShrimpRamen,0.893,390,53.2,15.4,9.6,what its recipe uses
+VFX.BowlPorkRamen,0.893,390,53.2,15.4,9.6,what its recipe uses
+VFX.BowlHotAndSpicyRamen,0.893,390,53.2,15.4,9.6,what its recipe uses
+VFX.BowlSoySauceRamen,0.893,390,53.2,15.4,9.6,what its recipe uses
+VFX.BoxChickenRamen,0.49,1950,266,76.8,48.0,what its recipe uses
+VFX.BoxBeefRamen,0.49,1950,266,76.8,48.0,what its recipe uses
+VFX.BoxShrimpRamen,0.49,1950,266,76.8,48.0,what its recipe uses
+VFX.BoxPorkRamen,0.49,1950,266,76.8,48.0,what its recipe uses
+VFX.BoxHotAndSpicyRamen,0.49,1950,266,76.8,48.0,what its recipe uses
+VFX.BoxSoySauceRamen,0.49,1950,266,76.8,48.0,what its recipe uses
+VFX.PMCheddarBroccoli,0.15,568,105,7.23,20.8,"USDA: Macaroni and cheese dinner with dry sauce mix, boxed, uncooked"
+VFX.PMParmesan,0.15,568,105,7.23,20.8,"USDA: Macaroni and cheese dinner with dry sauce mix, boxed, uncooked"
+VFX.PMCreamyChicken,0.15,568,105,7.23,20.8,"USDA: Macaroni and cheese dinner with dry sauce mix, boxed, uncooked"
+VFX.PMCreamyPesto,0.15,568,105,7.23,20.8,"USDA: Macaroni and cheese dinner with dry sauce mix, boxed, uncooked"
+VFX.PMAlfredo,0.15,568,105,7.23,20.8,"USDA: Macaroni and cheese dinner with dry sauce mix, boxed, uncooked"
+VFX.PMMacCheese,0.15,568,105,7.23,20.8,"USDA: Macaroni and cheese dinner with dry sauce mix, boxed, uncooked"
+VFX.PMSaucepanCheddarBroccoli,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMSaucepanParmesan,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMSaucepanCreamyChicken,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMSaucepanCreamyPesto,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMSaucepanAlfredo,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMSaucepanMacCheese,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMCopperSaucepanCheddarBroccoli,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMCopperSaucepanParmesan,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMCopperSaucepanCreamyChicken,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMCopperSaucepanCreamyPesto,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMCopperSaucepanAlfredo,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMCopperSaucepanMacCheese,1.21,1116,120,57.8,31.0,what its recipe uses
+VFX.PMBowlCheddarBroccoli,0.755,558,60.0,28.9,15.5,what its recipe uses
+VFX.PMBowlParmesan,0.755,558,60.0,28.9,15.5,what its recipe uses
+VFX.PMBowlCreamyChicken,0.755,558,60.0,28.9,15.5,what its recipe uses
+VFX.PMBowlCreamyPesto,0.755,558,60.0,28.9,15.5,what its recipe uses
+VFX.PMBowlAlfredo,0.755,558,60.0,28.9,15.5,what its recipe uses
+VFX.PMBowlMacCheese,0.755,558,60.0,28.9,15.5,what its recipe uses
+VFX.RMChicken,0.2,718,152,2.54,21.7,"USDA: Rice and vermicelli mix, beef flavor, unprepared"
+VFX.RMMexican,0.2,718,152,2.54,21.7,"USDA: Rice and vermicelli mix, beef flavor, unprepared"
+VFX.RMMedley,0.2,718,152,2.54,21.7,"USDA: Rice and vermicelli mix, beef flavor, unprepared"
+VFX.RMFried,0.2,718,152,2.54,21.7,"USDA: Rice and vermicelli mix, beef flavor, unprepared"
+VFX.RMSaucepanChicken,1.55,1076,152,43.1,22.1,what its recipe uses
+VFX.RMSaucepanMexican,1.55,1076,152,43.1,22.1,what its recipe uses
+VFX.RMSaucepanMedley,1.55,1076,152,43.1,22.1,what its recipe uses
+VFX.RMSaucepanFried,1.55,1076,152,43.1,22.1,what its recipe uses
+VFX.RMCopperSaucepanChicken,1.55,1076,152,43.1,22.1,what its recipe uses
+VFX.RMCopperSaucepanMexican,1.55,1076,152,43.1,22.1,what its recipe uses
+VFX.RMCopperSaucepanMedley,1.55,1076,152,43.1,22.1,what its recipe uses
+VFX.RMCopperSaucepanFried,1.55,1076,152,43.1,22.1,what its recipe uses
+VFX.RMBowlChicken,0.925,538,76.0,21.5,11.1,what its recipe uses
+VFX.RMBowlMexican,0.925,538,76.0,21.5,11.1,what its recipe uses
+VFX.RMBowlMedley,0.925,538,76.0,21.5,11.1,what its recipe uses
+VFX.RMBowlFried,0.925,538,76.0,21.5,11.1,what its recipe uses
+VFX.BrownRice,1,3670,762,32.0,75.4,"USDA: Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)"
+VFX.JasmineRice,1,3650,800,6.6,71.3,"USDA: Rice, white, long-grain, regular, raw, enriched"
+VFX.BasmatiRice,1,3650,800,6.6,71.3,"USDA: Rice, white, long-grain, regular, raw, enriched"
+VFX.ArborioRice,1,3580,792,5.2,65.0,"USDA: Rice, white, short-grain, enriched, uncooked"
+VFX.WaterSaucepanBrownRice,3,612,127,5.33,12.6,what its recipe uses
+VFX.WaterSaucepanJasmineRice,3,608,133,1.1,11.9,what its recipe uses
+VFX.WaterSaucepanBasmatiRice,3,608,133,1.1,11.9,what its recipe uses
+VFX.WaterSaucepanArborioRice,3,597,132,0.87,10.8,what its recipe uses
+VFX.WaterSaucepanCopperBrownRice,3,612,127,5.33,12.6,what its recipe uses
+VFX.WaterSaucepanCopperJasmineRice,3,608,133,1.1,11.9,what its recipe uses
+VFX.WaterSaucepanCopperBasmatiRice,3,608,133,1.1,11.9,what its recipe uses
+VFX.WaterSaucepanCopperArborioRice,3,597,132,0.87,10.8,what its recipe uses
+VFX.WaterPotBrownRice,3,612,127,5.33,12.6,what its recipe uses
+VFX.WaterPotJasmineRice,3,608,133,1.1,11.9,what its recipe uses
+VFX.WaterPotBasmatiRice,3,608,133,1.1,11.9,what its recipe uses
+VFX.WaterPotArborioRice,3,597,132,0.87,10.8,what its recipe uses
+VFX.WaterPotForgedBrownRice,3,612,127,5.33,12.6,what its recipe uses
+VFX.WaterPotForgedJasmineRice,3,608,133,1.1,11.9,what its recipe uses
+VFX.WaterPotForgedBasmatiRice,3,608,133,1.1,11.9,what its recipe uses
+VFX.WaterPotForgedArborioRice,3,597,132,0.87,10.8,what its recipe uses
+VFX.BrownRiceBowl,1,615,128,4.85,13.7,"USDA: Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)"
+VFX.JasmineRiceBowl,1,650,141,1.4,13.4,"USDA: Rice, white, long-grain, regular, enriched, cooked"
+VFX.BasmatiRiceBowl,1,650,141,1.4,13.4,"USDA: Rice, white, long-grain, regular, enriched, cooked"
+VFX.ArborioRiceBowl,1,650,144,0.95,11.8,"USDA: Rice, white, short-grain, enriched, cooked"
+VFX.LasagnaSheets,0.5,1855,373,7.55,65.2,"USDA: Pasta, dry, enriched"
+VFX.Macaroni,0.5,1855,373,7.55,65.2,"USDA: Pasta, dry, enriched"
+VFX.Fettuccine,0.5,1855,373,7.55,65.2,"USDA: Pasta, dry, enriched"
+VFX.Penne,0.5,1855,373,7.55,65.2,"USDA: Pasta, dry, enriched"
+VFX.WaterSaucepanMacaroni,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterSaucepanFettuccine,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterSaucepanPenne,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterSaucepanCopperMacaroni,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterSaucepanCopperFettuccine,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterSaucepanCopperPenne,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterPotMacaroni,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterPotFettuccine,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterPotPenne,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterPotForgedMacaroni,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterPotForgedFettuccine,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.WaterPotForgedPenne,3,309,62.2,1.26,10.9,what its recipe uses
+VFX.MacaroniBowl,1,790,154,4.65,29.0,"USDA: Pasta, cooked, enriched, without added salt"
+VFX.FettuccineBowl,1,790,154,4.65,29.0,"USDA: Pasta, cooked, enriched, without added salt"
+VFX.PenneBowl,1,790,154,4.65,29.0,"USDA: Pasta, cooked, enriched, without added salt"
+VFX.Gnocchi,0.5,790,165,3.0,20.0,"estimate: Potato gnocchi, 500 g pack"
+VFX.WaterSaucepanGnocchi,3,790,165,3.0,20.0,what its recipe uses
+VFX.WaterSaucepanCopperGnocchi,3,790,165,3.0,20.0,what its recipe uses
+VFX.WaterPotGnocchi,3,790,165,3.0,20.0,what its recipe uses
+VFX.WaterPotForgedGnocchi,3,790,165,3.0,20.0,what its recipe uses
+VFX.GnocchiBowl,1,395,82.5,1.5,10.0,what its recipe uses
+VFX.LasagnaPreparation,1.78,508,91.7,7.65,16.4,what its recipe uses
+VFX.SpicyMarinara,0.4,198,29.5,6.39,5.52,what its recipe uses
+VFX.MeatSauce,0.25,238,18.8,11.8,13.8,estimate: Tomato sauce with ground beef
+VFX.BasilPestoSauce,0.25,1065,15.3,106,12.5,"USDA: Sauce, pesto, ready-to-serve, shelf stable"
+VFX.AlfredoSauce,0.25,400,12.5,35.0,8.75,estimate: Cream and parmesan sauce
+VFX.BechamelSauce,0.25,312,22.5,20.0,10.0,"estimate: Milk, butter and flour"
+VFX.ApricotJam,0.35,605,161,0.5,1.75,"USDA: Jams and preserves, apricot"
+VFX.StrawberryJam,0.35,695,172,0.18,0.93,USDA: Jams and preserves
+VFX.GrapeJam,0.35,695,172,0.18,0.93,USDA: Jams and preserves
+VFX.RaspberryJam,0.35,695,172,0.18,0.93,USDA: Jams and preserves
+VFX.PeachJam,0.35,695,172,0.18,0.93,USDA: Jams and preserves
+VFX.BlackberryJam,0.35,695,172,0.18,0.93,USDA: Jams and preserves
+VFX.BlueberryJam,0.35,695,172,0.18,0.93,USDA: Jams and preserves
+VFX.LemonMarmalade,0.35,615,166,0.0,0.75,"USDA: Marmalade, orange"
+VFX.HazelnutSpread,0.35,1348,156,74.3,13.5,USDA: Chocolate-flavored hazelnut spread
+VFX.CheeseSpread,0.35,725,21.8,53.1,41.0,"USDA: Cheese spread, pasteurized process, American"
+VFX.LiverSpread,0.35,762,14.7,63.6,31.0,USDA: Liverwurst spread
+VFX.AppleButter,0.75,1490,201,81.7,1.79,what its recipe uses
+VFX.CinnamonButter,0.42,1468,205,81.9,3.52,what its recipe uses
+VFX.MapleButter,0.386,1394,175,81.1,0.86,what its recipe uses
+VFX.OatyOs,0.3,1116,220,19.8,37.2,"USDA: Cereals ready-to-eat, GENERAL MILLS, CHEERIOS"
+VFX.HoneyOatyOs,0.3,1161,239,13.5,25.8,"USDA: Cereals ready-to-eat, MALT-O-MEAL, Honey Nut SCOOTERS"
+VFX.RiceKrisps,0.3,1149,259,3.78,20.1,"USDA: Cereals ready-to-eat, RALSTON CRISP RICE"
+VFX.FrostyCrunch,0.3,1167,271,2.61,12.8,"USDA: Cereals ready-to-eat, MALT-O-MEAL, Frosted Flakes"
+VFX.FruityLoops,0.3,1173,258,9.6,14.1,"USDA: Cereals ready-to-eat, MALT-O-MEAL, TOOTIE FRUITIES"
+VFX.UnluckyCharms,0.3,1200,254,9.99,21.3,"USDA: Cereals ready-to-eat, frosted oat cereal with marshmallows"
+VFX.AdmiralChomp,0.3,1194,257,15.4,13.2,"USDA: Cereals ready-to-eat, QUAKER, CAP'N CRUNCH"
+VFX.CocoaPuffs,0.3,1167,260,13.8,10.2,"USDA: Cereals ready-to-eat, MALT-O-MEAL, COCO-ROOS"
+VFX.Wheaties,0.3,1065,243,7.5,28.5,estimate: Whole wheat flakes
+VFX.HoneyOatsGranola,0.3,1263,221,34.9,31.6,"USDA: Cereals ready-to-eat, QUAKER, 100% Natural Granola, Oats, Wheat and Honey"
+VFX.FruitNutGranola,0.3,1254,224,33.2,27.6,"USDA: Cereals ready-to-eat, QUAKER, Natural Granola Apple Cranberry Almond"
+VFX.MaplePecanGranola,0.3,1467,162,72.9,41.0,"USDA: Cereals ready-to-eat, granola, homemade"
+VFX.CoconutAlmondGranola,0.3,1467,162,72.9,41.0,"USDA: Cereals ready-to-eat, granola, homemade"
+VFX.ChocolateChipGranola,0.3,1467,162,72.9,41.0,"USDA: Cereals ready-to-eat, granola, homemade"
+VFX.OatyOsBowl,0.85,328,42.3,12.5,14.4,what its recipe uses
+VFX.HoneyOatyOsBowl,0.85,334,44.7,11.7,13.0,what its recipe uses
+VFX.RiceKrispsBowl,0.85,332,47.2,10.5,12.3,what its recipe uses
+VFX.FrostyCrunchBowl,0.85,335,48.7,10.4,11.3,what its recipe uses
+VFX.FruityLoopsBowl,0.85,335,47.1,11.3,11.5,what its recipe uses
+VFX.UnluckyCharmsBowl,0.85,339,46.6,11.3,12.4,what its recipe uses
+VFX.AdmiralChompBowl,0.85,338,46.9,12.0,11.4,what its recipe uses
+VFX.CocoaPuffsBowl,0.85,335,47.4,11.8,11.0,what its recipe uses
+VFX.WheatiesBowl,0.85,322,45.2,11.0,13.3,what its recipe uses
+VFX.HoneyOatsGranolaBowl,0.85,347,42.5,14.4,13.7,what its recipe uses
+VFX.FruitNutGranolaBowl,0.85,345,42.9,14.2,13.2,what its recipe uses
+VFX.MaplePecanGranolaBowl,0.85,372,35.1,19.2,14.9,what its recipe uses
+VFX.CoconutAlmondGranolaBowl,0.85,372,35.1,19.2,14.9,what its recipe uses
+VFX.ChocolateChipGranolaBowl,0.85,372,35.1,19.2,14.9,what its recipe uses
+VFX.SugarBeetPulpPot,8.8,3748,884,5.35,75.0,what its recipe uses
+VFX.SugarBeetPulpPotForged,8.8,3748,884,5.35,75.0,what its recipe uses
+VFX.SugarBeetSyrupPot,4,3748,884,5.35,75.0,what its recipe uses
+VFX.SugarBeetSyrupPotForged,4,3748,884,5.35,75.0,what its recipe uses
+VFX.SugarBeetMolassesPot,2.5,3748,884,5.35,75.0,what its recipe uses
+VFX.SugarBeetMolassesPotForged,2.5,3748,884,5.35,75.0,what its recipe uses
+VFX.FrenchVanillaCakeMix_2,0.52,2115,400,49.0,20.0,"USDA: Cake, pudding-type, yellow, dry mix"
+VFX.YellowCakeMix_2,0.52,2115,400,49.0,20.0,"USDA: Cake, pudding-type, yellow, dry mix"
+VFX.StrawberryCakeMix_2,0.52,2115,404,47.5,19.5,"USDA: Cake, pudding-type, white, enriched, dry mix"
+VFX.CaramelCakeMix_2,0.52,2115,404,47.5,19.5,"USDA: Cake, pudding-type, white, enriched, dry mix"
+VFX.OrangePoppyseedCakeMix_2,0.52,2115,404,47.5,19.5,"USDA: Cake, pudding-type, white, enriched, dry mix"
+VFX.ConfettiCakeMix_2,0.52,2115,404,47.5,19.5,"USDA: Cake, pudding-type, white, enriched, dry mix"
+VFX.CarrotCakeMix_2,0.52,2075,396,49.0,25.5,"USDA: Cake, pudding-type, carrot, dry mix"
+VFX.ChocolateCakeMix_2,0.52,1955,401,40.7,23.0,"USDA: Cake, pudding-type, chocolate, dry mix"
+VFX.RedVelvetCakeMix_2,0.52,1955,401,40.7,23.0,"USDA: Cake, pudding-type, chocolate, dry mix"
+VFX.SpiceCakeMix_2,0.52,2185,373,69.0,22.0,"USDA: Cake, gingerbread, dry mix"
+VFX.AppleCinnamonMuffinMix_2,0.37,1452,259,38.5,21.0,estimate: Muffin mix
+VFX.ChocolateChipMuffinMix_2,0.37,1452,259,38.5,21.0,estimate: Muffin mix
+VFX.DoubleChocolateMuffinMix_2,0.37,1452,259,38.5,21.0,estimate: Muffin mix
+VFX.CornMuffinMix_2,0.37,1452,259,38.5,21.0,estimate: Muffin mix
+VFX.LemonPoppyMuffinMix_2,0.37,1452,259,38.5,21.0,estimate: Muffin mix
+VFX.BlueberryMuffinMix_2,0.37,1026,213,11.4,12.2,"USDA: Muffins, blueberry, dry mix"
+VFX.BranMuffinMix_2,0.37,1386,255,42.0,24.8,"USDA: Muffins, wheat bran, dry mix"
+VFX.BrownieMix_2,0.62,2604,460,89.4,24.0,"USDA: Cookies, brownies, dry mix, regular"
+VFX.ChocolateChipCookieMix_2,0.32,1491,198,75.6,13.8,"USDA: Cookies, chocolate chip, dry mix"
+VFX.OatmealCookieMix_2,0.32,1386,202,57.6,19.5,"USDA: Cookies, oatmeal, dry mix"
+VFX.ChocolateCookieMix_2,0.32,1320,222,42.0,15.0,estimate: Cookie mix
+VFX.SugarCookieMix_2,0.32,1320,222,42.0,15.0,estimate: Cookie mix
+VFX.ShortbreadCookieMix_2,0.32,1320,222,42.0,15.0,estimate: Cookie mix
+VFX.PeanutButterCookieMix_2,0.32,1320,222,42.0,15.0,estimate: Cookie mix
+VFX.GingerbreadCookieMix_2,0.32,1320,222,42.0,15.0,estimate: Cookie mix
+VFX.SnickerdoodleCookieMix_2,0.32,1320,222,42.0,15.0,estimate: Cookie mix
+VFX.BananaBreadMix_2,0.42,1660,304,40.0,20.0,estimate: Sweet bread mix
+VFX.PumpkinBreadMix_2,0.42,1660,304,40.0,20.0,estimate: Sweet bread mix
+VFX.ChocolateSwirlBreadMix_2,0.42,1660,304,40.0,20.0,estimate: Sweet bread mix
+VFX.CinnamonSwirlBreadMix_2,0.42,1660,304,40.0,20.0,estimate: Sweet bread mix
+VFX.CranberryBreadMix_2,0.42,1660,304,40.0,20.0,estimate: Sweet bread mix
+VFX.CheddarBiscuitMix_2,0.25,984,146,35.4,18.4,"USDA: Biscuits, plain or buttermilk, dry mix"
+VFX.HomestyleBiscuitMix_2,0.25,984,146,35.4,18.4,"USDA: Biscuits, plain or buttermilk, dry mix"
+VFX.VanillaPuddingMix_2,0.11,377,92.9,0.6,0.0,"USDA: Puddings, vanilla, dry mix, instant"
+VFX.CustardPuddingMix_2,0.11,377,92.9,0.6,0.0,"USDA: Puddings, vanilla, dry mix, instant"
+VFX.ButterscotchPuddingMix_2,0.11,377,92.9,0.6,0.0,"USDA: Puddings, vanilla, dry mix, instant"
+VFX.BananaCreamPuddingMix_2,0.11,367,92.7,0.6,0.0,"USDA: Puddings, banana, dry mix, instant"
+VFX.PistachioPuddingMix_2,0.11,385,89.0,3.0,1.0,estimate: Pistachio pudding mix
+VFX.ChocolateMousseMix_2,0.11,378,87.9,1.9,2.3,"USDA: Puddings, chocolate, dry mix, instant"
+VFX.BowlVanillaPudding,0.81,346,58.8,8.68,8.12,what its recipe uses
+VFX.BowlCustardPudding,0.81,346,58.8,8.68,8.12,what its recipe uses
+VFX.BowlBananaCreamPudding,0.81,341,58.7,8.68,8.12,what its recipe uses
+VFX.BowlButterscotchPudding,0.81,346,58.8,8.68,8.12,what its recipe uses
+VFX.BowlPistachioPudding,0.81,350,56.9,9.88,8.62,what its recipe uses
+VFX.BowlChocolateMousse,0.81,346,56.3,9.33,9.27,what its recipe uses
+VFX.CaramelFrostingTub,0.45,1881,306,73.0,0.0,"USDA: Frostings, vanilla, creamy, ready-to-eat"
+VFX.LemonFrostingTub,0.45,1881,306,73.0,0.0,"USDA: Frostings, vanilla, creamy, ready-to-eat"
+VFX.StrawberryFrostingTub,0.45,1881,306,73.0,0.0,"USDA: Frostings, vanilla, creamy, ready-to-eat"
+VFX.ConfettiFrostingTub,0.45,1881,306,73.0,0.0,"USDA: Frostings, vanilla, creamy, ready-to-eat"
+VFX.VanillaFrostingTub,0.45,1881,306,73.0,0.0,"USDA: Frostings, vanilla, creamy, ready-to-eat"
+VFX.ChocolateFrostingTub,0.45,1786,284,79.2,4.95,"USDA: Frostings, chocolate, creamy, ready-to-eat"
+VFX.CreamCheeseFrostingTub,0.45,1868,303,77.8,0.45,"USDA: Frostings, cream cheese-flavor, ready-to-eat"
+VFX.CaramelFrosting,0.48,1244,251,27.0,6.8,what its recipe uses
+VFX.ChocolateFrosting,0.48,1129,221,37.3,21.5,what its recipe uses
+VFX.LemonFrosting,0.45,962,179,27.0,6.93,what its recipe uses
+VFX.StrawberryFrosting,0.56,1005,189,27.4,7.72,what its recipe uses
+VFX.CreamCheeseFrosting,0.6,1657,188,95.9,19.0,what its recipe uses
+VFX.ConfettiFrosting,0.5,1437,259,43.0,7.21,what its recipe uses
+VFX.FrenchVanillaCakeBatter_2,1.73,2988,433,111,64.8,what its recipe uses
+VFX.CarrotCakeBatter_2,2.33,3233,493,113,70.3,what its recipe uses
+VFX.ChocolateCakeBatter_2,1.8,3154,475,122,79.6,what its recipe uses
+VFX.RedVelvetCakeBatter_2,1.83,3240,497,127,87.0,what its recipe uses
+VFX.StrawberryCakeBatter_2,2.05,3084,456,112,66.8,what its recipe uses
+VFX.CaramelCakeBatter_2,1.88,3563,581,111,65.0,what its recipe uses
+VFX.OrangePoppyseedCakeBatter_2,2.12,3315,473,128,74.5,what its recipe uses
+VFX.ConfettiCakeBatter_2,1.76,3108,453,115,64.9,what its recipe uses
+VFX.SpiceCakeBatter_2,1.9,3596,592,111,65.5,what its recipe uses
+VFX.YellowCakeBatter_2,1.73,2988,433,111,64.8,what its recipe uses
+VFX.FrenchVanillaCakePrep,2.23,2988,433,111,64.8,what its recipe uses
+VFX.CarrotCakePrep,2.83,3233,493,113,70.3,what its recipe uses
+VFX.ChocolateCakePrep,2.3,3154,475,122,79.6,what its recipe uses
+VFX.RedVelvetCakePrep,2.33,3240,497,127,87.0,what its recipe uses
+VFX.StrawberryCakePrep,2.55,3084,456,112,66.8,what its recipe uses
+VFX.CaramelCakePrep,2.38,3563,581,111,65.0,what its recipe uses
+VFX.OrangePoppyseedCakePrep,2.62,3315,473,128,74.5,what its recipe uses
+VFX.ConfettiCakePrep,2.26,3108,453,115,64.9,what its recipe uses
+VFX.SpiceCakePrep,2.4,3596,592,111,65.5,what its recipe uses
+VFX.YellowCakePrep,2.23,2988,433,111,64.8,what its recipe uses
+VFX.FrenchVanillaCake,0.85,2988,433,111,64.8,what its recipe uses
+VFX.CarrotCake,0.94,3233,493,113,70.3,what its recipe uses
+VFX.ChocolateCake,0.94,3154,475,122,79.6,what its recipe uses
+VFX.RedVelvetCake,0.99,3240,497,127,87.0,what its recipe uses
+VFX.StrawberryCake,0.88,3084,456,112,66.8,what its recipe uses
+VFX.CaramelCake,1.05,3563,581,111,65.0,what its recipe uses
+VFX.OrangePoppyseedCake,0.94,3315,473,128,74.5,what its recipe uses
+VFX.ConfettiCake,0.88,3108,453,115,64.9,what its recipe uses
+VFX.SpiceCake,1.07,3596,592,111,65.5,what its recipe uses
+VFX.YellowCake,0.85,2988,433,111,64.8,what its recipe uses
+VFX.FrenchVanillaCakeFrostingVanilla,1.07,3929,586,148,64.8,what its recipe uses
+VFX.FrenchVanillaCakeFrostingChocolate,1.07,3881,575,151,67.3,what its recipe uses
+VFX.FrenchVanillaCakeFrostingCaramel,1.07,3929,586,148,64.8,what its recipe uses
+VFX.FrenchVanillaCakeFrostingLemon,1.07,3929,586,148,64.8,what its recipe uses
+VFX.FrenchVanillaCakeFrostingStrawberry,1.07,3929,586,148,64.8,what its recipe uses
+VFX.FrenchVanillaCakeFrostingCreamCheese,1.07,3922,584,150,65.0,what its recipe uses
+VFX.FrenchVanillaCakeFrostingConfetti,1.07,3929,586,148,64.8,what its recipe uses
+VFX.CarrotCakeFrostingVanilla,1.16,4174,646,149,70.3,what its recipe uses
+VFX.CarrotCakeFrostingChocolate,1.16,4127,635,152,72.8,what its recipe uses
+VFX.CarrotCakeFrostingCaramel,1.16,4174,646,149,70.3,what its recipe uses
+VFX.CarrotCakeFrostingLemon,1.16,4174,646,149,70.3,what its recipe uses
+VFX.CarrotCakeFrostingStrawberry,1.16,4174,646,149,70.3,what its recipe uses
+VFX.CarrotCakeFrostingCreamCheese,1.16,4167,645,152,70.5,what its recipe uses
+VFX.CarrotCakeFrostingConfetti,1.16,4174,646,149,70.3,what its recipe uses
+VFX.ChocolateCakeFrostingVanilla,1.16,4094,628,158,79.6,what its recipe uses
+VFX.ChocolateCakeFrostingChocolate,1.16,4047,617,161,82.1,what its recipe uses
+VFX.ChocolateCakeFrostingCaramel,1.16,4094,628,158,79.6,what its recipe uses
+VFX.ChocolateCakeFrostingLemon,1.16,4094,628,158,79.6,what its recipe uses
+VFX.ChocolateCakeFrostingStrawberry,1.16,4094,628,158,79.6,what its recipe uses
+VFX.ChocolateCakeFrostingCreamCheese,1.16,4088,627,160,79.8,what its recipe uses
+VFX.ChocolateCakeFrostingConfetti,1.16,4094,628,158,79.6,what its recipe uses
+VFX.RedVelvetCakeFrostingVanilla,1.21,4181,650,163,87.0,what its recipe uses
+VFX.RedVelvetCakeFrostingChocolate,1.21,4133,639,166,89.5,what its recipe uses
+VFX.RedVelvetCakeFrostingCaramel,1.21,4181,650,163,87.0,what its recipe uses
+VFX.RedVelvetCakeFrostingLemon,1.21,4181,650,163,87.0,what its recipe uses
+VFX.RedVelvetCakeFrostingStrawberry,1.21,4181,650,163,87.0,what its recipe uses
+VFX.RedVelvetCakeFrostingCreamCheese,1.21,4174,648,166,87.3,what its recipe uses
+VFX.RedVelvetCakeFrostingConfetti,1.21,4181,650,163,87.0,what its recipe uses
+VFX.StrawberryCakeFrostingVanilla,1.11,4025,609,149,66.8,what its recipe uses
+VFX.StrawberryCakeFrostingChocolate,1.11,3978,598,152,69.3,what its recipe uses
+VFX.StrawberryCakeFrostingCaramel,1.11,4025,609,149,66.8,what its recipe uses
+VFX.StrawberryCakeFrostingLemon,1.11,4025,609,149,66.8,what its recipe uses
+VFX.StrawberryCakeFrostingStrawberry,1.11,4025,609,149,66.8,what its recipe uses
+VFX.StrawberryCakeFrostingCreamCheese,1.11,4018,608,151,67.0,what its recipe uses
+VFX.StrawberryCakeFrostingConfetti,1.11,4025,609,149,66.8,what its recipe uses
+VFX.CaramelCakeFrostingVanilla,1.28,4504,734,148,65.0,what its recipe uses
+VFX.CaramelCakeFrostingChocolate,1.28,4456,724,151,67.4,what its recipe uses
+VFX.CaramelCakeFrostingCaramel,1.28,4504,734,148,65.0,what its recipe uses
+VFX.CaramelCakeFrostingLemon,1.28,4504,734,148,65.0,what its recipe uses
+VFX.CaramelCakeFrostingStrawberry,1.28,4504,734,148,65.0,what its recipe uses
+VFX.CaramelCakeFrostingCreamCheese,1.28,4497,733,150,65.2,what its recipe uses
+VFX.CaramelCakeFrostingConfetti,1.28,4504,734,148,65.0,what its recipe uses
+VFX.OrangePoppyseedCakeFrostingVanilla,1.16,4255,626,165,74.5,what its recipe uses
+VFX.OrangePoppyseedCakeFrostingChocolate,1.16,4208,616,168,76.9,what its recipe uses
+VFX.OrangePoppyseedCakeFrostingCaramel,1.16,4255,626,165,74.5,what its recipe uses
+VFX.OrangePoppyseedCakeFrostingLemon,1.16,4255,626,165,74.5,what its recipe uses
+VFX.OrangePoppyseedCakeFrostingStrawberry,1.16,4255,626,165,74.5,what its recipe uses
+VFX.OrangePoppyseedCakeFrostingCreamCheese,1.16,4249,625,167,74.7,what its recipe uses
+VFX.OrangePoppyseedCakeFrostingConfetti,1.16,4255,626,165,74.5,what its recipe uses
+VFX.ConfettiCakeFrostingVanilla,1.1,4049,606,152,64.9,what its recipe uses
+VFX.ConfettiCakeFrostingChocolate,1.1,4001,596,155,67.4,what its recipe uses
+VFX.ConfettiCakeFrostingCaramel,1.1,4049,606,152,64.9,what its recipe uses
+VFX.ConfettiCakeFrostingLemon,1.1,4049,606,152,64.9,what its recipe uses
+VFX.ConfettiCakeFrostingStrawberry,1.1,4049,606,152,64.9,what its recipe uses
+VFX.ConfettiCakeFrostingCreamCheese,1.1,4042,605,154,65.1,what its recipe uses
+VFX.ConfettiCakeFrostingConfetti,1.1,4049,606,152,64.9,what its recipe uses
+VFX.SpiceCakeFrostingVanilla,1.29,4537,745,148,65.5,what its recipe uses
+VFX.SpiceCakeFrostingChocolate,1.29,4490,734,151,68.0,what its recipe uses
+VFX.SpiceCakeFrostingCaramel,1.29,4537,745,148,65.5,what its recipe uses
+VFX.SpiceCakeFrostingLemon,1.29,4537,745,148,65.5,what its recipe uses
+VFX.SpiceCakeFrostingStrawberry,1.29,4537,745,148,65.5,what its recipe uses
+VFX.SpiceCakeFrostingCreamCheese,1.29,4530,744,150,65.7,what its recipe uses
+VFX.SpiceCakeFrostingConfetti,1.29,4537,745,148,65.5,what its recipe uses
+VFX.YellowCakeFrostingVanilla,1.07,3929,586,148,64.8,what its recipe uses
+VFX.YellowCakeFrostingChocolate,1.07,3881,575,151,67.3,what its recipe uses
+VFX.YellowCakeFrostingCaramel,1.07,3929,586,148,64.8,what its recipe uses
+VFX.YellowCakeFrostingLemon,1.07,3929,586,148,64.8,what its recipe uses
+VFX.YellowCakeFrostingStrawberry,1.07,3929,586,148,64.8,what its recipe uses
+VFX.YellowCakeFrostingCreamCheese,1.07,3922,584,150,65.0,what its recipe uses
+VFX.YellowCakeFrostingConfetti,1.07,3929,586,148,64.8,what its recipe uses
+VFX.FrenchVanillaCakeSlice,0.169,598,86.6,22.2,13.0,what its recipe uses
+VFX.CarrotCakeSlice,0.188,647,98.6,22.5,14.1,what its recipe uses
+VFX.ChocolateCakeSlice,0.188,631,95.0,24.3,15.9,what its recipe uses
+VFX.RedVelvetCakeSlice,0.197,648,99.4,25.3,17.4,what its recipe uses
+VFX.StrawberryCakeSlice,0.176,617,91.2,22.4,13.4,what its recipe uses
+VFX.CaramelCakeSlice,0.21,713,116,22.2,13.0,what its recipe uses
+VFX.OrangePoppyseedCakeSlice,0.188,663,94.7,25.6,14.9,what its recipe uses
+VFX.ConfettiCakeSlice,0.176,622,90.7,23.0,13.0,what its recipe uses
+VFX.SpiceCakeSlice,0.214,719,118,22.3,13.1,what its recipe uses
+VFX.YellowCakeSlice,0.169,598,86.6,22.2,13.0,what its recipe uses
+VFX.FrenchVanillaCakeSliceFrostingVanilla,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.FrenchVanillaCakeSliceFrostingChocolate,0.214,776,115,30.2,13.5,what its recipe uses
+VFX.FrenchVanillaCakeSliceFrostingCaramel,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.FrenchVanillaCakeSliceFrostingLemon,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.FrenchVanillaCakeSliceFrostingStrawberry,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.FrenchVanillaCakeSliceFrostingCreamCheese,0.214,784,117,30.0,13.0,what its recipe uses
+VFX.FrenchVanillaCakeSliceFrostingConfetti,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.CarrotCakeSliceFrostingVanilla,0.233,835,129,29.8,14.1,what its recipe uses
+VFX.CarrotCakeSliceFrostingChocolate,0.233,825,127,30.4,14.6,what its recipe uses
+VFX.CarrotCakeSliceFrostingCaramel,0.233,835,129,29.8,14.1,what its recipe uses
+VFX.CarrotCakeSliceFrostingLemon,0.233,835,129,29.8,14.1,what its recipe uses
+VFX.CarrotCakeSliceFrostingStrawberry,0.233,835,129,29.8,14.1,what its recipe uses
+VFX.CarrotCakeSliceFrostingCreamCheese,0.233,833,129,30.3,14.1,what its recipe uses
+VFX.CarrotCakeSliceFrostingConfetti,0.233,835,129,29.8,14.1,what its recipe uses
+VFX.ChocolateCakeSliceFrostingVanilla,0.233,819,126,31.6,15.9,what its recipe uses
+VFX.ChocolateCakeSliceFrostingChocolate,0.233,809,123,32.2,16.4,what its recipe uses
+VFX.ChocolateCakeSliceFrostingCaramel,0.233,819,126,31.6,15.9,what its recipe uses
+VFX.ChocolateCakeSliceFrostingLemon,0.233,819,126,31.6,15.9,what its recipe uses
+VFX.ChocolateCakeSliceFrostingStrawberry,0.233,819,126,31.6,15.9,what its recipe uses
+VFX.ChocolateCakeSliceFrostingCreamCheese,0.233,818,125,32.1,16.0,what its recipe uses
+VFX.ChocolateCakeSliceFrostingConfetti,0.233,819,126,31.6,15.9,what its recipe uses
+VFX.RedVelvetCakeSliceFrostingVanilla,0.242,836,130,32.6,17.4,what its recipe uses
+VFX.RedVelvetCakeSliceFrostingChocolate,0.242,827,128,33.3,17.9,what its recipe uses
+VFX.RedVelvetCakeSliceFrostingCaramel,0.242,836,130,32.6,17.4,what its recipe uses
+VFX.RedVelvetCakeSliceFrostingLemon,0.242,836,130,32.6,17.4,what its recipe uses
+VFX.RedVelvetCakeSliceFrostingStrawberry,0.242,836,130,32.6,17.4,what its recipe uses
+VFX.RedVelvetCakeSliceFrostingCreamCheese,0.242,835,130,33.1,17.5,what its recipe uses
+VFX.RedVelvetCakeSliceFrostingConfetti,0.242,836,130,32.6,17.4,what its recipe uses
+VFX.StrawberryCakeSliceFrostingVanilla,0.221,805,122,29.7,13.4,what its recipe uses
+VFX.StrawberryCakeSliceFrostingChocolate,0.221,796,120,30.3,13.9,what its recipe uses
+VFX.StrawberryCakeSliceFrostingCaramel,0.221,805,122,29.7,13.4,what its recipe uses
+VFX.StrawberryCakeSliceFrostingLemon,0.221,805,122,29.7,13.4,what its recipe uses
+VFX.StrawberryCakeSliceFrostingStrawberry,0.221,805,122,29.7,13.4,what its recipe uses
+VFX.StrawberryCakeSliceFrostingCreamCheese,0.221,804,122,30.2,13.4,what its recipe uses
+VFX.StrawberryCakeSliceFrostingConfetti,0.221,805,122,29.7,13.4,what its recipe uses
+VFX.CaramelCakeSliceFrostingVanilla,0.255,901,147,29.5,13.0,what its recipe uses
+VFX.CaramelCakeSliceFrostingChocolate,0.255,891,145,30.2,13.5,what its recipe uses
+VFX.CaramelCakeSliceFrostingCaramel,0.255,901,147,29.5,13.0,what its recipe uses
+VFX.CaramelCakeSliceFrostingLemon,0.255,901,147,29.5,13.0,what its recipe uses
+VFX.CaramelCakeSliceFrostingStrawberry,0.255,901,147,29.5,13.0,what its recipe uses
+VFX.CaramelCakeSliceFrostingCreamCheese,0.255,899,147,30.0,13.0,what its recipe uses
+VFX.CaramelCakeSliceFrostingConfetti,0.255,901,147,29.5,13.0,what its recipe uses
+VFX.OrangePoppyseedCakeSliceFrostingVanilla,0.233,851,125,32.9,14.9,what its recipe uses
+VFX.OrangePoppyseedCakeSliceFrostingChocolate,0.233,842,123,33.5,15.4,what its recipe uses
+VFX.OrangePoppyseedCakeSliceFrostingCaramel,0.233,851,125,32.9,14.9,what its recipe uses
+VFX.OrangePoppyseedCakeSliceFrostingLemon,0.233,851,125,32.9,14.9,what its recipe uses
+VFX.OrangePoppyseedCakeSliceFrostingStrawberry,0.233,851,125,32.9,14.9,what its recipe uses
+VFX.OrangePoppyseedCakeSliceFrostingCreamCheese,0.233,850,125,33.4,14.9,what its recipe uses
+VFX.OrangePoppyseedCakeSliceFrostingConfetti,0.233,851,125,32.9,14.9,what its recipe uses
+VFX.ConfettiCakeSliceFrostingVanilla,0.221,810,121,30.3,13.0,what its recipe uses
+VFX.ConfettiCakeSliceFrostingChocolate,0.221,800,119,31.0,13.5,what its recipe uses
+VFX.ConfettiCakeSliceFrostingCaramel,0.221,810,121,30.3,13.0,what its recipe uses
+VFX.ConfettiCakeSliceFrostingLemon,0.221,810,121,30.3,13.0,what its recipe uses
+VFX.ConfettiCakeSliceFrostingStrawberry,0.221,810,121,30.3,13.0,what its recipe uses
+VFX.ConfettiCakeSliceFrostingCreamCheese,0.221,808,121,30.8,13.0,what its recipe uses
+VFX.ConfettiCakeSliceFrostingConfetti,0.221,810,121,30.3,13.0,what its recipe uses
+VFX.SpiceCakeSliceFrostingVanilla,0.259,907,149,29.6,13.1,what its recipe uses
+VFX.SpiceCakeSliceFrostingChocolate,0.259,898,147,30.2,13.6,what its recipe uses
+VFX.SpiceCakeSliceFrostingCaramel,0.259,907,149,29.6,13.1,what its recipe uses
+VFX.SpiceCakeSliceFrostingLemon,0.259,907,149,29.6,13.1,what its recipe uses
+VFX.SpiceCakeSliceFrostingStrawberry,0.259,907,149,29.6,13.1,what its recipe uses
+VFX.SpiceCakeSliceFrostingCreamCheese,0.259,906,149,30.1,13.1,what its recipe uses
+VFX.SpiceCakeSliceFrostingConfetti,0.259,907,149,29.6,13.1,what its recipe uses
+VFX.YellowCakeSliceFrostingVanilla,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.YellowCakeSliceFrostingChocolate,0.214,776,115,30.2,13.5,what its recipe uses
+VFX.YellowCakeSliceFrostingCaramel,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.YellowCakeSliceFrostingLemon,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.YellowCakeSliceFrostingStrawberry,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.YellowCakeSliceFrostingCreamCheese,0.214,784,117,30.0,13.0,what its recipe uses
+VFX.YellowCakeSliceFrostingConfetti,0.214,786,117,29.5,13.0,what its recipe uses
+VFX.FrenchVanillaCakeCandle,0.86,,,,,weight only
+VFX.FrenchVanillaCakeSliceCandle,0.179,,,,,weight only
+VFX.CarrotCakeCandle,0.95,,,,,weight only
+VFX.CarrotCakeSliceCandle,0.198,,,,,weight only
+VFX.ChocolateCakeCandle,0.95,,,,,weight only
+VFX.ChocolateCakeSliceCandle,0.198,,,,,weight only
+VFX.RedVelvetCakeCandle,1,,,,,weight only
+VFX.RedVelvetCakeSliceCandle,0.207,,,,,weight only
+VFX.StrawberryCakeCandle,0.89,,,,,weight only
+VFX.StrawberryCakeSliceCandle,0.186,,,,,weight only
+VFX.CaramelCakeCandle,1.06,,,,,weight only
+VFX.CaramelCakeSliceCandle,0.22,,,,,weight only
+VFX.OrangePoppyseedCakeCandle,0.95,,,,,weight only
+VFX.OrangePoppyseedCakeSliceCandle,0.198,,,,,weight only
+VFX.ConfettiCakeCandle,0.89,,,,,weight only
+VFX.ConfettiCakeSliceCandle,0.186,,,,,weight only
+VFX.SpiceCakeCandle,1.08,,,,,weight only
+VFX.SpiceCakeSliceCandle,0.224,,,,,weight only
+VFX.YellowCakeCandle,0.86,,,,,weight only
+VFX.YellowCakeSliceCandle,0.179,,,,,weight only
+VFX.FrenchVanillaCakeFrostingVanillaCandle,1.08,,,,,weight only
+VFX.FrenchVanillaCakeFrostingChocolateCandle,1.08,,,,,weight only
+VFX.FrenchVanillaCakeFrostingCaramelCandle,1.08,,,,,weight only
+VFX.FrenchVanillaCakeFrostingLemonCandle,1.08,,,,,weight only
+VFX.FrenchVanillaCakeFrostingStrawberryCandle,1.08,,,,,weight only
+VFX.FrenchVanillaCakeFrostingCreamCheeseCandle,1.08,,,,,weight only
+VFX.FrenchVanillaCakeFrostingConfettiCandle,1.08,,,,,weight only
+VFX.FrenchVanillaCakeSliceFrostingVanillaCandle,0.224,,,,,weight only
+VFX.FrenchVanillaCakeSliceFrostingChocolateCandle,0.224,,,,,weight only
+VFX.FrenchVanillaCakeSliceFrostingCaramelCandle,0.224,,,,,weight only
+VFX.FrenchVanillaCakeSliceFrostingLemonCandle,0.224,,,,,weight only
+VFX.FrenchVanillaCakeSliceFrostingStrawberryCandle,0.224,,,,,weight only
+VFX.FrenchVanillaCakeSliceFrostingCreamCheeseCandle,0.224,,,,,weight only
+VFX.FrenchVanillaCakeSliceFrostingConfettiCandle,0.224,,,,,weight only
+VFX.CarrotCakeFrostingVanillaCandle,1.17,,,,,weight only
+VFX.CarrotCakeFrostingChocolateCandle,1.17,,,,,weight only
+VFX.CarrotCakeFrostingCaramelCandle,1.17,,,,,weight only
+VFX.CarrotCakeFrostingLemonCandle,1.17,,,,,weight only
+VFX.CarrotCakeFrostingStrawberryCandle,1.17,,,,,weight only
+VFX.CarrotCakeFrostingCreamCheeseCandle,1.17,,,,,weight only
+VFX.CarrotCakeFrostingConfettiCandle,1.17,,,,,weight only
+VFX.CarrotCakeSliceFrostingVanillaCandle,0.243,,,,,weight only
+VFX.CarrotCakeSliceFrostingChocolateCandle,0.243,,,,,weight only
+VFX.CarrotCakeSliceFrostingCaramelCandle,0.243,,,,,weight only
+VFX.CarrotCakeSliceFrostingLemonCandle,0.243,,,,,weight only
+VFX.CarrotCakeSliceFrostingStrawberryCandle,0.243,,,,,weight only
+VFX.CarrotCakeSliceFrostingCreamCheeseCandle,0.243,,,,,weight only
+VFX.CarrotCakeSliceFrostingConfettiCandle,0.243,,,,,weight only
+VFX.ChocolateCakeFrostingVanillaCandle,1.17,,,,,weight only
+VFX.ChocolateCakeFrostingChocolateCandle,1.17,,,,,weight only
+VFX.ChocolateCakeFrostingCaramelCandle,1.17,,,,,weight only
+VFX.ChocolateCakeFrostingLemonCandle,1.17,,,,,weight only
+VFX.ChocolateCakeFrostingStrawberryCandle,1.17,,,,,weight only
+VFX.ChocolateCakeFrostingCreamCheeseCandle,1.17,,,,,weight only
+VFX.ChocolateCakeFrostingConfettiCandle,1.17,,,,,weight only
+VFX.ChocolateCakeSliceFrostingVanillaCandle,0.243,,,,,weight only
+VFX.ChocolateCakeSliceFrostingChocolateCandle,0.243,,,,,weight only
+VFX.ChocolateCakeSliceFrostingCaramelCandle,0.243,,,,,weight only
+VFX.ChocolateCakeSliceFrostingLemonCandle,0.243,,,,,weight only
+VFX.ChocolateCakeSliceFrostingStrawberryCandle,0.243,,,,,weight only
+VFX.ChocolateCakeSliceFrostingCreamCheeseCandle,0.243,,,,,weight only
+VFX.ChocolateCakeSliceFrostingConfettiCandle,0.243,,,,,weight only
+VFX.RedVelvetCakeFrostingVanillaCandle,1.22,,,,,weight only
+VFX.RedVelvetCakeFrostingChocolateCandle,1.22,,,,,weight only
+VFX.RedVelvetCakeFrostingCaramelCandle,1.22,,,,,weight only
+VFX.RedVelvetCakeFrostingLemonCandle,1.22,,,,,weight only
+VFX.RedVelvetCakeFrostingStrawberryCandle,1.22,,,,,weight only
+VFX.RedVelvetCakeFrostingCreamCheeseCandle,1.22,,,,,weight only
+VFX.RedVelvetCakeFrostingConfettiCandle,1.22,,,,,weight only
+VFX.RedVelvetCakeSliceFrostingVanillaCandle,0.252,,,,,weight only
+VFX.RedVelvetCakeSliceFrostingChocolateCandle,0.252,,,,,weight only
+VFX.RedVelvetCakeSliceFrostingCaramelCandle,0.252,,,,,weight only
+VFX.RedVelvetCakeSliceFrostingLemonCandle,0.252,,,,,weight only
+VFX.RedVelvetCakeSliceFrostingStrawberryCandle,0.252,,,,,weight only
+VFX.RedVelvetCakeSliceFrostingCreamCheeseCandle,0.252,,,,,weight only
+VFX.RedVelvetCakeSliceFrostingConfettiCandle,0.252,,,,,weight only
+VFX.StrawberryCakeFrostingVanillaCandle,1.12,,,,,weight only
+VFX.StrawberryCakeFrostingChocolateCandle,1.12,,,,,weight only
+VFX.StrawberryCakeFrostingCaramelCandle,1.12,,,,,weight only
+VFX.StrawberryCakeFrostingLemonCandle,1.12,,,,,weight only
+VFX.StrawberryCakeFrostingStrawberryCandle,1.12,,,,,weight only
+VFX.StrawberryCakeFrostingCreamCheeseCandle,1.12,,,,,weight only
+VFX.StrawberryCakeFrostingConfettiCandle,1.12,,,,,weight only
+VFX.StrawberryCakeSliceFrostingVanillaCandle,0.231,,,,,weight only
+VFX.StrawberryCakeSliceFrostingChocolateCandle,0.231,,,,,weight only
+VFX.StrawberryCakeSliceFrostingCaramelCandle,0.231,,,,,weight only
+VFX.StrawberryCakeSliceFrostingLemonCandle,0.231,,,,,weight only
+VFX.StrawberryCakeSliceFrostingStrawberryCandle,0.231,,,,,weight only
+VFX.StrawberryCakeSliceFrostingCreamCheeseCandle,0.231,,,,,weight only
+VFX.StrawberryCakeSliceFrostingConfettiCandle,0.231,,,,,weight only
+VFX.CaramelCakeFrostingVanillaCandle,1.29,,,,,weight only
+VFX.CaramelCakeFrostingChocolateCandle,1.29,,,,,weight only
+VFX.CaramelCakeFrostingCaramelCandle,1.29,,,,,weight only
+VFX.CaramelCakeFrostingLemonCandle,1.29,,,,,weight only
+VFX.CaramelCakeFrostingStrawberryCandle,1.29,,,,,weight only
+VFX.CaramelCakeFrostingCreamCheeseCandle,1.29,,,,,weight only
+VFX.CaramelCakeFrostingConfettiCandle,1.29,,,,,weight only
+VFX.CaramelCakeSliceFrostingVanillaCandle,0.265,,,,,weight only
+VFX.CaramelCakeSliceFrostingChocolateCandle,0.265,,,,,weight only
+VFX.CaramelCakeSliceFrostingCaramelCandle,0.265,,,,,weight only
+VFX.CaramelCakeSliceFrostingLemonCandle,0.265,,,,,weight only
+VFX.CaramelCakeSliceFrostingStrawberryCandle,0.265,,,,,weight only
+VFX.CaramelCakeSliceFrostingCreamCheeseCandle,0.265,,,,,weight only
+VFX.CaramelCakeSliceFrostingConfettiCandle,0.265,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingVanillaCandle,1.17,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingChocolateCandle,1.17,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingCaramelCandle,1.17,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingLemonCandle,1.17,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingStrawberryCandle,1.17,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingCreamCheeseCandle,1.17,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingConfettiCandle,1.17,,,,,weight only
+VFX.OrangePoppyseedCakeSliceFrostingVanillaCandle,0.243,,,,,weight only
+VFX.OrangePoppyseedCakeSliceFrostingChocolateCandle,0.243,,,,,weight only
+VFX.OrangePoppyseedCakeSliceFrostingCaramelCandle,0.243,,,,,weight only
+VFX.OrangePoppyseedCakeSliceFrostingLemonCandle,0.243,,,,,weight only
+VFX.OrangePoppyseedCakeSliceFrostingStrawberryCandle,0.243,,,,,weight only
+VFX.OrangePoppyseedCakeSliceFrostingCreamCheeseCandle,0.243,,,,,weight only
+VFX.OrangePoppyseedCakeSliceFrostingConfettiCandle,0.243,,,,,weight only
+VFX.ConfettiCakeFrostingVanillaCandle,1.11,,,,,weight only
+VFX.ConfettiCakeFrostingChocolateCandle,1.11,,,,,weight only
+VFX.ConfettiCakeFrostingCaramelCandle,1.11,,,,,weight only
+VFX.ConfettiCakeFrostingLemonCandle,1.11,,,,,weight only
+VFX.ConfettiCakeFrostingStrawberryCandle,1.11,,,,,weight only
+VFX.ConfettiCakeFrostingCreamCheeseCandle,1.11,,,,,weight only
+VFX.ConfettiCakeFrostingConfettiCandle,1.11,,,,,weight only
+VFX.ConfettiCakeSliceFrostingVanillaCandle,0.231,,,,,weight only
+VFX.ConfettiCakeSliceFrostingChocolateCandle,0.231,,,,,weight only
+VFX.ConfettiCakeSliceFrostingCaramelCandle,0.231,,,,,weight only
+VFX.ConfettiCakeSliceFrostingLemonCandle,0.231,,,,,weight only
+VFX.ConfettiCakeSliceFrostingStrawberryCandle,0.231,,,,,weight only
+VFX.ConfettiCakeSliceFrostingCreamCheeseCandle,0.231,,,,,weight only
+VFX.ConfettiCakeSliceFrostingConfettiCandle,0.231,,,,,weight only
+VFX.SpiceCakeFrostingVanillaCandle,1.3,,,,,weight only
+VFX.SpiceCakeFrostingChocolateCandle,1.3,,,,,weight only
+VFX.SpiceCakeFrostingCaramelCandle,1.3,,,,,weight only
+VFX.SpiceCakeFrostingLemonCandle,1.3,,,,,weight only
+VFX.SpiceCakeFrostingStrawberryCandle,1.3,,,,,weight only
+VFX.SpiceCakeFrostingCreamCheeseCandle,1.3,,,,,weight only
+VFX.SpiceCakeFrostingConfettiCandle,1.3,,,,,weight only
+VFX.SpiceCakeSliceFrostingVanillaCandle,0.269,,,,,weight only
+VFX.SpiceCakeSliceFrostingChocolateCandle,0.269,,,,,weight only
+VFX.SpiceCakeSliceFrostingCaramelCandle,0.269,,,,,weight only
+VFX.SpiceCakeSliceFrostingLemonCandle,0.269,,,,,weight only
+VFX.SpiceCakeSliceFrostingStrawberryCandle,0.269,,,,,weight only
+VFX.SpiceCakeSliceFrostingCreamCheeseCandle,0.269,,,,,weight only
+VFX.SpiceCakeSliceFrostingConfettiCandle,0.269,,,,,weight only
+VFX.YellowCakeFrostingVanillaCandle,1.08,,,,,weight only
+VFX.YellowCakeFrostingChocolateCandle,1.08,,,,,weight only
+VFX.YellowCakeFrostingCaramelCandle,1.08,,,,,weight only
+VFX.YellowCakeFrostingLemonCandle,1.08,,,,,weight only
+VFX.YellowCakeFrostingStrawberryCandle,1.08,,,,,weight only
+VFX.YellowCakeFrostingCreamCheeseCandle,1.08,,,,,weight only
+VFX.YellowCakeFrostingConfettiCandle,1.08,,,,,weight only
+VFX.YellowCakeSliceFrostingVanillaCandle,0.224,,,,,weight only
+VFX.YellowCakeSliceFrostingChocolateCandle,0.224,,,,,weight only
+VFX.YellowCakeSliceFrostingCaramelCandle,0.224,,,,,weight only
+VFX.YellowCakeSliceFrostingLemonCandle,0.224,,,,,weight only
+VFX.YellowCakeSliceFrostingStrawberryCandle,0.224,,,,,weight only
+VFX.YellowCakeSliceFrostingCreamCheeseCandle,0.224,,,,,weight only
+VFX.YellowCakeSliceFrostingConfettiCandle,0.224,,,,,weight only
+VFX.FrenchVanillaCakeCandles,0.9,,,,,weight only
+VFX.CarrotCakeCandles,0.99,,,,,weight only
+VFX.ChocolateCakeCandles,0.99,,,,,weight only
+VFX.RedVelvetCakeCandles,1.04,,,,,weight only
+VFX.StrawberryCakeCandles,0.93,,,,,weight only
+VFX.CaramelCakeCandles,1.1,,,,,weight only
+VFX.OrangePoppyseedCakeCandles,0.99,,,,,weight only
+VFX.ConfettiCakeCandles,0.93,,,,,weight only
+VFX.SpiceCakeCandles,1.12,,,,,weight only
+VFX.YellowCakeCandles,0.9,,,,,weight only
+VFX.FrenchVanillaCakeFrostingVanillaCandles,1.12,,,,,weight only
+VFX.FrenchVanillaCakeFrostingChocolateCandles,1.12,,,,,weight only
+VFX.FrenchVanillaCakeFrostingCaramelCandles,1.12,,,,,weight only
+VFX.FrenchVanillaCakeFrostingLemonCandles,1.12,,,,,weight only
+VFX.FrenchVanillaCakeFrostingStrawberryCandles,1.12,,,,,weight only
+VFX.FrenchVanillaCakeFrostingCreamCheeseCandles,1.12,,,,,weight only
+VFX.FrenchVanillaCakeFrostingConfettiCandles,1.12,,,,,weight only
+VFX.CarrotCakeFrostingVanillaCandles,1.21,,,,,weight only
+VFX.CarrotCakeFrostingChocolateCandles,1.21,,,,,weight only
+VFX.CarrotCakeFrostingCaramelCandles,1.21,,,,,weight only
+VFX.CarrotCakeFrostingLemonCandles,1.21,,,,,weight only
+VFX.CarrotCakeFrostingStrawberryCandles,1.21,,,,,weight only
+VFX.CarrotCakeFrostingCreamCheeseCandles,1.21,,,,,weight only
+VFX.CarrotCakeFrostingConfettiCandles,1.21,,,,,weight only
+VFX.ChocolateCakeFrostingVanillaCandles,1.21,,,,,weight only
+VFX.ChocolateCakeFrostingChocolateCandles,1.21,,,,,weight only
+VFX.ChocolateCakeFrostingCaramelCandles,1.21,,,,,weight only
+VFX.ChocolateCakeFrostingLemonCandles,1.21,,,,,weight only
+VFX.ChocolateCakeFrostingStrawberryCandles,1.21,,,,,weight only
+VFX.ChocolateCakeFrostingCreamCheeseCandles,1.21,,,,,weight only
+VFX.ChocolateCakeFrostingConfettiCandles,1.21,,,,,weight only
+VFX.RedVelvetCakeFrostingVanillaCandles,1.26,,,,,weight only
+VFX.RedVelvetCakeFrostingChocolateCandles,1.26,,,,,weight only
+VFX.RedVelvetCakeFrostingCaramelCandles,1.26,,,,,weight only
+VFX.RedVelvetCakeFrostingLemonCandles,1.26,,,,,weight only
+VFX.RedVelvetCakeFrostingStrawberryCandles,1.26,,,,,weight only
+VFX.RedVelvetCakeFrostingCreamCheeseCandles,1.26,,,,,weight only
+VFX.RedVelvetCakeFrostingConfettiCandles,1.26,,,,,weight only
+VFX.StrawberryCakeFrostingVanillaCandles,1.16,,,,,weight only
+VFX.StrawberryCakeFrostingChocolateCandles,1.16,,,,,weight only
+VFX.StrawberryCakeFrostingCaramelCandles,1.16,,,,,weight only
+VFX.StrawberryCakeFrostingLemonCandles,1.16,,,,,weight only
+VFX.StrawberryCakeFrostingStrawberryCandles,1.16,,,,,weight only
+VFX.StrawberryCakeFrostingCreamCheeseCandles,1.16,,,,,weight only
+VFX.StrawberryCakeFrostingConfettiCandles,1.16,,,,,weight only
+VFX.CaramelCakeFrostingVanillaCandles,1.33,,,,,weight only
+VFX.CaramelCakeFrostingChocolateCandles,1.33,,,,,weight only
+VFX.CaramelCakeFrostingCaramelCandles,1.33,,,,,weight only
+VFX.CaramelCakeFrostingLemonCandles,1.33,,,,,weight only
+VFX.CaramelCakeFrostingStrawberryCandles,1.33,,,,,weight only
+VFX.CaramelCakeFrostingCreamCheeseCandles,1.33,,,,,weight only
+VFX.CaramelCakeFrostingConfettiCandles,1.33,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingVanillaCandles,1.21,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingChocolateCandles,1.21,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingCaramelCandles,1.21,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingLemonCandles,1.21,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingStrawberryCandles,1.21,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingCreamCheeseCandles,1.21,,,,,weight only
+VFX.OrangePoppyseedCakeFrostingConfettiCandles,1.21,,,,,weight only
+VFX.ConfettiCakeFrostingVanillaCandles,1.15,,,,,weight only
+VFX.ConfettiCakeFrostingChocolateCandles,1.15,,,,,weight only
+VFX.ConfettiCakeFrostingCaramelCandles,1.15,,,,,weight only
+VFX.ConfettiCakeFrostingLemonCandles,1.15,,,,,weight only
+VFX.ConfettiCakeFrostingStrawberryCandles,1.15,,,,,weight only
+VFX.ConfettiCakeFrostingCreamCheeseCandles,1.15,,,,,weight only
+VFX.ConfettiCakeFrostingConfettiCandles,1.15,,,,,weight only
+VFX.SpiceCakeFrostingVanillaCandles,1.34,,,,,weight only
+VFX.SpiceCakeFrostingChocolateCandles,1.34,,,,,weight only
+VFX.SpiceCakeFrostingCaramelCandles,1.34,,,,,weight only
+VFX.SpiceCakeFrostingLemonCandles,1.34,,,,,weight only
+VFX.SpiceCakeFrostingStrawberryCandles,1.34,,,,,weight only
+VFX.SpiceCakeFrostingCreamCheeseCandles,1.34,,,,,weight only
+VFX.SpiceCakeFrostingConfettiCandles,1.34,,,,,weight only
+VFX.YellowCakeFrostingVanillaCandles,1.12,,,,,weight only
+VFX.YellowCakeFrostingChocolateCandles,1.12,,,,,weight only
+VFX.YellowCakeFrostingCaramelCandles,1.12,,,,,weight only
+VFX.YellowCakeFrostingLemonCandles,1.12,,,,,weight only
+VFX.YellowCakeFrostingStrawberryCandles,1.12,,,,,weight only
+VFX.YellowCakeFrostingCreamCheeseCandles,1.12,,,,,weight only
+VFX.YellowCakeFrostingConfettiCandles,1.12,,,,,weight only
+VFX.AppleCinnamonMuffinBatter_2,1.98,2537,390,90.4,52.3,what its recipe uses
+VFX.BlueberryMuffinBatter_2,1.87,2491,374,90.6,53.0,what its recipe uses
+VFX.ChocolateChipMuffinBatter_2,1.59,2504,318,120,55.0,what its recipe uses
+VFX.DoubleChocolateMuffinBatter_2,1.66,2677,362,130,69.8,what its recipe uses
+VFX.CornMuffinBatter_2,1.68,2719,404,102,60.1,what its recipe uses
+VFX.LemonPoppyMuffinBatter_2,1.62,2146,265,98.1,55.0,what its recipe uses
+VFX.BranMuffinBatter_2,1.49,1851,281,68.8,54.4,what its recipe uses
+VFX.AppleCinnamonMuffinPrep,2.48,2537,390,90.4,52.3,what its recipe uses
+VFX.BlueberryMuffinPrep,2.37,2491,374,90.6,53.0,what its recipe uses
+VFX.ChocolateChipMuffinPrep,2.09,2504,318,120,55.0,what its recipe uses
+VFX.DoubleChocolateMuffinPrep,2.16,2677,362,130,69.8,what its recipe uses
+VFX.CornMuffinPrep,2.18,2719,404,102,60.1,what its recipe uses
+VFX.LemonPoppyMuffinPrep,2.12,2146,265,98.1,55.0,what its recipe uses
+VFX.BranMuffinPrep,1.99,1851,281,68.8,54.4,what its recipe uses
+VFX.AppleCinnamonMuffin,0.127,423,65.0,15.1,8.71,what its recipe uses
+VFX.BlueberryMuffin,0.123,415,62.3,15.1,8.84,what its recipe uses
+VFX.ChocolateChipMuffin,0.117,417,53.0,19.9,9.17,what its recipe uses
+VFX.DoubleChocolateMuffin,0.134,446,60.3,21.7,11.6,what its recipe uses
+VFX.CornMuffin,0.135,453,67.3,17.0,10.0,what its recipe uses
+VFX.LemonPoppyMuffin,0.1,358,44.1,16.3,9.17,what its recipe uses
+VFX.BranMuffin,0.096,309,46.8,11.5,9.06,what its recipe uses
+VFX.BrownieBatter_2,1.67,4312,741,142,92.2,what its recipe uses
+VFX.BrowniePrep,2.17,4312,741,142,92.2,what its recipe uses
+VFX.Brownie,0.093,359,61.7,11.8,7.68,what its recipe uses
+VFX.PeanutButterCookieDough,1.76,2959,431,110,72.3,what its recipe uses
+VFX.GingerbreadCookieDough,1.67,2342,417,54.0,48.7,what its recipe uses
+VFX.SnickerdoodleCookieDough,1.69,2378,429,54.2,49.2,what its recipe uses
+VFX.CookiesPeanutButter,0.109,493,71.8,18.3,12.0,what its recipe uses
+VFX.CookiesGingerbread,0.092,390,69.5,9.01,8.11,what its recipe uses
+VFX.CookiesSnickerdoodle,0.094,396,71.5,9.03,8.2,what its recipe uses
+VFX.BananaBreadPrep,0.99,2946,553,61.3,57.1,what its recipe uses
+VFX.PumpkinBreadPrep,0.97,2906,539,61.3,60.8,what its recipe uses
+VFX.ChocolateSwirlBreadPrep,1.11,3228,586,89.2,80.2,what its recipe uses
+VFX.CinnamonSwirlBreadPrep,1.15,3230,656,63.1,62.6,what its recipe uses
+VFX.CranberryBreadPrep,0.96,2887,534,61.0,56.2,what its recipe uses
+VFX.BananaBreadSlice,0.197,589,111,12.3,11.4,what its recipe uses
+VFX.PumpkinBreadSlice,0.194,581,108,12.3,12.2,what its recipe uses
+VFX.ChocolateSwirlBreadSlice,0.222,646,117,17.8,16.0,what its recipe uses
+VFX.CinnamonSwirlBreadSlice,0.23,646,131,12.6,12.5,what its recipe uses
+VFX.CranberryBreadSlice,0.191,577,107,12.2,11.2,what its recipe uses
+VFX.CheddarBiscuitPrep,1.79,2146,302,76.1,59.8,what its recipe uses
+VFX.HomestyleBiscuitPrep,1.9,2543,442,55.5,61.8,what its recipe uses
+VFX.CheddarBiscuit,0.101,358,50.3,12.7,9.97,what its recipe uses
+VFX.HomestyleBiscuit,0.129,424,73.6,9.25,10.3,what its recipe uses
+VFX.WholeFrozenPieApple,1.25,2962,425,138,23.8,"USDA: Pie, apple, commercially prepared, enriched flour"
+VFX.WholeFrozenPieCherry,1.25,3250,498,138,25.0,"USDA: Pie, cherry, commercially prepared"
+VFX.WholeFrozenPieBlueberry,1.25,2900,436,125,22.5,"USDA: Pie, blueberry, commercially prepared"
+VFX.WholeFrozenPieStrawberry,1.25,2900,436,125,22.5,"USDA: Pie, blueberry, commercially prepared"
+VFX.WholeFrozenPieMixedBerry,1.25,2900,436,125,22.5,"USDA: Pie, blueberry, commercially prepared"
+VFX.WholeFrozenPieBlackberry,1.25,2900,436,125,22.5,"USDA: Pie, blueberry, commercially prepared"
+VFX.WholeFrozenPieRaspberry,1.25,2900,436,125,22.5,"USDA: Pie, blueberry, commercially prepared"
+VFX.WholeFrozenPiePeach,1.25,2800,411,125,23.8,"USDA: Pie, peach"
+VFX.WholeFrozenPieLemonCream,1.25,3562,450,181,31.2,estimate: Lemon cream pie
+VFX.SlicePieApple,0.25,592,85.0,27.5,4.75,what its recipe uses
+VFX.SlicePieCherry,0.25,650,99.5,27.5,5.0,what its recipe uses
+VFX.SlicePieBlueberry,0.25,580,87.2,25.0,4.5,what its recipe uses
+VFX.SlicePieStrawberry,0.25,580,87.2,25.0,4.5,what its recipe uses
+VFX.SlicePiePeach,0.25,560,82.2,25.0,4.75,what its recipe uses
+VFX.SlicePieMixedBerry,0.25,580,87.2,25.0,4.5,what its recipe uses
+VFX.SlicePieLemonCream,0.25,712,90.0,36.2,6.25,what its recipe uses
+VFX.SlicePieBlackberry,0.25,580,87.2,25.0,4.5,what its recipe uses
+VFX.SlicePieRaspberry,0.25,580,87.2,25.0,4.5,what its recipe uses
+VFX.WholePieApple,2.22,2655,516,55.4,37.4,what its recipe uses
+VFX.WholePieCherry,2.32,2852,559,55.9,45.1,what its recipe uses
+VFX.WholePieBlueberry,2.18,2589,493,55.9,39.4,what its recipe uses
+VFX.WholePieStrawberry,2.04,2343,429,54.9,37.0,what its recipe uses
+VFX.WholePiePeach,2.05,2353,434,54.6,37.2,what its recipe uses
+VFX.WholePieMixedBerry,2.2,2634,499,57.4,43.0,what its recipe uses
+VFX.WholePieLemonCream,2.44,3165,594,69.7,53.9,what its recipe uses
+VFX.WholePieBlackberry,2.09,2445,450,56.2,41.4,what its recipe uses
+VFX.WholePieRaspberry,2.06,2386,437,55.7,38.2,what its recipe uses
+VFX.WholePiePumpkin,2.45,2990,638,29.5,59.8,what its recipe uses
+VFX.WholePieSweetPotato,2.52,3342,633,69.3,55.7,what its recipe uses
+VFX.WholePiePecan,2.17,4397,614,203,60.0,what its recipe uses
+VFX.WholePiePumpkinNoPan,1.45,2990,638,29.5,59.8,what its recipe uses
+VFX.WholePieSweetPotatoNoPan,1.52,3342,633,69.3,55.7,what its recipe uses
+VFX.WholePiePecanNoPan,1.17,4397,614,203,60.0,what its recipe uses
+VFX.SlicePiePumpkin,0.291,598,128,5.9,12.0,what its recipe uses
+VFX.SlicePieSweetPotato,0.3,668,127,13.9,11.1,what its recipe uses
+VFX.SlicePiePecan,0.234,879,123,40.6,12.0,what its recipe uses
+VFX.Sourdough,0.68,1820,382,4.9,51.6,what its recipe uses
+VFX.SourdoughBaguette,0.68,1820,382,4.9,51.6,what its recipe uses
+VFX.RyeBread,0.46,1163,251,5.07,36.3,what its recipe uses
+VFX.RyeSourdough,0.69,1770,379,6.7,53.5,what its recipe uses
+VFX.Pumpernickel,0.55,1405,314,5.15,36.3,what its recipe uses
+VFX.BarleyBread,0.45,1150,248,5.33,35.0,what its recipe uses
+VFX.BarleySourdough,0.68,1757,376,6.97,52.2,what its recipe uses
+VFX.MilkBread,0.85,2673,380,97.6,67.5,what its recipe uses
+VFX.Brioche,0.92,3003,380,128,81.0,what its recipe uses
+VFX.FocacciaBread,0.57,1876,254,78.3,34.4,what its recipe uses
+VFX.BeerBread,0.59,1635,341,3.27,35.8,what its recipe uses
+VFX.Frybread,0.114,303,63.6,0.82,8.61,what its recipe uses
+VFX.Flatbread,0.114,303,63.6,0.82,8.61,what its recipe uses
+VFX.PitaBread,0.071,200,34.9,3.13,7.16,what its recipe uses
+VFX.NaanBread,0.128,352,65.6,3.32,13.1,what its recipe uses
+VFX.EnglishMuffin,0.069,193,34.9,2.83,6.47,what its recipe uses
+VFX.SourdoughHamburgerBun,0.091,272,47.7,5.68,6.51,what its recipe uses
+VFX.SourdoughHotdogBun,0.091,272,47.7,5.68,6.51,what its recipe uses
+VFX.HomemadeHamburgerBun,0.063,196,31.8,5.48,4.36,what its recipe uses
+VFX.HomemadeHotdog,0.063,196,31.8,5.48,4.36,what its recipe uses
+VFX.SourdoughBreadstick,0.121,363,63.6,7.58,8.68,what its recipe uses
+VFX.Breadstick,0.084,262,42.4,7.3,5.81,what its recipe uses
+VFX.DinnerRoll,0.11,344,54.1,10.1,8.52,what its recipe uses
+VFX.SourdoughDinnerRoll,0.121,363,63.6,7.58,8.68,what its recipe uses
+VFX.Pretzel,0.104,303,63.6,0.82,8.61,what its recipe uses
+VFX.CrumpetDough,0.14,303,63.6,0.82,8.61,what its recipe uses
+VFX.Crumpet,0.14,303,63.6,0.82,8.61,what its recipe uses
+VFX.SoupDumplings,0.06,161,21.2,7.03,2.94,what its recipe uses
+VFX.Scone,0.091,312,47.4,9.67,8.42,what its recipe uses
+VFX.PizzaDough,0.252,607,127,1.63,17.2,what its recipe uses
+VFX.SourdoughPizzaDough,0.5,1213,254,3.27,34.4,what its recipe uses
+VFX.FlatbreadPizzaDough,0.5,1213,254,3.27,34.4,what its recipe uses
+VFX.SourdoughSlice,0.114,303,63.6,0.82,8.61,what its recipe uses
+VFX.RyeBreadSlice,0.076,194,41.9,0.84,6.04,what its recipe uses
+VFX.RyeSourdoughSlice,0.114,295,63.1,1.12,8.91,what its recipe uses
+VFX.PumpernickelSlice,0.092,234,52.3,0.86,6.04,what its recipe uses
+VFX.BarleyBreadSlice,0.075,192,41.4,0.89,5.83,what its recipe uses
+VFX.BarleySourdoughSlice,0.113,293,62.6,1.16,8.7,what its recipe uses
+VFX.BeerBreadSlice,0.099,273,56.8,0.54,5.97,what its recipe uses
+VFX.MilkBreadSlice,0.142,445,63.3,16.3,11.3,what its recipe uses
+VFX.BriocheSlice,0.153,501,63.4,21.3,13.5,what its recipe uses
+VFX.FocacciaBreadSlice,0.096,313,42.4,13.0,5.74,what its recipe uses
+Base.VFXSourdoughToast,0.114,303,63.6,0.82,8.61,what its recipe uses
+Base.VFXRyeBreadToast,0.076,194,41.9,0.84,6.04,what its recipe uses
+Base.VFXRyeSourdoughToast,0.114,295,63.1,1.12,8.91,what its recipe uses
+Base.VFXPumpernickelToast,0.092,234,52.3,0.86,6.04,what its recipe uses
+Base.VFXBarleyBreadToast,0.075,192,41.4,0.89,5.83,what its recipe uses
+Base.VFXBarleySourdoughToast,0.113,293,62.6,1.16,8.7,what its recipe uses
+Base.VFXBeerBreadToast,0.099,273,56.8,0.54,5.97,what its recipe uses
+Base.VFXMilkBreadToast,0.142,445,63.3,16.3,11.3,what its recipe uses
+Base.VFXBriocheToast,0.153,501,63.4,21.3,13.5,what its recipe uses
+Base.VFXFocacciaBreadToast,0.096,313,42.4,13.0,5.74,what its recipe uses
+VFX.BagelDough,0.1,269,54.0,1.66,8.21,what its recipe uses
+VFX.PoppyBagelDough,0.104,290,55.1,3.32,8.93,what its recipe uses
+VFX.SesameBagelDough,0.105,292,54.9,3.66,8.91,what its recipe uses
+VFX.HomemadeWaffles,0.219,565,81.2,15.7,23.3,what its recipe uses
+VFX.HomemadeCornbread,0.081,237,37.2,7.73,5.2,what its recipe uses
+VFX.CroissantDough,0.82,2253,285,99.5,51.7,what its recipe uses
+VFX.HomemadeCroissant,0.064,307,23.7,21.8,4.45,what its recipe uses
+VFX.HomemadeTortilla,0.07,264,31.8,13.1,4.44,what its recipe uses
+VFX.DoughnutDough,0.064,206,28.5,8.0,5.06,what its recipe uses
+VFX.HomemadePasta,0.39,1122,204,12.7,40.8,what its recipe uses
+VFX.WaterSaucepanHomemadePasta,3,561,102,6.33,20.4,what its recipe uses
+VFX.WaterSaucepanCopperHomemadePasta,3,561,102,6.33,20.4,what its recipe uses
+VFX.WaterPotHomemadePasta,3,561,102,6.33,20.4,what its recipe uses
+VFX.WaterPotForgedHomemadePasta,3,561,102,6.33,20.4,what its recipe uses
+VFX.HomemadePastaBowl,1,655,125,5.25,25.8,"USDA: Pasta, fresh-refrigerated, plain, cooked"
+VFX.HomemadeGnocchi,0.7,1385,254,20.3,39.8,what its recipe uses
+VFX.BatteredOysters,0.126,152,27.1,1.35,6.87,what its recipe uses
+VFX.BatteredFish,0.273,395,25.4,9.18,48.7,what its recipe uses
+VFX.BatteredTofu,0.63,577,36.7,29.0,51.9,what its recipe uses
+VFX.BatteredChicken,0.208,395,25.7,20.7,24.4,what its recipe uses
+VFX.DumplingWrappers,0.045,121,25.4,0.33,3.44,what its recipe uses
+VFX.HomemadeMeatDumpling,0.121,310,15.8,21.6,12.8,what its recipe uses
+VFX.HomemadePotatoPancakes,0.17,281,43.1,8.0,8.86,what its recipe uses
+VFX.ThreeCheeseRavioli,0.3,921,141,21.7,40.5,"USDA: Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased"
+VFX.FourCheeseTortellini,0.3,921,141,21.7,40.5,"USDA: Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased"
+VFX.SpinachRicottaRavioli,0.3,921,141,21.7,40.5,"USDA: Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased"
+VFX.SpinachRicottaTortellini,0.3,921,141,21.7,40.5,"USDA: Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased"
+VFX.GroundBeefRavioli,0.3,810,120,21.0,36.0,estimate: Fresh pasta with meat filling
+VFX.GroundBeefTortellini,0.3,810,120,21.0,36.0,estimate: Fresh pasta with meat filling
+VFX.PepperedPorkTortellini,0.3,810,120,21.0,36.0,estimate: Fresh pasta with meat filling
+VFX.ChickenMushroomRavioli,0.3,810,120,21.0,36.0,estimate: Fresh pasta with meat filling
+VFX.PumpkinRavioli,0.3,735,123,13.5,28.5,estimate: Fresh pasta with pumpkin or lobster filling
+VFX.LobsterRavioli,0.3,735,123,13.5,28.5,estimate: Fresh pasta with pumpkin or lobster filling
+VFX.PotGroundBeefRavioli,3,810,120,21.0,36.0,what its recipe uses
+VFX.PotSpinachRicottaRavioli,3,921,141,21.7,40.5,what its recipe uses
+VFX.PotThreeCheeseRavioli,3,921,141,21.7,40.5,what its recipe uses
+VFX.PotPumpkinRavioli,3,735,123,13.5,28.5,what its recipe uses
+VFX.PotLobsterRavioli,3,735,123,13.5,28.5,what its recipe uses
+VFX.PotChickenMushroomRavioli,3,810,120,21.0,36.0,what its recipe uses
+VFX.PotFourCheeseTortellini,3,921,141,21.7,40.5,what its recipe uses
+VFX.PotPepperedPorkTortellini,3,810,120,21.0,36.0,what its recipe uses
+VFX.PotSpinachRicottaTortellini,3,921,141,21.7,40.5,what its recipe uses
+VFX.PotGroundBeefTortellini,3,810,120,21.0,36.0,what its recipe uses
+VFX.PotForgedGroundBeefRavioli,3,810,120,21.0,36.0,what its recipe uses
+VFX.PotForgedSpinachRicottaRavioli,3,921,141,21.7,40.5,what its recipe uses
+VFX.PotForgedThreeCheeseRavioli,3,921,141,21.7,40.5,what its recipe uses
+VFX.PotForgedPumpkinRavioli,3,735,123,13.5,28.5,what its recipe uses
+VFX.PotForgedLobsterRavioli,3,735,123,13.5,28.5,what its recipe uses
+VFX.PotForgedChickenMushroomRavioli,3,810,120,21.0,36.0,what its recipe uses
+VFX.PotForgedFourCheeseTortellini,3,921,141,21.7,40.5,what its recipe uses
+VFX.PotForgedPepperedPorkTortellini,3,810,120,21.0,36.0,what its recipe uses
+VFX.PotForgedSpinachRicottaTortellini,3,921,141,21.7,40.5,what its recipe uses
+VFX.PotForgedGroundBeefTortellini,3,810,120,21.0,36.0,what its recipe uses
+VFX.SaucepanGroundBeefRavioli,3,810,120,21.0,36.0,what its recipe uses
+VFX.SaucepanSpinachRicottaRavioli,3,921,141,21.7,40.5,what its recipe uses
+VFX.SaucepanThreeCheeseRavioli,3,921,141,21.7,40.5,what its recipe uses
+VFX.SaucepanPumpkinRavioli,3,735,123,13.5,28.5,what its recipe uses
+VFX.SaucepanLobsterRavioli,3,735,123,13.5,28.5,what its recipe uses
+VFX.SaucepanChickenMushroomRavioli,3,810,120,21.0,36.0,what its recipe uses
+VFX.SaucepanFourCheeseTortellini,3,921,141,21.7,40.5,what its recipe uses
+VFX.SaucepanPepperedPorkTortellini,3,810,120,21.0,36.0,what its recipe uses
+VFX.SaucepanSpinachRicottaTortellini,3,921,141,21.7,40.5,what its recipe uses
+VFX.SaucepanGroundBeefTortellini,3,810,120,21.0,36.0,what its recipe uses
+VFX.CopperSaucepanGroundBeefRavioli,3,810,120,21.0,36.0,what its recipe uses
+VFX.CopperSaucepanSpinachRicottaRavioli,3,921,141,21.7,40.5,what its recipe uses
+VFX.CopperSaucepanThreeCheeseRavioli,3,921,141,21.7,40.5,what its recipe uses
+VFX.CopperSaucepanPumpkinRavioli,3,735,123,13.5,28.5,what its recipe uses
+VFX.CopperSaucepanLobsterRavioli,3,735,123,13.5,28.5,what its recipe uses
+VFX.CopperSaucepanChickenMushroomRavioli,3,810,120,21.0,36.0,what its recipe uses
+VFX.CopperSaucepanFourCheeseTortellini,3,921,141,21.7,40.5,what its recipe uses
+VFX.CopperSaucepanPepperedPorkTortellini,3,810,120,21.0,36.0,what its recipe uses
+VFX.CopperSaucepanSpinachRicottaTortellini,3,921,141,21.7,40.5,what its recipe uses
+VFX.CopperSaucepanGroundBeefTortellini,3,810,120,21.0,36.0,what its recipe uses
+VFX.BowlGroundBeefRavioli,0.75,405,60.0,10.5,18.0,what its recipe uses
+VFX.BowlSpinachRicottaRavioli,0.75,460,70.5,10.8,20.2,what its recipe uses
+VFX.BowlThreeCheeseRavioli,0.75,460,70.5,10.8,20.2,what its recipe uses
+VFX.BowlPumpkinRavioli,0.75,368,61.5,6.75,14.2,what its recipe uses
+VFX.BowlLobsterRavioli,0.75,368,61.5,6.75,14.2,what its recipe uses
+VFX.BowlChickenMushroomRavioli,0.75,405,60.0,10.5,18.0,what its recipe uses
+VFX.BowlFourCheeseTortellini,0.75,460,70.5,10.8,20.2,what its recipe uses
+VFX.BowlPepperedPorkTortellini,0.75,405,60.0,10.5,18.0,what its recipe uses
+VFX.BowlSpinachRicottaTortellini,0.75,460,70.5,10.8,20.2,what its recipe uses
+VFX.BowlGroundBeefTortellini,0.75,405,60.0,10.5,18.0,what its recipe uses
+VFX.Hummus,0.2,474,30.0,35.6,15.6,"USDA: Hummus, commercial"
+VFX.BuffaloDip,0.2,580,8.0,54.0,16.0,"estimate: Cream cheese, chicken and hot sauce"
+VFX.FrenchOnionDip,0.2,410,12.0,38.0,5.0,estimate: Sour cream and onion
+VFX.SpinachArtichokeDip,0.2,420,14.0,36.0,10.0,"estimate: Cream cheese, spinach and artichoke"
+VFX.BaconCheddarDip,0.2,540,10.0,52.0,10.0,"estimate: Sour cream, bacon and cheddar"
+VFX.SpaghettiMeatballsFrozenMeal,0.4,472,56.0,16.8,24.0,estimate: Spaghetti and meatballs
+VFX.CottagePieFrozenMeal,0.4,420,44.0,18.0,20.8,estimate: Cottage pie
+VFX.ChickenPotPieFrozenMeal,0.4,816,76.8,47.4,20.4,"USDA: Chicken pot pie, frozen entree, prepared"
+VFX.MacNCheeseFrozenMeal,0.4,596,69.1,25.6,22.4,"USDA: Macaroni and cheese, frozen entree"
+VFX.SalisburySteakFrozenMeal,0.4,596,27.1,41.9,27.9,"USDA: Salisbury steak with gravy, frozen"
+VFX.RoastTurkeyFrozenMeal,0.4,512,65.3,15.6,27.9,"USDA: Turkey, stuffing, mashed potatoes w/gravy, assorted vegetables, frozen, microwaved"
+VFX.MeatloafFrozenMeal,0.4,520,40.0,24.0,34.0,"estimate: Meatloaf, potatoes and gravy"
+VFX.FrozenCheesePizza,0.9,2412,261,111,93.2,"USDA: Pizza, cheese topping, regular crust, frozen, cooked"
+VFX.FrozenThreeMeatPizza,0.9,2466,277,104,106,"USDA: Pizza, meat topping, thick crust, frozen, cooked"
+VFX.FrozenPepperoniPizza,0.9,2466,222,118,129,"USDA: Pizza, pepperoni topping, regular crust, frozen, cooked"
+VFX.FrozenBuffaloChickenPizza,0.9,2160,252,76.5,117,estimate: Pizza with chicken and hot sauce
+VFX.FrozenSupremePizza,0.9,2484,226,130,102,"USDA: Pizza, meat and vegetable topping, regular crust, frozen, cooked"
+VFX.CheesePizzaSlice,0.15,402,43.5,18.4,15.5,what its recipe uses
+VFX.ThreeMeatPizzaSlice,0.15,411,46.1,17.3,17.6,what its recipe uses
+VFX.PepperoniPizzaSlice,0.15,411,37.0,19.7,21.6,what its recipe uses
+VFX.BuffaloChickenPizzaSlice,0.15,360,42.0,12.8,19.5,what its recipe uses
+VFX.SupremePizzaSlice,0.15,414,37.7,21.6,16.9,what its recipe uses
+VFX.PackagedCarrot,0.6,216,47.4,2.76,4.68,"USDA: Carrots, frozen, unprepared (Includes foods for USDA's Food Distribution Program)"
+VFX.PackagedBeans,0.6,198,45.2,1.26,10.7,"USDA: Beans, snap, green, frozen, all styles, unprepared (Includes foods for USDA's Food Distribution Program)"
+VFX.PackagedBroccoli,0.6,156,28.7,1.74,16.9,"USDA: Broccoli, frozen, chopped, unprepared"
+VFX.PackagedCauliflower,0.6,144,28.1,1.62,12.1,"USDA: Cauliflower, frozen, unprepared"
+VFX.PackagedPumpkin,0.6,156,39.0,0.6,6.0,"USDA: Pumpkin, raw"
+VFX.BagShreddedHashbrowns,0.8,656,142,4.96,16.5,"USDA: Potatoes, hash brown, frozen, plain, unprepared"
+VFX.Hashbrowns,0.2,380,48.0,19.0,4.4,"estimate: Fried potato patties, frozen"
+VFX.Wedges,0.2,324,44.4,14.9,5.12,"USDA: Potatoes, french fried, wedge cut, frozen, unprepared"
+VFX.BagHashbrowns,0.62,1140,144,57.0,13.2,what its recipe uses
+VFX.BagWedges,0.62,972,133,44.8,15.4,what its recipe uses
+VFX.BagOnionRings,0.32,290,63.4,0.76,8.14,what its recipe uses
+VFX.PineappleChunks,0.5,250,65.5,0.6,2.7,"USDA: Pineapple, raw, all varieties"
+VFX.Blueberries,0.5,255,60.9,3.2,2.1,"USDA: Blueberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)"
+VFX.MangoChunks,0.5,300,75.0,1.9,4.1,"USDA: Mangos, raw"
+VFX.WholeStrawberries,0.5,175,45.7,0.55,2.15,"USDA: Strawberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)"
+VFX.SlicedStrawberries,0.5,175,45.7,0.55,2.15,"USDA: Strawberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)"
+VFX.SlicedBananas,0.5,445,114,1.65,5.45,"USDA: Bananas, raw"
+VFX.Raspberries,0.5,280,62.8,4.05,5.75,"USDA: Raspberries, frozen, red, unsweetened"
+VFX.DarkSweetCherries,0.5,315,80.0,1.0,5.3,"USDA: Cherries, sweet, raw"
+VFX.RedTartCherries,0.5,230,55.1,2.2,4.6,"USDA: Cherries, sour, red, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)"
+VFX.Blackberries,0.5,320,78.3,2.15,5.9,"USDA: Blackberries, frozen, unsweetened"
+VFX.MixedFruit,0.5,235,59.5,1.25,3.5,"estimate: Average of strawberries, pineapple, mango and peach"
+VFX.BerryMedley,0.5,260,62.0,2.5,4.0,estimate: Average of the four frozen berries
+VFX.StrawberryBananaBlend,0.5,310,80.0,1.0,4.0,estimate: Average of the two
+VFX.FrozenSausageRoll,0.15,480,37.5,30.7,13.5,estimate: Sausage in puff pastry
+VFX.FrozenMeatPie,0.2,510,44.0,30.0,17.0,estimate: Small meat pie
+VFX.FrozenBeefBurrito,0.2,478,61.7,19.2,14.5,"USDA: Burrito, beef and bean, frozen"
+VFX.FrozenBeanBurrito,0.2,442,68.0,12.6,14.1,"USDA: Burrito, bean and cheese, frozen"
+VFX.FrozenChickenBurrito,0.2,410,58.0,11.0,19.0,estimate: Chicken burrito
+VFX.FrozenEggRoll,0.1,227,28.5,8.18,9.94,"USDA: Egg rolls, pork, refrigerated, heated"
+VFX.FrozenChickenTenders,0.2,480,29.7,27.2,29.2,"USDA: Chicken tenders, breaded, frozen, prepared"
+VFX.FrozenMozzarellaSticks,0.12,390,30.2,22.0,17.7,"USDA: Restaurant, family style, fried mozzarella sticks"
+VFX.BagChickenTenders,0.62,1440,89.2,81.5,87.7,what its recipe uses
+VFX.BagMozzarellaSticks,0.38,1170,90.5,66.0,53.1,what its recipe uses
+VFX.PBJUncrustable,0.06,219,28.2,9.6,6.3,"estimate: Sealed sandwich, peanut butter and jelly"
+VFX.PBFUncrustable,0.06,222,30.0,9.0,5.4,"estimate: Sealed sandwich, peanut butter and marshmallow"
+VFX.CSUncrustable,0.06,210,34.8,6.0,4.2,"estimate: Sealed sandwich, cinnamon and sugar"
+VFX.CHUncrustable,0.06,234,30.0,10.5,4.2,"estimate: Sealed sandwich, chocolate hazelnut"
+VFX.PBJUncrustable_Box,0.33,1095,141,48.0,31.5,what its recipe uses
+VFX.PBFUncrustable_Box,0.33,1110,150,45.0,27.0,what its recipe uses
+VFX.CSUncrustable_Box,0.33,1050,174,30.0,21.0,what its recipe uses
+VFX.CHUncrustable_Box,0.33,1170,150,52.5,21.0,what its recipe uses
+VFX.CheesePizzaRoll,0.1,328,50.7,9.98,8.73,"USDA: Pizza rolls, frozen, unprepared"
+VFX.PepperoniPizzaRoll,0.1,328,50.7,9.98,8.73,"USDA: Pizza rolls, frozen, unprepared"
+VFX.SupremePizzaRoll,0.1,328,50.7,9.98,8.73,"USDA: Pizza rolls, frozen, unprepared"
+VFX.MeatLoversPizzaRoll,0.1,328,50.7,9.98,8.73,"USDA: Pizza rolls, frozen, unprepared"
+VFX.CheesePizzaRoll_Box,0.42,1312,203,39.9,34.9,what its recipe uses
+VFX.PepperoniPizzaRoll_Box,0.42,1312,203,39.9,34.9,what its recipe uses
+VFX.SupremePizzaRoll_Box,0.42,1312,203,39.9,34.9,what its recipe uses
+VFX.MeatLoversPizzaRoll_Box,0.42,1312,203,39.9,34.9,what its recipe uses
+VFX.SECBreakfastSandwich,0.13,421,28.0,28.8,12.4,"USDA: Sausage, egg and cheese breakfast biscuit"
+VFX.BECBreakfastSandwich,0.13,391,31.8,22.7,15.6,"USDA: Fast foods, biscuit, with egg, cheese, and bacon"
+VFX.TECBreakfastSandwich,0.13,280,31.2,9.75,16.9,"estimate: Turkey, egg and cheese muffin"
+VFX.ECBreakfastSandwich,0.13,318,32.5,14.3,15.0,estimate: Egg and cheese muffin
+VFX.SECBreakfastSandwich_Box,0.57,1685,112,115,49.6,what its recipe uses
+VFX.BECBreakfastSandwich_Box,0.57,1565,127,90.9,62.5,what its recipe uses
+VFX.TECBreakfastSandwich_Box,0.57,1118,125,39.0,67.6,what its recipe uses
+VFX.ECBreakfastSandwich_Box,0.57,1274,130,57.2,59.8,what its recipe uses
+VFX.CherryPopsicle,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.GrapePopsicle,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.OrangePopsicle,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.LimePopsicle,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.StrawberryPopsicle,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.TropicalPopsicle,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.BananaPopsicle,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.CherryPopsicleMelted,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.GrapePopsicleMelted,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.OrangePopsicleMelted,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.LimePopsicleMelted,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.StrawberryPopsicleMelted,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.TropicalPopsicleMelted,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.BananaPopsicleMelted,0.055,43.4,10.6,0.13,0.0,"USDA: Frozen novelties, ice type, pop"
+VFX.ChocolateIceCream,0.3,648,84.6,33.0,11.4,"USDA: Ice creams, chocolate"
+VFX.StrawberryIceCream,0.3,576,82.8,25.2,9.6,"USDA: Ice creams, strawberry"
+VFX.ChocolateChipIceCream,0.3,666,78.0,36.0,10.8,estimate: Vanilla or mint ice cream with chocolate chips
+VFX.MintChocolateChipIceCream,0.3,666,78.0,36.0,10.8,estimate: Vanilla or mint ice cream with chocolate chips
+VFX.NeapolitanIceCream,0.3,615,79.5,30.3,10.5,"estimate: Average of vanilla, chocolate and strawberry"
+VFX.ButterPecanIceCream,0.3,750,63.0,51.0,12.0,estimate: Ice cream with pecans
+VFX.CookiesAndCreamIceCream,0.3,690,84.0,36.0,11.1,estimate: Ice cream with chocolate cookies
+VFX.RockyRoadIceCream,0.3,771,90.0,42.0,13.5,estimate: Chocolate ice cream with nuts and marshmallows
+VFX.PistachioIceCream,0.3,720,66.0,45.0,14.4,estimate: Ice cream with pistachios
+VFX.ChocolateIceCreamMelted,0.3,648,84.6,33.0,11.4,what its recipe uses
+VFX.ChocolateChipIceCreamMelted,0.3,666,78.0,36.0,10.8,what its recipe uses
+VFX.StrawberryIceCreamMelted,0.3,576,82.8,25.2,9.6,what its recipe uses
+VFX.NeapolitanIceCreamMelted,0.3,615,79.5,30.3,10.5,what its recipe uses
+VFX.ButterPecanIceCreamMelted,0.3,750,63.0,51.0,12.0,what its recipe uses
+VFX.MintChocolateChipIceCreamMelted,0.3,666,78.0,36.0,10.8,what its recipe uses
+VFX.CookiesAndCreamIceCreamMelted,0.3,690,84.0,36.0,11.1,what its recipe uses
+VFX.RockyRoadIceCreamMelted,0.3,771,90.0,42.0,13.5,what its recipe uses
+VFX.PistachioIceCreamMelted,0.3,720,66.0,45.0,14.4,what its recipe uses
+VFX.ChocolateIceCreamCone,0.11,258,36.1,11.7,4.61,what its recipe uses
+VFX.ChocolateChipIceCreamCone,0.11,264,33.9,12.7,4.41,what its recipe uses
+VFX.StrawberryIceCreamCone,0.11,234,35.5,9.09,4.01,what its recipe uses
+VFX.NeapolitanIceCreamCone,0.11,247,34.4,10.8,4.31,what its recipe uses
+VFX.ButterPecanIceCreamCone,0.11,292,28.9,17.7,4.81,what its recipe uses
+VFX.MintChocolateChipIceCreamCone,0.11,264,33.9,12.7,4.41,what its recipe uses
+VFX.CookiesAndCreamIceCreamCone,0.11,272,35.9,12.7,4.51,what its recipe uses
+VFX.RockyRoadIceCreamCone,0.11,299,37.9,14.7,5.31,what its recipe uses
+VFX.PistachioIceCreamCone,0.11,282,29.9,15.7,5.61,what its recipe uses
+VFX.ChocolateIceCreamConeMelted,0.11,258,36.1,11.7,4.61,what its recipe uses
+VFX.ChocolateChipIceCreamConeMelted,0.11,264,33.9,12.7,4.41,what its recipe uses
+VFX.StrawberryIceCreamConeMelted,0.11,234,35.5,9.09,4.01,what its recipe uses
+VFX.NeapolitanIceCreamConeMelted,0.11,247,34.4,10.8,4.31,what its recipe uses
+VFX.ButterPecanIceCreamConeMelted,0.11,292,28.9,17.7,4.81,what its recipe uses
+VFX.MintChocolateChipIceCreamConeMelted,0.11,264,33.9,12.7,4.41,what its recipe uses
+VFX.CookiesAndCreamIceCreamConeMelted,0.11,272,35.9,12.7,4.51,what its recipe uses
+VFX.RockyRoadIceCreamConeMelted,0.11,299,37.9,14.7,5.31,what its recipe uses
+VFX.PistachioIceCreamConeMelted,0.11,282,29.9,15.7,5.61,what its recipe uses
+VFX.HomemadeIceCreamCone,0.41,953,129,44.5,14.1,what its recipe uses
+VFX.HomemadeIceCreamConeMelted,0.41,953,129,44.5,14.1,what its recipe uses
+VFX.CobblerPeach,0.9,1755,297,58.5,14.4,"estimate: Fruit cobbler, 900 g"
+VFX.CobblerApple,0.9,1755,297,58.5,14.4,"estimate: Fruit cobbler, 900 g"
+VFX.CobblerBlackberry,0.9,1755,297,58.5,14.4,"estimate: Fruit cobbler, 900 g"
+VFX.CobblerCherry,0.9,1755,297,58.5,14.4,"estimate: Fruit cobbler, 900 g"
+VFX.CobblerMixedFruit,0.9,1755,297,58.5,14.4,"estimate: Fruit cobbler, 900 g"
+VFX.GumPeppermint,0.015,54.0,14.5,0.04,0.0,USDA: Chewing gum
+VFX.GumSpearmint,0.015,54.0,14.5,0.04,0.0,USDA: Chewing gum
+VFX.GumPinkBubblegum,0.015,54.0,14.5,0.04,0.0,USDA: Chewing gum
+VFX.GumGreenApple,0.015,54.0,14.5,0.04,0.0,USDA: Chewing gum
+VFX.GumWatermelon,0.015,54.0,14.5,0.04,0.0,USDA: Chewing gum
+VFX.GumTuttiFruity,0.015,54.0,14.5,0.04,0.0,USDA: Chewing gum
+VFX.GumCinnamon,0.015,54.0,14.5,0.04,0.0,USDA: Chewing gum
+VFX.BubblegumTapePink,0.056,202,54.2,0.17,0.0,USDA: Chewing gum
+VFX.BubblegumTapeGrape,0.056,202,54.2,0.17,0.0,USDA: Chewing gum
+VFX.BubblegumTapeStrawberry,0.056,202,54.2,0.17,0.0,USDA: Chewing gum
+VFX.BubblegumTapeSourBlueRaspberry,0.056,202,54.2,0.17,0.0,USDA: Chewing gum
+VFX.BubblegumTapeSourApple,0.056,202,54.2,0.17,0.0,USDA: Chewing gum
+VFX.BubblegumTapeTangyTropical,0.056,202,54.2,0.17,0.0,USDA: Chewing gum
+VFX.GumBallStrawberry,0.008,28.8,7.74,0.02,0.0,USDA: Chewing gum
+VFX.GumBallPineapple,0.008,28.8,7.74,0.02,0.0,USDA: Chewing gum
+VFX.GumBallBlueberry,0.008,28.8,7.74,0.02,0.0,USDA: Chewing gum
+VFX.GumBallLemonLime,0.008,28.8,7.74,0.02,0.0,USDA: Chewing gum
+VFX.GumBallOrange,0.008,28.8,7.74,0.02,0.0,USDA: Chewing gum
+VFX.GumBallCherry,0.008,28.8,7.74,0.02,0.0,USDA: Chewing gum
+VFX.GumBallBanana,0.008,28.8,7.74,0.02,0.0,USDA: Chewing gum
+VFX.GumBallGrape,0.008,28.8,7.74,0.02,0.0,USDA: Chewing gum
+VFX.LollipopCherry,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopGrape,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopStrawberry,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopOrange,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopLemon,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopLime,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopGreenApple,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopBlueRaspberry,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopWatermelon,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopWildBerry,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopCola,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopCreamSoda,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.LollipopButterscotch,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopCherry,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopGrape,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopStrawberry,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopOrange,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopLemon,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopLime,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopGreenApple,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopBlueRaspberry,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopWatermelon,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopWildBerry,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopCola,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopCreamSoda,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.GiantLollipopButterscotch,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.RainbowLollipop,0.08,315,78.4,0.16,0.0,"USDA: Candies, hard"
+VFX.RingPopTropical,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.RingPopCitrus,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.RingPopGrape,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.RingPopBerry,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.RingPopBlueRaspberry,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.RingPopFruitPunch,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.RingPopSourCherry,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.RingPopWatermelon,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.PushPopStrawberry,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.PushPopWatermelon,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.PushPopCola,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.PushPopFruitFrenzy,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.PushPopRainbowSherbet,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.PushPopGrape,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.PushPopCherry,0.02,55.2,13.7,0.03,0.0,"USDA: Candies, hard"
+VFX.FunDipCherry,0.012,47.3,11.8,0.02,0.0,"USDA: Candies, hard"
+VFX.FunDipApple,0.012,47.3,11.8,0.02,0.0,"USDA: Candies, hard"
+VFX.FunDipGrape,0.012,47.3,11.8,0.02,0.0,"USDA: Candies, hard"
+VFX.FunDipStrawberry,0.012,47.3,11.8,0.02,0.0,"USDA: Candies, hard"
+VFX.FunDipWatermelon,0.012,47.3,11.8,0.02,0.0,"USDA: Candies, hard"
+VFX.FunDipOrange,0.012,47.3,11.8,0.02,0.0,"USDA: Candies, hard"
+VFX.PopRocksStrawberry,0.01,39.4,9.8,0.02,0.0,"USDA: Candies, hard"
+VFX.PopRocksTropicalPunch,0.01,39.4,9.8,0.02,0.0,"USDA: Candies, hard"
+VFX.PopRocksCherry,0.01,39.4,9.8,0.02,0.0,"USDA: Candies, hard"
+VFX.PopRocksCottonCandy,0.01,39.4,9.8,0.02,0.0,"USDA: Candies, hard"
+VFX.PopRocksBlueRaspberry,0.01,39.4,9.8,0.02,0.0,"USDA: Candies, hard"
+VFX.PopRocksGreenApple,0.01,39.4,9.8,0.02,0.0,"USDA: Candies, hard"
+VFX.PopRocksGrape,0.01,39.4,9.8,0.02,0.0,"USDA: Candies, hard"
+VFX.PopRocksWatermelon,0.01,39.4,9.8,0.02,0.0,"USDA: Candies, hard"
+VFX.Geeks,0.047,185,46.1,0.09,0.0,"USDA: Candies, hard"
+VFX.CandyNecklace,0.022,86.7,21.6,0.04,0.0,"USDA: Candies, hard"
+VFX.Rushers,0.025,98.5,24.5,0.05,0.0,"USDA: Candies, hard"
+VFX.BottleTops,0.05,197,49.0,0.1,0.0,"USDA: Candies, hard"
+VFX.CandyCigarettes,0.028,110,27.4,0.06,0.0,"USDA: Candies, hard"
+VFX.JawBreaker,0.015,59.1,14.7,0.03,0.0,"USDA: Candies, hard"
+VFX.FairySticks,0.01,38.7,10.0,0.0,0.0,"USDA: Sugars, granulated"
+VFX.RedCandiedApple,0.2,236,60.0,0.2,0.4,estimate: Apple in a red sugar shell
+VFX.FruitChewLemon,0.005,20.4,4.13,0.41,0.02,"USDA: Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits"
+VFX.FruitChewCherry,0.005,20.4,4.13,0.41,0.02,"USDA: Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits"
+VFX.FruitChewGrape,0.005,20.4,4.13,0.41,0.02,"USDA: Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits"
+VFX.FruitChewOrange,0.005,20.4,4.13,0.41,0.02,"USDA: Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits"
+VFX.FruitChewWatermelon,0.005,20.4,4.13,0.41,0.02,"USDA: Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits"
+VFX.FruitChewStrawberry,0.005,20.4,4.13,0.41,0.02,"USDA: Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits"
+VFX.FunnyTaffyBlueRaspberry,0.015,59.5,13.7,0.5,0.0,"USDA: Candies, taffy, prepared-from-recipe"
+VFX.FunnyTaffyOrange,0.015,59.5,13.7,0.5,0.0,"USDA: Candies, taffy, prepared-from-recipe"
+VFX.FunnyTaffyBanana,0.015,59.5,13.7,0.5,0.0,"USDA: Candies, taffy, prepared-from-recipe"
+VFX.FunnyTaffyCherry,0.015,59.5,13.7,0.5,0.0,"USDA: Candies, taffy, prepared-from-recipe"
+VFX.FunnyTaffyStrawberry,0.015,59.5,13.7,0.5,0.0,"USDA: Candies, taffy, prepared-from-recipe"
+VFX.FunnyTaffyGrape,0.015,59.5,13.7,0.5,0.0,"USDA: Candies, taffy, prepared-from-recipe"
+VFX.FunnyTaffyWatermelon,0.015,59.5,13.7,0.5,0.0,"USDA: Candies, taffy, prepared-from-recipe"
+VFX.FunnyTaffyFruitPunch,0.015,59.5,13.7,0.5,0.0,"USDA: Candies, taffy, prepared-from-recipe"
+VFX.SaltwaterTaffy,0.03,119,27.5,1.0,0.01,"USDA: Candies, taffy, prepared-from-recipe"
+VFX.GummySourBears,0.1,396,98.9,0.0,0.0,"USDA: Candies, gumdrops, starch jelly pieces"
+VFX.GummySourWorms,0.1,396,98.9,0.0,0.0,"USDA: Candies, gumdrops, starch jelly pieces"
+VFX.GummyPeachRings,0.1,396,98.9,0.0,0.0,"USDA: Candies, gumdrops, starch jelly pieces"
+VFX.GummyCola,0.1,396,98.9,0.0,0.0,"USDA: Candies, gumdrops, starch jelly pieces"
+VFX.BagGummyBears,0.52,1980,494,0.0,0.0,what its recipe uses
+VFX.BagGummyWorms,0.52,1980,494,0.0,0.0,what its recipe uses
+VFX.BagGummyFish,0.46,1742,435,0.0,0.0,what its recipe uses
+VFX.BagSourGummyBears,0.52,1980,494,0.0,0.0,what its recipe uses
+VFX.BagSourGummyWorms,0.52,1980,494,0.0,0.0,what its recipe uses
+VFX.BagPeachRings,0.52,1980,494,0.0,0.0,what its recipe uses
+VFX.BagColaGummies,0.52,1980,494,0.0,0.0,what its recipe uses
+VFX.SourStraws,0.04,140,32.8,0.6,0.6,estimate: Sour licorice-type candy
+VFX.SourStraps,0.03,105,24.6,0.45,0.45,estimate: Sour licorice-type candy
+VFX.Cheeps,0.042,134,34.1,0.08,0.76,"USDA: Candies, marshmallows"
+VFX.ChocolateBarDark,0.044,242,26.4,14.2,2.24,"USDA: Candies, chocolate, dark, NFS (45-59% cacao solids 90%; 60-69% cacao solids 5%; 70-85% cacao solids 5%)"
+VFX.ChocolateBarWhite,0.044,237,26.1,14.1,2.58,"USDA: Candies, white chocolate"
+VFX.ChocolateBarAlmond,0.044,231,23.5,15.1,3.96,"USDA: Candies, milk chocolate, with almonds"
+VFX.ChocolateBarCookiesAndCream,0.044,225,27.3,11.4,2.86,estimate: White chocolate with cookie pieces
+VFX.ChocolateBarPorkie,0.044,240,22.9,14.5,4.84,estimate: Milk chocolate with bacon
+VFX.ChocolateKisses,0.2,1070,119,59.3,15.3,"USDA: Candies, milk chocolate"
+VFX.ChocolateAlmonds,0.2,1146,100,74.1,19.0,"USDA: Candies, MARS SNACKFOOD US, COCOAVIA Chocolate Covered Almonds"
+VFX.ChocolateSeniorMints,0.05,183,40.2,4.65,1.1,"USDA: Candies, sweet chocolate coated fondant"
+VFX.ChocolateCaramelDuds,0.05,218,36.0,7.75,1.25,estimate: Caramel in chocolate
+VFX.ChocolateMaltBalls,0.05,232,38.0,8.5,1.5,estimate: Malted milk balls in chocolate
+VFX.ChocolateCandyPeanut,0.05,258,30.2,13.1,4.79,"USDA: Candies, MARS SNACKFOOD US, M&M's Peanut Chocolate Candies"
+VFX.ChocolateCoins,0.025,134,14.9,7.42,1.91,"USDA: Candies, milk chocolate"
+VFX.ChocolatePretzels,0.03,137,21.3,5.01,2.25,"USDA: Snacks, pretzels, hard, confectioner's coating, chocolate-flavor"
+VFX.ToffeeBites,0.04,212,25.4,12.2,1.58,"USDA: Candies, HEATH BITES"
+VFX.Fudge,0.03,123,23.0,3.12,0.72,"USDA: Candies, fudge, chocolate, prepared-from-recipe"
+VFX.SwissRoll,0.06,239,36.2,9.56,2.18,"USDA: Cake, snack cakes, creme-filled, chocolate with frosting"
+VFX.FudgeRound,0.06,258,39.6,10.2,1.8,estimate: Two soft chocolate cookies with cream
+VFX.CoffeeCake,0.045,188,21.1,10.3,3.06,estimate: Small cinnamon crumb cake
+VFX.CosmicBrownie,0.065,263,41.5,10.6,3.12,"USDA: Cookies, brownies, commercially prepared"
+VFX.OatmealCremePie,0.075,298,41.7,13.7,1.96,"USDA: Cookies, oatmeal sandwich, with creme filling"
+VFX.ZebraCakesBox,0.41,1688,240,78.8,11.2,what its recipe uses
+VFX.SwissRollsBox,0.34,1197,181,47.8,10.9,what its recipe uses
+VFX.FudgeRoundsBox,0.34,1290,198,51.0,9.0,what its recipe uses
+VFX.CoffeeCakesBox,0.265,940,106,51.8,15.3,what its recipe uses
+VFX.CosmicBrowniesBox,0.36,1316,208,53.0,15.6,what its recipe uses
+VFX.OatmealCremePiesBox,0.41,1492,209,68.6,9.79,what its recipe uses
+VFX.PackagedStrawberryStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.PackagedCherryStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.PackagedBlueberryStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.PackagedCookiesAndCreamStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.PackagedBrownSugarStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.StrawberryToasterStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.CherryToasterStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.BlueberryToasterStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.CookiesAndCreamToasterStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.BrownSugarToasterStrudel,0.055,190,26.4,8.25,2.75,estimate: One toaster pastry with icing
+VFX.StrawberryStrudelsBox,0.315,949,132,41.2,13.8,what its recipe uses
+VFX.CherryStrudelsBox,0.315,949,132,41.2,13.8,what its recipe uses
+VFX.BlueberryStrudelsBox,0.315,949,132,41.2,13.8,what its recipe uses
+VFX.CookiesAndCreamStrudelsBox,0.315,949,132,41.2,13.8,what its recipe uses
+VFX.BrownSugarStrudelsBox,0.315,949,132,41.2,13.8,what its recipe uses
+VFX.OatGranolaBar,0.042,198,27.0,8.32,4.24,"USDA: Snacks, granola bars, hard, plain"
+VFX.ChocolateChipGranolaBar,0.042,184,30.3,6.85,3.07,"USDA: Snacks, granola bars, hard, chocolate chip"
+VFX.NuttyGranolaBar,0.042,205,25.7,9.6,3.84,"USDA: Snacks, granola bar, GENERAL MILLS NATURE VALLEY, SWEET&SALTY NUT, peanut"
+VFX.AlmondGranolaBar,0.042,208,26.0,10.7,3.23,"USDA: Snacks, granola bars, hard, almond"
+VFX.OatGranolaBarBox,0.24,989,135,41.6,21.2,what its recipe uses
+VFX.ChocolateChipGranolaBarBox,0.24,920,151,34.2,15.3,what its recipe uses
+VFX.NuttyGranolaBarBox,0.24,1023,128,48.0,19.2,what its recipe uses
+VFX.AlmondGranolaBarBox,0.24,1040,130,53.6,16.2,what its recipe uses
+VFX.PeanutButterGranolaBarBox,0.24,989,135,41.6,21.2,what its recipe uses
+VFX.HoneyBarbecueChips,0.15,730,83.9,46.6,9.76,"USDA: Snacks, potato chips, barbecue-flavor"
+VFX.CheddarChips,0.15,744,86.5,40.8,12.8,"USDA: Snacks, potato chips, cheese-flavor"
+VFX.DillPickleChips,0.15,795,78.0,51.0,10.5,estimate: Potato chips with flavouring
+VFX.RanchChips,0.15,795,78.0,51.0,10.5,estimate: Potato chips with flavouring
+VFX.RiceCakesLightlySalted,0.13,503,106,3.64,10.7,"USDA: Snacks, rice cakes, brown rice, plain, unsalted"
+VFX.RiceCakesCheddar,0.13,559,92.3,16.2,10.4,estimate: Bag of rice cakes with flavouring and oil
+VFX.RiceCakesRanch,0.13,559,92.3,16.2,10.4,estimate: Bag of rice cakes with flavouring and oil
+VFX.RiceCakesAppleCinnamon,0.13,501,113,1.95,7.8,estimate: Bag of sweet rice cakes
+VFX.RitzCrackers,0.1,510,61.3,26.4,6.64,"USDA: Crackers, standard snack-type, regular"
+VFX.WheatThins,0.2,910,141,32.8,14.6,"USDA: Crackers, wheat, regular"
+VFX.CheezItz,0.2,978,119,45.5,21.9,"USDA: Crackers, cheese, regular"
+VFX.Goldfish,0.2,914,132,32.2,23.4,"USDA: Pepperidge Farm, Goldfish, Baked Snack Crackers, Cheddar"
+VFX.ChocolatePuddingCup,0.1,142,23.0,4.6,2.09,"USDA: Puddings, chocolate, ready-to-eat"
+VFX.VanillaPuddingCup,0.1,130,22.6,3.78,1.45,"USDA: Puddings, vanilla, ready-to-eat"
+VFX.CustardPuddingCup,0.1,125,19.5,4.0,3.0,estimate: Custard
+VFX.StrawberryPuddingCup,0.1,130,22.6,3.8,1.4,estimate: Flavoured pudding
+VFX.BananaCreamPuddingCup,0.1,130,22.6,3.8,1.4,estimate: Flavoured pudding
+VFX.ChocolatePuddingBox,0.42,568,92.0,18.4,8.36,what its recipe uses
+VFX.VanillaPuddingBox,0.42,520,90.4,15.1,5.8,what its recipe uses
+VFX.CustardPuddingBox,0.42,500,78.0,16.0,12.0,what its recipe uses
+VFX.StrawberryPuddingBox,0.42,520,90.4,15.2,5.6,what its recipe uses
+VFX.BananaCreamPuddingBox,0.42,520,90.4,15.2,5.6,what its recipe uses
+VFX.StrawberryJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.LemonLimeJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.OrangeJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.CherryJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.PineappleJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.BerryBlueJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.RaspberryJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.LimeJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.PeachJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.GrapeJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.LemonJelloCup,0.1,60.0,14.2,0.0,1.22,"USDA: Gelatin desserts, dry mix, prepared with water"
+VFX.StrawberryJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.LemonLimeJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.OrangeJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.CherryJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.PineappleJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.BerryBlueJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.RaspberryJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.LimeJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.PeachJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.GrapeJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.LemonJelloBox,0.42,240,56.8,0.0,4.88,what its recipe uses
+VFX.PeachSyrupFruitCup,0.1,74.0,19.9,0.1,0.45,"USDA: Peaches, canned, heavy syrup pack, solids and liquids"
+VFX.PearSyrupFruitCup,0.1,74.0,19.2,0.13,0.2,"USDA: Pears, canned, heavy syrup pack, solids and liquids"
+VFX.FruitSaladSyrupFruitCup,0.1,73.0,18.9,0.07,0.39,"USDA: Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, heavy syrup, solids and liquids"
+VFX.MandarinSyrupFruitCup,0.1,61.0,16.2,0.1,0.45,"USDA: Tangerines, (mandarin oranges), canned, light syrup pack"
+VFX.PineappleSyrupFruitCup,0.1,78.0,20.2,0.11,0.35,"USDA: Pineapple, canned, heavy syrup pack, solids and liquids"
+VFX.TropicalSyrupFruitCup,0.1,86.0,22.4,0.1,0.41,"USDA: Fruit salad, (pineapple and papaya and banana and guava), tropical, canned, heavy syrup, solids and liquids"
+VFX.PeachJellyFruitCup,0.1,68.0,16.6,0.1,0.6,estimate: Fruit in sweet gelatin
+VFX.PearJellyFruitCup,0.1,68.0,16.6,0.1,0.6,estimate: Fruit in sweet gelatin
+VFX.FruitSaladJellyFruitCup,0.1,68.0,16.6,0.1,0.6,estimate: Fruit in sweet gelatin
+VFX.MandarinJellyFruitCup,0.1,68.0,16.6,0.1,0.6,estimate: Fruit in sweet gelatin
+VFX.PineappleJellyFruitCup,0.1,68.0,16.6,0.1,0.6,estimate: Fruit in sweet gelatin
+VFX.TropicalJellyFruitCup,0.1,68.0,16.6,0.1,0.6,estimate: Fruit in sweet gelatin
+VFX.PeachSyrupFruitBox,0.42,296,79.6,0.4,1.8,what its recipe uses
+VFX.PeachJellyFruitBox,0.42,272,66.4,0.4,2.4,what its recipe uses
+VFX.PearSyrupFruitBox,0.42,296,76.8,0.52,0.8,what its recipe uses
+VFX.PearJellyFruitBox,0.42,272,66.4,0.4,2.4,what its recipe uses
+VFX.FruitSaladSyrupFruitBox,0.42,292,75.6,0.28,1.56,what its recipe uses
+VFX.FruitSaladJellyFruitBox,0.42,272,66.4,0.4,2.4,what its recipe uses
+VFX.MandarinSyrupFruitBox,0.42,244,64.8,0.4,1.8,what its recipe uses
+VFX.MandarinJellyFruitBox,0.42,272,66.4,0.4,2.4,what its recipe uses
+VFX.PineappleSyrupFruitBox,0.42,312,80.8,0.44,1.4,what its recipe uses
+VFX.PineappleJellyFruitBox,0.42,272,66.4,0.4,2.4,what its recipe uses
+VFX.TropicalSyrupFruitBox,0.42,344,89.6,0.4,1.64,what its recipe uses
+VFX.TropicalJellyFruitBox,0.42,272,66.4,0.4,2.4,what its recipe uses
+VFX.DriedAppleSlices,0.1,243,65.9,0.32,0.93,"USDA: Apples, dried, sulfured, uncooked"
+VFX.DriedSultanas,0.1,301,80.0,0.2,3.28,"USDA: Raisins, golden, seedless"
+VFX.DriedDates,0.1,282,75.0,0.39,2.45,"USDA: Dates, deglet noor"
+VFX.DriedApricots,0.1,241,62.6,0.51,3.39,"USDA: Apricots, dried, sulfured, uncooked"
+VFX.DriedCranberries,0.1,308,82.8,1.09,0.17,"USDA: Cranberries, dried, sweetened (Includes foods for USDA's Food Distribution Program)"
+VFX.DriedMangoSlices,0.1,319,78.6,1.18,2.45,"USDA: Mango, dried, sweetened"
+VFX.DriedPrunes,0.1,240,63.9,0.38,2.18,"USDA: Plums, dried (prunes), uncooked"
+VFX.DriedPineapple,0.1,335,83.0,0.5,1.0,estimate: Sweetened dried pineapple
+VFX.DriedBananaChips,0.1,519,58.4,33.6,2.3,"USDA: Snacks, banana chips"
+VFX.MixedNuts,0.1,607,21.1,54.0,20.0,"USDA: Nuts, mixed nuts, oil roasted, with peanuts, with salt added"
+VFX.Almonds,0.1,598,21.0,52.5,21.0,"USDA: Nuts, almonds, dry roasted, with salt added"
+VFX.Cashews,0.1,574,32.7,46.4,15.3,"USDA: Nuts, cashew nuts, dry roasted, with salt added"
+VFX.Hazelnuts,0.1,628,16.7,60.8,15.0,"USDA: Nuts, hazelnuts or filberts"
+VFX.Pecans,0.1,691,13.9,72.0,9.17,"USDA: Nuts, pecans"
+VFX.Pistachios,0.1,569,27.6,45.8,21.1,"USDA: Nuts, pistachio nuts, dry roasted, with salt added"
+VFX.Walnuts,0.1,654,13.7,65.2,15.2,"USDA: Nuts, walnuts, english"
+VFX.PineNuts,0.1,673,13.1,68.4,13.7,"USDA: Nuts, pine nuts, dried"
+VFX.ClassicTrailMix,0.2,924,89.8,58.8,27.6,"USDA: Snacks, trail mix, regular"
+VFX.MountainTrailMix,0.2,924,89.8,58.8,27.6,"USDA: Snacks, trail mix, regular"
+VFX.EnergyTrailMix,0.2,924,89.8,58.8,27.6,"USDA: Snacks, trail mix, regular"
+VFX.CandyCrunchTrailMix,0.2,968,89.8,63.8,28.4,"USDA: Snacks, trail mix, regular, with chocolate chips, salted nuts and seeds"
+VFX.TropicalTrailMix,0.2,884,131,34.2,12.6,"USDA: Snacks, trail mix, tropical"
+VFX.BreakfastTrailMix,0.2,900,110,43.0,20.0,"estimate: Granola, nuts and dried fruit"
+VFX.ColeslawDressing,0.25,1010,56.0,86.3,2.12,"USDA: Salad dressing, coleslaw"
+VFX.PickleRelish,0.25,325,87.7,1.17,0.93,"USDA: Pickle relish, sweet"
+VFX.BowlMashedPotato,0.85,177,40.6,0.2,4.2,what its recipe uses
+VFX.BowlSweetPotatoMash,1.06,722,65.6,47.4,11.3,what its recipe uses
+VFX.EvolvedBowlGrits,0.94,518,111,2.45,10.7,what its recipe uses
+VFX.BowlChickenStuffing,1.2,827,124,27.2,21.6,what its recipe uses
+VFX.BowlTurkeyStuffing,1.2,835,130,26.1,18.9,what its recipe uses
+VFX.BowlHerbStuffing,1.2,835,130,26.1,18.9,what its recipe uses
+VFX.BowlCornbreadStuffing,1.2,841,130,27.4,17.2,what its recipe uses
+VFX.BowlHomemadeStuffing,1.27,826,119,30.3,19.1,what its recipe uses
+VFX.BowlSausageStuffing,1.38,1114,120,55.1,34.4,what its recipe uses
+VFX.BowlGrandmasStuffing,1.58,1109,125,55.9,27.3,what its recipe uses
+VFX.StuffedChicken,2.27,3019,119,184,209,what its recipe uses
+VFX.StuffedTurkey,6.28,6766,124,263,912,what its recipe uses
+VFX.StuffedSeitanRoast,1.07,1171,132,34.8,76.7,what its recipe uses
+VFX.StuffedTofuRoast,1.58,1434,134,68.5,83.7,what its recipe uses
+VFX.SlicedSeitanRoast,0.179,195,22.1,5.79,12.8,what its recipe uses
+VFX.SlicedTofuRoast,0.263,239,22.3,11.4,13.9,what its recipe uses
+VFX.BowlBrownGravy,1.02,92.0,14.8,2.4,2.7,what its recipe uses
+VFX.BowlCountryGravy,1.03,132,17.4,5.7,2.7,what its recipe uses
+VFX.BowlPepperGravy,1.03,132,17.4,5.7,2.7,what its recipe uses
+VFX.BowlMushroomGravy,1.03,98.0,19.4,1.2,3.0,what its recipe uses
+VFX.BowlChickenGravy,1.03,114,18.6,2.9,3.4,what its recipe uses
+VFX.BowlTurkeyGravy,1.03,110,19.5,2.2,3.1,what its recipe uses
+VFX.BowlPorkGravy,1.03,110,19.1,2.6,2.6,what its recipe uses
+VFX.BowlOnionGravy,1.03,97.0,20.3,0.9,2.7,what its recipe uses
+VFX.BowlSausageGravy,1.13,701,76.1,29.8,30.8,what its recipe uses
+VFX.BowlChocolateGravy,1.22,1115,173,42.9,30.8,what its recipe uses
+VFX.BowlRedEyeGravy,1.06,343,25.1,25.2,4.07,what its recipe uses
+VFX.BowlTomatoGravy,1.26,497,57.0,26.0,8.28,what its recipe uses
+VFX.BowlGibletGravy,1.3,678,55.3,30.1,43.7,what its recipe uses
+VFX.GravyBoatCountry,0.83,132,17.4,5.7,2.7,what its recipe uses
+VFX.GravyBoatPepper,0.83,132,17.4,5.7,2.7,what its recipe uses
+VFX.GravyBoatSausage,0.93,701,76.1,29.8,30.8,what its recipe uses
+VFX.GravyBoatMushroom,0.83,98.0,19.4,1.2,3.0,what its recipe uses
+VFX.GravyBoatChicken,0.83,114,18.6,2.9,3.4,what its recipe uses
+VFX.GravyBoatTurkey,0.83,110,19.5,2.2,3.1,what its recipe uses
+VFX.GravyBoatPork,0.83,110,19.1,2.6,2.6,what its recipe uses
+VFX.GravyBoatOnion,0.83,97.0,20.3,0.9,2.7,what its recipe uses
+VFX.GravyBoatChocolate,1.02,1115,173,42.9,30.8,what its recipe uses
+VFX.GravyBoatRedEye,0.86,343,25.1,25.2,4.07,what its recipe uses
+VFX.GravyBoatTomato,1.06,497,57.0,26.0,8.28,what its recipe uses
+VFX.GravyBoatGiblet,1.1,678,55.3,30.1,43.7,what its recipe uses
+Base.Gravy,0.82,92.0,14.8,2.4,2.7,what its recipe uses
+VFX.TrayGreenBeanCasserole,2.13,1294,100,94.7,15.1,what its recipe uses
+VFX.TraySweetPotatoCasserole,2.97,3988,310,290,65.0,what its recipe uses
+VFX.TrayBroccoliCheeseCasserole,2.9,2408,105,196,78.7,what its recipe uses
+VFX.TrayCheesyPotatoCasserole,2.25,2188,90.9,180,61.0,what its recipe uses
+VFX.TrayMacAndCheeseCasserole,2.49,3004,254,168,118,what its recipe uses
+VFX.TrayCandiedYams,2.01,1599,312,41.0,8.27,what its recipe uses
+VFX.TrayCornbreadDressing,2.43,1017,99.6,59.9,22.5,what its recipe uses
+VFX.TrayCountryGreenBeans,2.03,1131,35.3,93.5,37.7,what its recipe uses
+VFX.TrayGlazedCarrots,2.03,784,106,41.4,4.0,what its recipe uses
+VFX.FryingPanCollardGreens,2.66,970,73.1,64.5,34.6,what its recipe uses
+VFX.FryingPanCollardGreensForged,2.66,970,73.1,64.5,34.6,what its recipe uses
+VFX.FryingPanShreddedHashbrowns,1.9,328,70.8,2.48,8.24,what its recipe uses
+VFX.FryingPanShreddedHashbrownsForged,1.9,328,70.8,2.48,8.24,what its recipe uses
+VFX.PanMonkeyBread,1.65,2617,326,141,24.9,what its recipe uses
+VFX.MonkeyBread,0.65,2617,326,141,24.9,what its recipe uses
+VFX.PanSpoonBread,2.2,2541,375,88.7,73.4,what its recipe uses
+VFX.EvolvedRoastingPanCobbler,2.23,1934,346,51.2,30.6,what its recipe uses
+VFX.PlateGreenBeanCasserole,1.208,324,25.0,23.7,3.79,what its recipe uses
+VFX.PlateSweetPotatoCasserole,1.42,997,77.6,72.6,16.2,what its recipe uses
+VFX.PlateBroccoliCheeseCasserole,1.4,602,26.2,48.9,19.7,what its recipe uses
+VFX.PlateCheesyPotatoCasserole,1.238,547,22.7,44.9,15.3,what its recipe uses
+VFX.PlateMacAndCheeseCasserole,1.298,751,63.5,41.9,29.4,what its recipe uses
+VFX.PlateCandiedYams,1.178,400,78.0,10.2,2.07,what its recipe uses
+VFX.PlateCornbreadDressing,1.282,254,24.9,15.0,5.62,what its recipe uses
+VFX.PlateCountryGreenBeans,1.181,283,8.83,23.4,9.43,what its recipe uses
+VFX.PlateGlazedCarrots,1.181,196,26.6,10.3,1.0,what its recipe uses
+VFX.PlateCollardGreens,1.289,243,18.3,16.1,8.66,what its recipe uses
+VFX.PlateMonkeyBread,1.163,654,81.5,35.3,6.24,what its recipe uses
+VFX.PlateShreddedHashbrowns,1.4,328,70.8,2.48,8.24,what its recipe uses
+VFX.BowlSpoonBread,0.8,635,93.7,22.2,18.3,what its recipe uses
+VFX.EvolvedPlateCobbler,1.232,484,86.4,12.8,7.64,what its recipe uses
+VFX.PlateCobblerPeach,1.225,439,74.2,14.6,3.6,what its recipe uses
+VFX.PlateCobblerApple,1.225,439,74.2,14.6,3.6,what its recipe uses
+VFX.PlateCobblerBlackberry,1.225,439,74.2,14.6,3.6,what its recipe uses
+VFX.PlateCobblerCherry,1.225,439,74.2,14.6,3.6,what its recipe uses
+VFX.PlateCobblerMixedFruit,1.225,439,74.2,14.6,3.6,what its recipe uses
+VFX.EvolvedBowlCobblerIceCream,0.748,517,86.4,16.1,8.26,what its recipe uses
+VFX.MixingBowlColeslaw,2.85,804,118,35.1,18.0,what its recipe uses
+VFX.MixingBowlPotatoSalad,1.68,1344,65.1,111,22.7,what its recipe uses
+VFX.MixingBowlPastaSalad,2.37,2260,322,72.7,75.2,what its recipe uses
+VFX.MixingBowlTunaSalad,1.49,1576,21.0,125,88.8,what its recipe uses
+VFX.MixingBowlAmbrosia,1.97,2125,299,107,14.8,what its recipe uses
+VFX.MixingBowlPistachioDelight,1.77,1955,288,84.9,30.2,what its recipe uses
+VFX.BowlColeslaw,0.96,201,29.6,8.78,4.49,what its recipe uses
+VFX.BowlPotatoSalad,0.671,336,16.3,27.7,5.67,what its recipe uses
+VFX.BowlPastaSalad,0.84,565,80.5,18.2,18.8,what its recipe uses
+VFX.BowlTunaSalad,0.623,394,5.25,31.2,22.2,what its recipe uses
+VFX.BowlAmbrosia,0.743,531,74.8,26.8,3.71,what its recipe uses
+VFX.BowlPistachioDelight,0.693,489,72.0,21.2,7.56,what its recipe uses
+VFX.BowlSavoryMince,0.8,396,21.0,24.0,24.0,what its recipe uses
+VFX.BowlBeefRavioli,0.8,291,39.8,10.2,9.72,what its recipe uses
+VFX.BowlSpinachRavioli,0.8,231,40.9,4.35,7.44,what its recipe uses
+VFX.BowlSpaghettiAndMeatballs,0.8,300,34.3,12.3,13.1,what its recipe uses
+VFX.BowlSpaghetti,0.8,228,45.0,2.4,6.9,what its recipe uses
+VFX.BowlSloppyJoe,0.8,330,30.0,13.5,22.5,what its recipe uses
+VFX.BowlMeatloaf,0.8,510,24.0,30.0,36.0,what its recipe uses
+VFX.BowlVegetarianChili,0.8,258,43.5,2.7,15.0,what its recipe uses
+VFX.BowlRedBeansAndRice,0.8,297,51.0,4.5,12.9,what its recipe uses
+VFX.BowlClamChowder,0.8,216,31.0,6.18,9.51,what its recipe uses
+VFX.BowlMushroomRavioli,0.8,231,40.9,4.35,7.44,what its recipe uses
+VFX.BowlBroccoliCheddarSoup,0.8,261,23.1,15.9,6.3,what its recipe uses
+VFX.BowlFrenchOnionSoup,0.8,138,20.0,4.26,9.18,what its recipe uses
+VFX.BowlLaksaNoodleSoup,0.8,288,24.0,18.0,7.5,what its recipe uses
+VFX.BowlLentilSoup,0.8,240,39.0,3.6,14.4,what its recipe uses
+VFX.BowlMinestroneSoup,0.8,204,27.5,6.15,10.4,what its recipe uses
+VFX.BowlPeaHamSoup,0.8,423,62.4,9.84,23.0,what its recipe uses
+VFX.BowlPotatoLeekSoup,0.8,222,38.4,5.64,4.53,what its recipe uses
+VFX.BowlBeefMushroomStew,0.8,297,23.6,16.6,13.2,what its recipe uses
+VFX.BowlChiliBeanStew,0.8,309,39.6,11.3,18.4,what its recipe uses
+VFX.BowlIrishStew,0.8,297,23.6,16.6,13.2,what its recipe uses
+VFX.BowlPepperSteakStew,0.8,297,23.6,16.6,13.2,what its recipe uses
+VFX.BowlSteakOnionStew,0.8,297,23.6,16.6,13.2,what its recipe uses
+VFX.BowlVegetableStew,0.8,165,28.5,3.0,6.0,what its recipe uses
+VFX.BowlCannedChickenNoodleSoup,0.8,144,18.2,4.65,7.11,what its recipe uses
+VFX.BowlCannedPumpkinSoup,0.8,153,25.5,4.5,3.0,what its recipe uses
+VFX.BowlCannedTomatoSoup,0.8,198,45.7,1.32,4.38,what its recipe uses
+VFX.FoodStorageContainerGreenBeanCasserole,1.13,1294,100,94.7,15.1,what its recipe uses
+VFX.FoodStorageContainerSweetPotatoCasserole,1.97,3988,310,290,65.0,what its recipe uses
+VFX.FoodStorageContainerBroccoliCheeseCasserole,1.9,2408,105,196,78.7,what its recipe uses
+VFX.FoodStorageContainerCheesyPotatoCasserole,1.25,2188,90.9,180,61.0,what its recipe uses
+VFX.FoodStorageContainerMacAndCheeseCasserole,1.49,3004,254,168,118,what its recipe uses
+VFX.FoodStorageContainerCandiedYams,1.01,1599,312,41.0,8.27,what its recipe uses
+VFX.FoodStorageContainerCornbreadDressing,1.43,1017,99.6,59.9,22.5,what its recipe uses
+VFX.FoodStorageContainerCountryGreenBeans,1.03,1131,35.3,93.5,37.7,what its recipe uses
+VFX.FoodStorageContainerGlazedCarrots,1.03,784,106,41.4,4.0,what its recipe uses
+VFX.MetalFoodStorageContainerGreenBeanCasserole,1.13,1294,100,94.7,15.1,what its recipe uses
+VFX.MetalFoodStorageContainerSweetPotatoCasserole,1.97,3988,310,290,65.0,what its recipe uses
+VFX.MetalFoodStorageContainerBroccoliCheeseCasserole,1.9,2408,105,196,78.7,what its recipe uses
+VFX.MetalFoodStorageContainerCheesyPotatoCasserole,1.25,2188,90.9,180,61.0,what its recipe uses
+VFX.MetalFoodStorageContainerMacAndCheeseCasserole,1.49,3004,254,168,118,what its recipe uses
+VFX.MetalFoodStorageContainerCandiedYams,1.01,1599,312,41.0,8.27,what its recipe uses
+VFX.MetalFoodStorageContainerCornbreadDressing,1.43,1017,99.6,59.9,22.5,what its recipe uses
+VFX.MetalFoodStorageContainerCountryGreenBeans,1.03,1131,35.3,93.5,37.7,what its recipe uses
+VFX.MetalFoodStorageContainerGlazedCarrots,1.03,784,106,41.4,4.0,what its recipe uses
+VFX.FoodStorageContainerCollardGreens,1.46,970,73.1,64.5,34.6,what its recipe uses
+VFX.MetalFoodStorageContainerCollardGreens,1.46,970,73.1,64.5,34.6,what its recipe uses
+VFX.FoodStorageContainerColeslaw,2.15,804,118,35.1,18.0,what its recipe uses
+VFX.FoodStorageContainerPotatoSalad,0.98,1344,65.1,111,22.7,what its recipe uses
+VFX.FoodStorageContainerPastaSalad,1.67,2260,322,72.7,75.2,what its recipe uses
+VFX.FoodStorageContainerTunaSalad,0.79,1576,21.0,125,88.8,what its recipe uses
+VFX.FoodStorageContainerAmbrosia,1.27,2125,299,107,14.8,what its recipe uses
+VFX.FoodStorageContainerPistachioDelight,1.07,1955,288,84.9,30.2,what its recipe uses
+VFX.MetalFoodStorageContainerColeslaw,2.15,804,118,35.1,18.0,what its recipe uses
+VFX.MetalFoodStorageContainerPotatoSalad,0.98,1344,65.1,111,22.7,what its recipe uses
+VFX.MetalFoodStorageContainerPastaSalad,1.67,2260,322,72.7,75.2,what its recipe uses
+VFX.MetalFoodStorageContainerTunaSalad,0.79,1576,21.0,125,88.8,what its recipe uses
+VFX.MetalFoodStorageContainerAmbrosia,1.27,2125,299,107,14.8,what its recipe uses
+VFX.MetalFoodStorageContainerPistachioDelight,1.07,1955,288,84.9,30.2,what its recipe uses
+VFX.FoodStorageContainerCobblerPeach,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.FoodStorageContainerCobblerApple,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.FoodStorageContainerCobblerBlackberry,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.FoodStorageContainerCobblerCherry,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.FoodStorageContainerCobblerMixedFruit,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.MetalFoodStorageContainerCobblerPeach,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.MetalFoodStorageContainerCobblerApple,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.MetalFoodStorageContainerCobblerBlackberry,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.MetalFoodStorageContainerCobblerCherry,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.MetalFoodStorageContainerCobblerMixedFruit,1.2,1755,297,58.5,14.4,what its recipe uses
+VFX.EvolvedFoodStorageContainerCobbler,1.23,1934,346,51.2,30.6,what its recipe uses
+VFX.EvolvedMetalFoodStorageContainerCobbler,1.23,1934,346,51.2,30.6,what its recipe uses
+VFX.FoodStorageContainerLasagna,0.78,508,91.7,7.65,16.4,what its recipe uses
+VFX.MetalFoodStorageContainerLasagna,0.78,508,91.7,7.65,16.4,what its recipe uses
+VFX.FoodStorageContainerSoup,2.3,780,158,7.2,22.8,what its recipe uses
+VFX.MetalFoodStorageContainerSoup,2.3,780,158,7.2,22.8,what its recipe uses
+VFX.FoodStorageContainerStew,2.3,1980,157,111,88.2,what its recipe uses
+VFX.MetalFoodStorageContainerStew,2.3,1980,157,111,88.2,what its recipe uses
+VFX.FoodStorageContainerSalad,0.8,100,19.0,1.0,7.0,what its recipe uses
+VFX.MetalFoodStorageContainerSalad,0.8,100,19.0,1.0,7.0,what its recipe uses
+VFX.FoodStorageContainerFruitSalad,0.5,100.0,26.0,0.4,1.2,what its recipe uses
+VFX.MetalFoodStorageContainerFruitSalad,0.5,100.0,26.0,0.4,1.2,what its recipe uses
+VFX.FoodStorageContainerSpaghetti,0.72,281,56.5,1.14,9.87,what its recipe uses
+VFX.MetalFoodStorageContainerSpaghetti,0.72,281,56.5,1.14,9.87,what its recipe uses
+VFX.FoodStorageContainerRice,0.72,552,121,1.0,10.8,what its recipe uses
+VFX.MetalFoodStorageContainerRice,0.72,552,121,1.0,10.8,what its recipe uses
+VFX.FoodStorageContainerBrownRice,0.72,612,127,5.33,12.6,what its recipe uses
+VFX.FoodStorageContainerJasmineRice,0.72,608,133,1.1,11.9,what its recipe uses
+VFX.FoodStorageContainerBasmatiRice,0.72,608,133,1.1,11.9,what its recipe uses
+VFX.FoodStorageContainerArborioRice,0.72,597,132,0.87,10.8,what its recipe uses
+VFX.FoodStorageContainerMacaroni,0.72,309,62.2,1.26,10.9,what its recipe uses
+VFX.FoodStorageContainerFettuccine,0.72,309,62.2,1.26,10.9,what its recipe uses
+VFX.FoodStorageContainerPenne,0.72,309,62.2,1.26,10.9,what its recipe uses
+VFX.MetalFoodStorageContainerBrownRice,0.72,612,127,5.33,12.6,what its recipe uses
+VFX.MetalFoodStorageContainerJasmineRice,0.72,608,133,1.1,11.9,what its recipe uses
+VFX.MetalFoodStorageContainerBasmatiRice,0.72,608,133,1.1,11.9,what its recipe uses
+VFX.MetalFoodStorageContainerArborioRice,0.72,597,132,0.87,10.8,what its recipe uses
+VFX.MetalFoodStorageContainerMacaroni,0.72,309,62.2,1.26,10.9,what its recipe uses
+VFX.MetalFoodStorageContainerFettuccine,0.72,309,62.2,1.26,10.9,what its recipe uses
+VFX.MetalFoodStorageContainerPenne,0.72,309,62.2,1.26,10.9,what its recipe uses
+VFX.FoodStorageContainerGnocchi,1.13,790,165,3.0,20.0,what its recipe uses
+VFX.MetalFoodStorageContainerGnocchi,1.13,790,165,3.0,20.0,what its recipe uses
+VFX.SlicedPotato,0.2,154,35.0,0.18,4.1,what its recipe uses
+Base.VFXBrownRiceSaucepanEvolved,3,612,127,5.33,12.6,what its recipe uses
+Base.VFXBrownRiceSaucepanCopperEvolved,3,612,127,5.33,12.6,what its recipe uses
+Base.VFXBrownRicePotEvolved,3,612,127,5.33,12.6,what its recipe uses
+Base.VFXBrownRicePotForgedEvolved,3,612,127,5.33,12.6,what its recipe uses
+Base.VFXJasmineRiceSaucepanEvolved,3,608,133,1.1,11.9,what its recipe uses
+Base.VFXJasmineRiceSaucepanCopperEvolved,3,608,133,1.1,11.9,what its recipe uses
+Base.VFXJasmineRicePotEvolved,3,608,133,1.1,11.9,what its recipe uses
+Base.VFXJasmineRicePotForgedEvolved,3,608,133,1.1,11.9,what its recipe uses
+Base.VFXBasmatiRiceSaucepanEvolved,3,608,133,1.1,11.9,what its recipe uses
+Base.VFXBasmatiRiceSaucepanCopperEvolved,3,608,133,1.1,11.9,what its recipe uses
+Base.VFXBasmatiRicePotEvolved,3,608,133,1.1,11.9,what its recipe uses
+Base.VFXBasmatiRicePotForgedEvolved,3,608,133,1.1,11.9,what its recipe uses
+Base.VFXArborioRiceSaucepanEvolved,3,597,132,0.87,10.8,what its recipe uses
+Base.VFXArborioRiceSaucepanCopperEvolved,3,597,132,0.87,10.8,what its recipe uses
+Base.VFXArborioRicePotEvolved,3,597,132,0.87,10.8,what its recipe uses
+Base.VFXArborioRicePotForgedEvolved,3,597,132,0.87,10.8,what its recipe uses
+Base.VFXMacaroniSaucepanEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXMacaroniSaucepanCopperEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXMacaroniPotEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXMacaroniPotForgedEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXFettuccineSaucepanEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXFettuccineSaucepanCopperEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXFettuccinePotEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXFettuccinePotForgedEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXPenneSaucepanEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXPenneSaucepanCopperEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXPennePotEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXPennePotForgedEvolved,3,309,62.2,1.26,10.9,what its recipe uses
+Base.VFXGnocchiSaucepanEvolved,3,790,165,3.0,20.0,what its recipe uses
+Base.VFXGnocchiSaucepanCopperEvolved,3,790,165,3.0,20.0,what its recipe uses
+Base.VFXGnocchiPotEvolved,3,790,165,3.0,20.0,what its recipe uses
+Base.VFXGnocchiPotForgedEvolved,3,790,165,3.0,20.0,what its recipe uses
+Base.VFXLasagnaEvolved,1.78,508,91.7,7.65,16.4,what its recipe uses
+Base.VFXPlateLasagna,1.12,127,22.9,1.91,4.1,what its recipe uses
+Base.VFXChiliPotEvolved,1,,,,,weight only
+Base.VFXChiliPotForgedEvolved,1,,,,,weight only
+Base.VFXCurryPotEvolved,1,,,,,weight only
+Base.VFXCurryPotForgedEvolved,1,,,,,weight only
+Base.VFXBowlChili,0.9,428,52.4,13.9,23.2,"USDA: Chili con carne with beans, canned entree"
+Base.VFXBowlCurry,0.9,520,32.0,28.0,32.0,estimate: Usual bowl; in the game a bowl gets its share of the pot
+Base.VFXCasseroleEvolved,1.3,,,,,weight only
+Base.VFXPlateCasserole,1.4,560,56.0,24.0,28.0,estimate: Usual plate; in the game a plate gets its share of the tray
+Base.VFXOatyOsBowlEvolved,0.85,328,42.3,12.5,14.4,what its recipe uses
+Base.VFXHoneyOatyOsBowlEvolved,0.85,334,44.7,11.7,13.0,what its recipe uses
+Base.VFXRiceKrispsBowlEvolved,0.85,332,47.2,10.5,12.3,what its recipe uses
+Base.VFXFrostyCrunchBowlEvolved,0.85,335,48.7,10.4,11.3,what its recipe uses
+Base.VFXFruityLoopsBowlEvolved,0.85,335,47.1,11.3,11.5,what its recipe uses
+Base.VFXUnluckyCharmsBowlEvolved,0.85,339,46.6,11.3,12.4,what its recipe uses
+Base.VFXAdmiralChompBowlEvolved,0.85,338,46.9,12.0,11.4,what its recipe uses
+Base.VFXCocoaPuffsBowlEvolved,0.85,335,47.4,11.8,11.0,what its recipe uses
+Base.VFXWheatiesBowlEvolved,0.85,322,45.2,11.0,13.3,what its recipe uses
+Base.VFXCornFlakesBowlEvolved,0.84,338,48.6,10.5,12.2,what its recipe uses
+Base.VFXBowlChickenRamenEvolved,0.593,390,53.2,15.4,9.6,what its recipe uses
+Base.VFXBowlBeefRamenEvolved,0.593,390,53.2,15.4,9.6,what its recipe uses
+Base.VFXBowlShrimpRamenEvolved,0.593,390,53.2,15.4,9.6,what its recipe uses
+Base.VFXBowlPorkRamenEvolved,0.593,390,53.2,15.4,9.6,what its recipe uses
+Base.VFXBowlHotAndSpicyRamenEvolved,0.593,390,53.2,15.4,9.6,what its recipe uses
+Base.VFXBowlSoySauceRamenEvolved,0.593,390,53.2,15.4,9.6,what its recipe uses
+Base.VFXMeatloafPreparation,1.64,865,0.0,68.1,58.5,what its recipe uses
+Base.VFXMeatloafEvolved,1.64,865,0.0,68.1,58.5,what its recipe uses
+Base.VFXPlateMeatloaf,1.085,216,0.0,17.0,14.6,what its recipe uses
+Base.VFXBakedPotatoPreparation,1.7,308,70.0,0.36,8.2,what its recipe uses
+Base.VFXBakedPotatoEvolved,1.7,308,70.0,0.36,8.2,what its recipe uses
+Base.VFXBakedPotato,0.2,154,35.0,0.18,4.1,what its recipe uses
+Base.VFXScallopedPotatoBakePreparation,2.8,2470,189,181,34.7,what its recipe uses
+Base.VFXScallopedPotatoBakeEvolved,2.8,2470,189,181,34.7,what its recipe uses
+Base.VFXPlateScallopedPotatoBake,1.38,618,47.3,45.3,8.68,what its recipe uses
+Base.VFXQuichePreparation,1.36,453,2.28,30.1,39.8,what its recipe uses
+Base.VFXQuicheEvolved,1.36,453,2.28,30.1,39.8,what its recipe uses
+Base.VFXPlateQuiche,1.09,113,0.57,7.53,9.95,what its recipe uses
+Base.VFXNachosPreparation,1.47,802,115,35.2,12.1,what its recipe uses
+Base.VFXNachosEvolved,1.47,802,115,35.2,12.1,what its recipe uses
+Base.VFXPlateNachos,1.042,201,28.8,8.79,3.02,what its recipe uses
+Base.VFXQuesadillaEvolved,0.05,148,24.6,3.79,4.0,what its recipe uses
+Base.VFXEnchiladaPreparation,1.35,148,24.6,3.79,4.0,what its recipe uses
+Base.VFXEnchiladaEvolved,1.35,148,24.6,3.79,4.0,what its recipe uses
+Base.VFXPlateEnchilada,1.012,37.1,6.16,0.95,1.0,what its recipe uses
+Base.VFXCheesecakePreparation,1.65,2159,316,89.5,32.3,what its recipe uses
+Base.VFXCheesecakeEvolved,1.65,2159,316,89.5,32.3,what its recipe uses
+Base.VFXCheesecakeSlice,0.129,432,63.3,17.9,6.45,what its recipe uses
+Base.VFXMilkshakePreparation,0.45,217,20.3,11.6,8.04,what its recipe uses
+Base.VFXMilkshakeEvolved,0.45,217,20.3,11.6,8.04,what its recipe uses
+Base.VFXSushiPreparation,0.22,304,64.6,0.7,9.39,what its recipe uses
+Base.VFXSushiEvolved,0.22,304,64.6,0.7,9.39,what its recipe uses
+Base.VFXFriedRicePreparation,1.98,627,121,6.02,17.4,what its recipe uses
+Base.VFXFriedRicePreparationForged,1.98,627,121,6.02,17.4,what its recipe uses
+Base.VFXFriedRiceEvolved,1.98,627,121,6.02,17.4,what its recipe uses
+Base.VFXFriedRiceEvolvedForged,1.98,627,121,6.02,17.4,what its recipe uses
+Base.VFXBowlFriedRice,0.62,157,30.3,1.5,4.35,what its recipe uses
+Base.VFXBoneBrothPot,2.5,,,,,weight only
+Base.VFXBoneBrothPotForged,2.5,,,,,weight only
+Base.VFXStockPot,1.9,,,,,weight only
+Base.VFXStockPotForged,1.9,,,,,weight only
+VFX.EvolvedPotFishStock,1.9,,,,,weight only
+VFX.EvolvedPotForgedFishStock,1.9,,,,,weight only
+Base.VFXSourdoughHotdog,0.141,417,49.8,18.6,11.6,what its recipe uses
+Base.VFXSausagedog,0.15,428,26.0,26.8,20.3,what its recipe uses
+Base.VFXSourdoughSausagedog,0.191,560,48.6,30.5,21.9,what its recipe uses
+Base.VFXSourdoughBurger,0.091,272,47.7,5.68,6.51,what its recipe uses
+Base.VFXSourdoughSandwich,0.228,607,127,1.63,17.2,what its recipe uses
+Base.VFXRyeBreadSandwich,0.152,388,83.8,1.69,12.1,what its recipe uses
+Base.VFXRyeSourdoughSandwich,0.229,590,126,2.23,17.8,what its recipe uses
+Base.VFXPumpernickelSandwich,0.185,468,105,1.72,12.1,what its recipe uses
+Base.VFXBarleyBreadSandwich,0.15,383,82.8,1.78,11.7,what its recipe uses
+Base.VFXBarleySourdoughSandwich,0.226,586,125,2.32,17.4,what its recipe uses
+Base.VFXBeerBreadSandwich,0.198,545,114,1.09,11.9,what its recipe uses
+Base.VFXMilkBreadSandwich,0.284,891,127,32.5,22.5,what its recipe uses
+Base.VFXBriocheSandwich,0.31,1001,127,42.6,27.0,what its recipe uses
+Base.VFXFocacciaBreadSandwich,0.191,625,84.8,26.1,11.5,what its recipe uses
+Base.VFXHomemadeJam,0.8,1359,352,0.61,0.94,what its recipe uses
+Base.VFXHomemadeSauceTomato,0.6,48.0,10.4,0.75,2.37,what its recipe uses
+Base.VFXHomemadeSauceOil,0.45,1326,0.0,150,0.0,what its recipe uses
+Base.VFXHomemadeSauceCream,0.8,1700,14.2,180,14.2,what its recipe uses
+Base.VFXHomemadeSauceStock,0.61,17.0,1.61,0.4,1.73,what its recipe uses
+Base.VFXHomemadeSauceVinegar,0.5,36.0,0.08,0.0,0.0,what its recipe uses
+VFX.EvolvedPotChowderCream,1.96,1316,139,67.0,38.6,what its recipe uses
+VFX.EvolvedPotForgedChowderCream,1.96,1316,139,67.0,38.6,what its recipe uses
+VFX.EvolvedPotChowderTomato,2.91,76.9,15.6,0.96,4.21,what its recipe uses
+VFX.EvolvedPotForgedChowderTomato,2.91,76.9,15.6,0.96,4.21,what its recipe uses
+VFX.EvolvedPotChowderClear,2.5,8.5,0.81,0.2,0.87,what its recipe uses
+VFX.EvolvedPotForgedChowderClear,2.5,8.5,0.81,0.2,0.87,what its recipe uses
+VFX.EvolvedBowlChowderCream,0.739,329,34.7,16.7,9.64,what its recipe uses
+VFX.EvolvedBowlChowderTomato,0.98,19.2,3.9,0.24,1.05,what its recipe uses
+VFX.EvolvedBowlChowderClear,0.88,2.12,0.2,0.05,0.22,what its recipe uses
+VFX.EvolvedSaucepanGrits,1.58,1036,221,4.9,21.4,what its recipe uses
+VFX.EvolvedSaucepanCopperGrits,1.58,1036,221,4.9,21.4,what its recipe uses
+VFX.TomatoPulpPot,1.8,137,29.6,1.52,6.69,what its recipe uses
+VFX.TomatoPulpPotForged,1.8,137,29.6,1.52,6.69,what its recipe uses
+VFX.TomatoPastePot,1.18,137,29.6,1.52,6.69,what its recipe uses
+VFX.TomatoPastePotForged,1.18,137,29.6,1.52,6.69,what its recipe uses
+VFX.FoodStorageContainerStirFry,0.3,,,,,weight only
+VFX.FoodStorageContainerRoastVegetables,0.3,,,,,weight only
+VFX.FoodStorageContainerChili,0.3,,,,,weight only
+VFX.FoodStorageContainerCurry,0.3,,,,,weight only
+VFX.FoodStorageContainerCasserole,0.3,,,,,weight only
+VFX.MetalFoodStorageContainerStirFry,0.3,,,,,weight only
+VFX.MetalFoodStorageContainerRoastVegetables,0.3,,,,,weight only
+VFX.MetalFoodStorageContainerChili,0.3,,,,,weight only
+VFX.MetalFoodStorageContainerCurry,0.3,,,,,weight only
+VFX.MetalFoodStorageContainerCasserole,0.3,,,,,weight only
+VFX.FoodStorageContainerMeatloaf,0.64,865,0.0,68.1,58.5,what its recipe uses
+VFX.FoodStorageContainerScallopedPotatoBake,1.8,2470,189,181,34.7,what its recipe uses
+VFX.MetalFoodStorageContainerMeatloaf,0.64,865,0.0,68.1,58.5,what its recipe uses
+VFX.MetalFoodStorageContainerScallopedPotatoBake,1.8,2470,189,181,34.7,what its recipe uses
+VFX.FoodStorageContainerFriedRice,0.78,627,121,6.02,17.4,what its recipe uses
+VFX.MetalFoodStorageContainerFriedRice,0.78,627,121,6.02,17.4,what its recipe uses
+VFX.EvolvedFoodStorageContainerChowderCream,1.26,1316,139,67.0,38.6,what its recipe uses
+VFX.EvolvedFoodStorageContainerChowderTomato,2.21,76.9,15.6,0.96,4.21,what its recipe uses
+VFX.EvolvedFoodStorageContainerChowderClear,1.8,8.5,0.81,0.2,0.87,what its recipe uses
+VFX.EvolvedMetalFoodStorageContainerChowderCream,1.26,1316,139,67.0,38.6,what its recipe uses
+VFX.EvolvedMetalFoodStorageContainerChowderTomato,2.21,76.9,15.6,0.96,4.21,what its recipe uses
+VFX.EvolvedMetalFoodStorageContainerChowderClear,1.8,8.5,0.81,0.2,0.87,what its recipe uses
+VFX.TrayShepherdsPie,2.64,1380,108,70.1,79.7,what its recipe uses
+VFX.TrayTunaCasserole,2.42,2115,171,88.2,154,what its recipe uses
+VFX.TrayBakedZiti,2.38,1932,148,95.1,113,what its recipe uses
+VFX.TrayStuffedBellPepper,2.45,1436,56.0,97.2,82.4,what its recipe uses
+VFX.StuffedBellPepper,0.58,718,28.0,48.6,41.2,what its recipe uses
+VFX.PlateStuffedBellPepper,1.58,718,28.0,48.6,41.2,what its recipe uses
+VFX.PanChickenPotPie,3.33,4102,475,163,176,what its recipe uses
+VFX.TrayMoussaka,4.01,2109,187,107,105,what its recipe uses
+VFX.TrayChickenDivan,2.62,2351,66.4,171,143,what its recipe uses
+VFX.TraySalisburySteak,2.57,3172,220,210,103,what its recipe uses
+VFX.TraySausageAppleFry,2.38,2181,121,149,94.9,what its recipe uses
+VFX.PlateShepherdsPie,1.33,345,27.0,17.5,19.9,what its recipe uses
+VFX.PlateTunaCasserole,1.281,529,42.6,22.0,38.5,what its recipe uses
+VFX.PlateBakedZiti,1.269,483,37.1,23.8,28.1,what its recipe uses
+VFX.PlateMoussaka,1.68,527,46.8,26.6,26.3,what its recipe uses
+VFX.PlateChickenDivan,1.33,588,16.6,42.8,35.8,what its recipe uses
+VFX.PlateSalisburySteak,1.32,793,55.0,52.6,25.7,what its recipe uses
+VFX.PlateSausageAppleFry,1.269,545,30.4,37.3,23.7,what its recipe uses
+VFX.PlateChickenPotPie,1.51,1026,119,40.8,44.0,what its recipe uses
+VFX.PlateFishAndChips,1.4,804,92.2,34.8,32.8,what its recipe uses
+VFX.PlateBangersAndMash,1.55,753,42.5,49.8,35.0,what its recipe uses
+VFX.PlateFullEnglishBreakfast,1.83,1649,41.8,134,73.1,what its recipe uses
+VFX.PlateHalfEnglishBreakfast,1.78,1459,41.2,117,65.8,what its recipe uses
+VFX.PlateBeansOnToast,1.285,532,105,5.96,19.3,what its recipe uses
+VFX.ScotchEgg,0.162,396,49.0,12.5,19.5,what its recipe uses
+VFX.PotButterChicken,2.6,2120,51.2,148,149,what its recipe uses
+VFX.PotThaiGreenCurry,1.93,1234,49.4,75.2,100,what its recipe uses
+VFX.PotMassamanCurry,2.38,2713,123,206,120,what its recipe uses
+VFX.PotChanaMasala,2.1,648,108,12.6,33.9,what its recipe uses
+VFX.PotSweetPotatoChickpeaCurry,3.4,1434,172,73.4,49.4,what its recipe uses
+VFX.PotTofuCurry,2.55,1279,41.2,103,74.3,what its recipe uses
+VFX.BowlButterChicken,0.9,530,12.8,36.9,37.2,what its recipe uses
+VFX.BowlThaiGreenCurry,0.734,309,12.3,18.8,25.1,what its recipe uses
+VFX.BowlMassamanCurry,0.85,678,30.7,51.5,30.0,what its recipe uses
+VFX.BowlChanaMasala,0.775,162,27.1,3.16,8.47,what its recipe uses
+VFX.BowlSweetPotatoChickpeaCurry,1.1,358,43.0,18.3,12.3,what its recipe uses
+VFX.BowlTofuCurry,0.89,320,10.3,25.8,18.6,what its recipe uses
+VFX.SmallTinCanEmpty,0.03,,,,,weight only
+VFX.CreamSodaCan,0.015,,,,,weight only
+VFX.LemonSodaCan,0.015,,,,,weight only
+VFX.LemonLimeSodaCan,0.015,,,,,weight only
+VFX.OrangeSodaCan,0.015,,,,,weight only
+VFX.VanillaColaCan,0.015,,,,,weight only
+VFX.CherryColaCan,0.015,,,,,weight only
+VFX.RootBeerCan,0.015,,,,,weight only
+VFX.CanAmericanLightLager,0.015,,,,,weight only
+VFX.CanAmericanLager,0.015,,,,,weight only
+VFX.CanPilsner,0.015,,,,,weight only
+VFX.CanViennaLager,0.015,,,,,weight only
+VFX.CanPaleAle,0.015,,,,,weight only
+VFX.CanAmberAle,0.015,,,,,weight only
+VFX.CanPorter,0.015,,,,,weight only
+VFX.CanStout,0.015,,,,,weight only
+VFX.CanAmericanWheatBeer,0.015,,,,,weight only
+VFX.BottleAmericanLightLager,0.2,,,,,weight only
+VFX.BottleAmericanLager,0.2,,,,,weight only
+VFX.BottlePilsner,0.2,,,,,weight only
+VFX.BottleViennaLager,0.2,,,,,weight only
+VFX.BottlePaleAle,0.2,,,,,weight only
+VFX.BottleAmberAle,0.2,,,,,weight only
+VFX.BottlePorter,0.2,,,,,weight only
+VFX.BottleStout,0.2,,,,,weight only
+VFX.BottleAmericanWheatBeer,0.2,,,,,weight only
+VFX.BottleHomemadeBeer,0.2,,,,,weight only
+VFX.BottleBeerEmpty,0.2,,,,,weight only
+VFX.BottleHomemadeWine,0.55,,,,,weight only
+VFX.BottleWineEmpty,0.55,,,,,weight only
+VFX.WineChardonnay,0.55,,,,,weight only
+VFX.WineCabernetSauvignon,0.55,,,,,weight only
+VFX.WineMerlot,0.55,,,,,weight only
+VFX.WinePinotNoir,0.55,,,,,weight only
+VFX.WineSauvignonBlanc,0.55,,,,,weight only
+VFX.WinePinotGris,0.55,,,,,weight only
+VFX.WineRiesling,0.55,,,,,weight only
+VFX.SoyMilk,0.03,,,,,weight only
+VFX.WineBoxChardonnay,0.03,,,,,weight only
+VFX.WineBoxCabernetSauvignon,0.03,,,,,weight only
+VFX.WineBoxMerlot,0.03,,,,,weight only
+VFX.WineBoxPinotNoir,0.03,,,,,weight only
+VFX.WineBoxSauvignonBlanc,0.03,,,,,weight only
+VFX.WineBoxPinotGris,0.03,,,,,weight only
+VFX.WineBoxRiesling,0.03,,,,,weight only
+VFX.CreamSodaBottle,0.065,,,,,weight only
+VFX.LemonSodaBottle,0.065,,,,,weight only
+VFX.LemonLimeSodaBottle,0.065,,,,,weight only
+VFX.OrangeSodaBottle,0.065,,,,,weight only
+VFX.VanillaColaBottle,0.065,,,,,weight only
+VFX.CherryColaBottle,0.065,,,,,weight only
+VFX.RootBeerBottle,0.065,,,,,weight only
+VFX.SportsBerryBlast,0.05,,,,,weight only
+VFX.SportsFruitPunch,0.05,,,,,weight only
+VFX.SportsGrape,0.05,,,,,weight only
+VFX.SportsLemonLime,0.05,,,,,weight only
+VFX.SportsOrange,0.05,,,,,weight only
+VFX.SportsMelon,0.05,,,,,weight only
+VFX.SportsWhiteCherry,0.05,,,,,weight only
+VFX.GrapefruitJuice,0.05,,,,,weight only
+VFX.PineappleJuice,0.05,,,,,weight only
+VFX.TropicalJuice,0.05,,,,,weight only
+VFX.PruneJuice,0.05,,,,,weight only
+VFX.IcedTeaSweet,0.04,,,,,weight only
+VFX.IcedTeaLemon,0.04,,,,,weight only
+VFX.IcedTeaGreen,0.04,,,,,weight only
+VFX.IcedTeaPeach,0.04,,,,,weight only
+VFX.IcedTeaRaspberry,0.04,,,,,weight only
+VFX.JuiceBoxGrapefruit,0.01,,,,,weight only
+VFX.JuiceBoxPineapple,0.01,,,,,weight only
+VFX.JuiceBoxTropical,0.01,,,,,weight only
+VFX.JuiceBoxCranberry,0.01,,,,,weight only
+VFX.ChocolateMilk,0.01,,,,,weight only
+VFX.StrawberryMilk,0.01,,,,,weight only
+VFX.BananaMilk,0.01,,,,,weight only
+VFX.PackAmericanLightLager,3.1,,,,,weight only
+VFX.PackAmericanLager,3.1,,,,,weight only
+VFX.PackPilsner,3.1,,,,,weight only
+VFX.PackViennaLager,3.1,,,,,weight only
+VFX.PackPaleAle,3.1,,,,,weight only
+VFX.PackAmberAle,3.1,,,,,weight only
+VFX.PackPorter,3.1,,,,,weight only
+VFX.PackStout,3.1,,,,,weight only
+VFX.PackAmericanWheatBeer,3.1,,,,,weight only
+VFX.PackCanAmericanLightLager,1.9,,,,,weight only
+VFX.PackCanAmericanLager,1.9,,,,,weight only
+VFX.PackCanPilsner,1.9,,,,,weight only
+VFX.PackCanViennaLager,1.9,,,,,weight only
+VFX.PackCanPaleAle,1.9,,,,,weight only
+VFX.PackCanAmberAle,1.9,,,,,weight only
+VFX.PackCanPorter,1.9,,,,,weight only
+VFX.PackCanStout,1.9,,,,,weight only
+VFX.PackCanAmericanWheatBeer,1.9,,,,,weight only
+VFX.DrinkMixLemonade,0.1,342,88.1,0.91,0.0,"USDA: Beverages, lemonade-flavor drink, powder"
+VFX.DrinkMixPinkLemonade,0.1,342,88.1,0.91,0.0,"USDA: Beverages, lemonade-flavor drink, powder"
+VFX.DrinkMixCherry,0.1,342,88.1,0.91,0.0,"USDA: Beverages, lemonade-flavor drink, powder"
+VFX.DrinkMixFruitPunch,0.1,342,88.1,0.91,0.0,"USDA: Beverages, lemonade-flavor drink, powder"
+VFX.DrinkMixGrape,0.1,342,88.1,0.91,0.0,"USDA: Beverages, lemonade-flavor drink, powder"
+VFX.DrinkMixSweetTea,0.1,361,88.7,0.66,0.11,"USDA: Beverages, tea, instant, lemon, sweetened, powder"
+VFX.VanillaProteinPowder,0.4,1056,18.8,4.68,234,"USDA: Beverages, Protein powder whey based"
+VFX.ChocolateProteinPowder,0.4,1056,18.8,4.68,234,"USDA: Beverages, Protein powder whey based"
+VFX.StrawberryProteinPowder,0.4,1056,18.8,4.68,234,"USDA: Beverages, Protein powder whey based"
+VFX.BananaProteinPowder,0.4,1056,18.8,4.68,234,"USDA: Beverages, Protein powder whey based"
+VFX.BlackTeaBox,0.04,,,,,weight only
+VFX.GreenTeaBox,0.04,,,,,weight only
+VFX.BreakfastTeaBox,0.04,,,,,weight only
+VFX.EarlGrayTeaBox,0.04,,,,,weight only
+VFX.ChamomileTeaBox,0.04,,,,,weight only
+VFX.PeppermintTeaBox,0.04,,,,,weight only
+VFX.GingerTeaBox,0.04,,,,,weight only
+VFX.LemonTeaBox,0.04,,,,,weight only
+VFX.GreenTeaBag,0.002,,,,,weight only
+VFX.GreenTeaBag_2,0.002,,,,,weight only
+VFX.BreakfastTeaBag,0.002,,,,,weight only
+VFX.BreakfastTeaBag_2,0.002,,,,,weight only
+VFX.EarlGrayTeaBag,0.002,,,,,weight only
+VFX.EarlGrayTeaBag_2,0.002,,,,,weight only
+VFX.ChamomileTeaBag,0.002,,,,,weight only
+VFX.ChamomileTeaBag_2,0.002,,,,,weight only
+VFX.PeppermintTeaBag,0.002,,,,,weight only
+VFX.PeppermintTeaBag_2,0.002,,,,,weight only
+VFX.GingerTeaBag,0.002,,,,,weight only
+VFX.GingerTeaBag_2,0.002,,,,,weight only
+VFX.LemonTeaBag,0.002,,,,,weight only
+VFX.LemonTeaBag_2,0.002,,,,,weight only
+VFX.CoffeeCreamerOriginal_2,0.43,544,45.5,39.9,4.0,"USDA: Cream substitute, liquid, with hydrogenated vegetable oil and soy protein"
+VFX.CoffeeCreamerFrenchVanilla_2,0.43,1004,140,54.0,2.76,"USDA: Cream substitute, flavored, liquid"
+VFX.CoffeeCreamerHazelnut_2,0.43,1004,140,54.0,2.76,"USDA: Cream substitute, flavored, liquid"
+VFX.CoffeeCreamerIrishCream_2,0.43,1004,140,54.0,2.76,"USDA: Cream substitute, flavored, liquid"
+VFX.CoffeeCreamerAlmond_2,0.43,1004,140,54.0,2.76,"USDA: Cream substitute, flavored, liquid"
+VFX.CoffeeCreamerOriginal,0.05,,,,,weight only
+VFX.CoffeeCreamerFrenchVanilla,0.05,,,,,weight only
+VFX.CoffeeCreamerHazelnut,0.05,,,,,weight only
+VFX.CoffeeCreamerIrishCream,0.05,,,,,weight only
+VFX.CoffeeCreamerAlmond,0.05,,,,,weight only
+VFX.ShelfStableMilk,0.03,,,,,weight only
+VFX.ZebraCake,0.075,338,48.0,15.8,2.25,what its recipe uses
+VFX.PackagedPeas,0.6,462,81.6,2.4,31.3,"USDA: Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)"
+VFX.VinegarPreparationPot,1.6,,,,,weight only
+VFX.VinegarPreparationPotForged,1.6,,,,,weight only
+VFX.HomemadeMarinara,0.99,898,52.1,76.8,9.77,what its recipe uses
+VFX.HomemadeMarinara_Open,0.89,898,52.1,76.8,9.77,what its recipe uses
+VFX.HomemadeSpicyMarinara,1.01,912,55.3,77.0,10.3,what its recipe uses
+VFX.HomemadeSpicyMarinara_Open,0.91,912,55.3,77.0,10.3,what its recipe uses
+VFX.HomemadeMeatSauce,1.05,1230,52.1,103,32.3,what its recipe uses
+VFX.HomemadeMeatSauce_Open,0.95,1230,52.1,103,32.3,what its recipe uses
+VFX.HomemadeBasilPestoSauce,0.6,1259,16.8,123,30.3,what its recipe uses
+VFX.HomemadeBasilPestoSauce_Open,0.5,1259,16.8,123,30.3,what its recipe uses
+VFX.HomemadeAlfredoSauce,0.548,1018,11.1,99.1,24.1,what its recipe uses
+VFX.HomemadeAlfredoSauce_Open,0.448,1018,11.1,99.1,24.1,what its recipe uses
+VFX.HomemadeBechamelSauce,0.72,1091,137,48.9,24.1,what its recipe uses
+VFX.HomemadeBechamelSauce_Open,0.62,1091,137,48.9,24.1,what its recipe uses
+VFX.HomemadeCranberrySauce,0.79,742,192,0.44,1.56,what its recipe uses
+VFX.HomemadeJelliedCranberrySauce,0.79,742,192,0.44,1.56,what its recipe uses
+VFX.HomemadeCranberrySauce_Open,0.69,742,192,0.44,1.56,what its recipe uses
+VFX.HomemadeJelliedCranberrySauce_Open,0.69,742,192,0.44,1.56,what its recipe uses
+VFX.SliceCranberrySauce,0.081,124,32.0,0.07,0.26,what its recipe uses
+VFX.HomemadeVinegar,0.9,108,0.24,0.0,0.0,"USDA: Vinegar, distilled"
+VFX.VinegarStarter,0.9,,,,,weight only
+VFX.VinegarStarterFermenting,0.9,,,,,weight only
+VFX.HomemadeVinegarFermentingVinegar,0.9,,,,,weight only
+VFX.HomemadeVinegarFermentingAlcohol,0.9,,,,,weight only
+VFX.HomemadeVinegarFermentingFruit,0.9,,,,,weight only
+VFX.HomemadeVinegarFermentingYeast,0.9,,,,,weight only
+VFX.YeastStarter,1.2,,,,,weight only
+VFX.YeastStarterFermenting,1.2,,,,,weight only
+VFX.YeastStarterUnfed,1.2,,,,,weight only
+VFX.DeadYeastStarter,1.2,,,,,weight only
+VFX.MashPot,2.7,708,147,4.6,25.0,what its recipe uses
+VFX.MashPotForged,2.7,708,147,4.6,25.0,what its recipe uses
+VFX.WortPot,2.5,525,129,0.0,6.0,estimate: 1.5 L of unfermented beer: three quarters of the barley dissolved
+VFX.WortPotForged,2.5,525,129,0.0,6.0,estimate: 1.5 L of unfermented beer: three quarters of the barley dissolved
+VFX.HomemadeBeerPreparation,1.3,,,,,weight only
+VFX.HomemadeBeerPreparationFermenting,1.3,,,,,weight only
+VFX.HomemadeWinePreparationFermenting,1.3,,,,,weight only
+VFX.BottleHomemadeBeerUnsealed,0.5,,,,,weight only
+VFX.BottleHomemadeBeerFermenting,0.5,,,,,weight only
+VFX.HomemadeWinePreparation,0.3,,,,,weight only
+VFX.PotNettleRennet,2.75,105,18.7,0.28,6.78,what its recipe uses
+VFX.PotForgedNettleRennet,2.75,105,18.7,0.28,6.78,what its recipe uses
+VFX.FrenchVanillaCakeMix,0.52,2115,400,49.0,20.0,what its recipe uses
+VFX.CarrotCakeMix,0.52,2075,396,49.0,25.5,what its recipe uses
+VFX.ChocolateCakeMix,0.52,1955,401,40.7,23.0,what its recipe uses
+VFX.RedVelvetCakeMix,0.52,1955,401,40.7,23.0,what its recipe uses
+VFX.StrawberryCakeMix,0.52,2115,404,47.5,19.5,what its recipe uses
+VFX.CaramelCakeMix,0.52,2115,404,47.5,19.5,what its recipe uses
+VFX.OrangePoppyseedCakeMix,0.52,2115,404,47.5,19.5,what its recipe uses
+VFX.ConfettiCakeMix,0.52,2115,404,47.5,19.5,what its recipe uses
+VFX.SpiceCakeMix,0.52,2185,373,69.0,22.0,what its recipe uses
+VFX.YellowCakeMix,0.52,2115,400,49.0,20.0,what its recipe uses
+VFX.FrenchVanillaCakeBatter,1.73,2988,433,111,64.8,what its recipe uses
+VFX.CarrotCakeBatter,2.33,3233,493,113,70.3,what its recipe uses
+VFX.ChocolateCakeBatter,1.8,3154,475,122,79.6,what its recipe uses
+VFX.RedVelvetCakeBatter,1.83,3240,497,127,87.0,what its recipe uses
+VFX.StrawberryCakeBatter,2.05,3084,456,112,66.8,what its recipe uses
+VFX.CaramelCakeBatter,1.88,3563,581,111,65.0,what its recipe uses
+VFX.OrangePoppyseedCakeBatter,2.12,3315,473,128,74.5,what its recipe uses
+VFX.ConfettiCakeBatter,1.76,3108,453,115,64.9,what its recipe uses
+VFX.SpiceCakeBatter,1.9,3596,592,111,65.5,what its recipe uses
+VFX.YellowCakeBatter,1.73,2988,433,111,64.8,what its recipe uses
+VFX.AppleCinnamonMuffinMix,0.37,1452,259,38.5,21.0,what its recipe uses
+VFX.BlueberryMuffinMix,0.37,1026,213,11.4,12.2,what its recipe uses
+VFX.ChocolateChipMuffinMix,0.37,1452,259,38.5,21.0,what its recipe uses
+VFX.DoubleChocolateMuffinMix,0.37,1452,259,38.5,21.0,what its recipe uses
+VFX.CornMuffinMix,0.37,1452,259,38.5,21.0,what its recipe uses
+VFX.LemonPoppyMuffinMix,0.37,1452,259,38.5,21.0,what its recipe uses
+VFX.BranMuffinMix,0.37,1386,255,42.0,24.8,what its recipe uses
+VFX.AppleCinnamonMuffinBatter,1.98,2537,390,90.4,52.3,what its recipe uses
+VFX.BlueberryMuffinBatter,1.87,2491,374,90.6,53.0,what its recipe uses
+VFX.ChocolateChipMuffinBatter,1.59,2504,318,120,55.0,what its recipe uses
+VFX.DoubleChocolateMuffinBatter,1.66,2677,362,130,69.8,what its recipe uses
+VFX.CornMuffinBatter,1.68,2719,404,102,60.1,what its recipe uses
+VFX.LemonPoppyMuffinBatter,1.62,2146,265,98.1,55.0,what its recipe uses
+VFX.BranMuffinBatter,1.49,1851,281,68.8,54.4,what its recipe uses
+VFX.BrownieMix,0.62,2604,460,89.4,24.0,what its recipe uses
+VFX.BrownieBatter,1.67,4312,741,142,92.2,what its recipe uses
+VFX.ChocolateChipCookieMix,0.32,1491,198,75.6,13.8,what its recipe uses
+VFX.OatmealCookieMix,0.32,1386,202,57.6,19.5,what its recipe uses
+VFX.ChocolateCookieMix,0.32,1320,222,42.0,15.0,what its recipe uses
+VFX.SugarCookieMix,0.32,1320,222,42.0,15.0,what its recipe uses
+VFX.ShortbreadCookieMix,0.32,1320,222,42.0,15.0,what its recipe uses
+VFX.PeanutButterCookieMix,0.32,1320,222,42.0,15.0,what its recipe uses
+VFX.GingerbreadCookieMix,0.32,1320,222,42.0,15.0,what its recipe uses
+VFX.SnickerdoodleCookieMix,0.32,1320,222,42.0,15.0,what its recipe uses
+VFX.BananaBreadMix,0.42,1660,304,40.0,20.0,what its recipe uses
+VFX.PumpkinBreadMix,0.42,1660,304,40.0,20.0,what its recipe uses
+VFX.ChocolateSwirlBreadMix,0.42,1660,304,40.0,20.0,what its recipe uses
+VFX.CinnamonSwirlBreadMix,0.42,1660,304,40.0,20.0,what its recipe uses
+VFX.CranberryBreadMix,0.42,1660,304,40.0,20.0,what its recipe uses
+VFX.CheddarBiscuitMix,0.25,984,146,35.4,18.4,what its recipe uses
+VFX.HomestyleBiscuitMix,0.25,984,146,35.4,18.4,what its recipe uses
+VFX.VanillaPuddingMix,0.11,377,92.9,0.6,0.0,what its recipe uses
+VFX.CustardPuddingMix,0.11,377,92.9,0.6,0.0,what its recipe uses
+VFX.BananaCreamPuddingMix,0.11,367,92.7,0.6,0.0,what its recipe uses
+VFX.ButterscotchPuddingMix,0.11,377,92.9,0.6,0.0,what its recipe uses
+VFX.PistachioPuddingMix,0.11,385,89.0,3.0,1.0,what its recipe uses
+VFX.ChocolateMousseMix,0.11,378,87.9,1.9,2.3,what its recipe uses
+Base.VFXChiliSaucepanEvolved,0.7,,,,,weight only
+Base.VFXChiliSaucepanCopperEvolved,0.7,,,,,weight only
+Base.VFXCurrySaucepanEvolved,0.7,,,,,weight only
+Base.VFXCurrySaucepanCopperEvolved,0.7,,,,,weight only
+Base.Yoghurt,0.3,255,41.4,3.75,14.8,"USDA: Yogurt, vanilla, low fat."
+Base.Cheese,,806,6.74,66.6,45.7,own value: Our own values again
+Base.Hotdog,,290,22.0,18.0,11.0,own value: Our own values again
+Base.Flour2,,7280,1526,19.6,207,own value: Our own values again
+Base.Cornflour2,,7220,1537,77.2,139,own value: Our own values again
+Base.Cornmeal2,,3283,697,32.6,73.6,own value: Our own values again
+Base.Ramen,,374,51.2,15.0,8.64,own value: Our own values again
+Base.Soybeans,,446,30.2,19.9,36.5,own value: Our own values again
+Base.Tofu,,304,7.48,19.1,32.3,own value: Our own values again
+Base.TofuFried,,810,26.6,60.6,56.4,own value: Our own values again

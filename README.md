@@ -6,6 +6,7 @@ Food that weighs and feeds what it should, and a body that notices how you eat. 
 |---|---|
 | `RealWeightsNutrition` | **Real Weights and Nutrition**: realistic food and drinks. Works on its own. |
 | `RealNutrition` | **Real Nutrition: Fullness and Diet**: the diet system. Needs the first one. |
+| `RealWeightsNutrition_VFE` | **Vanilla Foods Expanded add-on**: only for players who use that mod. Needs it and the first one. |
 | `mod-source`, `nutrition-system-source` | The tables and scripts that the two mods are built from. |
 
 ## What it does
@@ -18,7 +19,7 @@ Food that weighs and feeds what it should, and a body that notices how you eat. 
 
 ## Install for testing
 
-Copy `RealWeightsNutrition` and `RealNutrition` into `Zomboid\mods` in your user folder, then switch both on in the game's mod list.
+Copy `RealWeightsNutrition` and `RealNutrition` into `Zomboid\mods` in your user folder, then switch both on in the game's mod list. If you use Vanilla Foods Expanded, do the same with `RealWeightsNutrition_VFE`. Without that mod, leave the add-on out: the other two don't need it.
 
 Made for single player on 42.23. The automatic tests pass, but the latest versions have had little testing in actual play, so back up your save first. Multiplayer has not been tested. Do not use it with Real Calories or other mods that replace hunger, thirst or nutrition.
 
@@ -26,6 +27,7 @@ Made for single player on 42.23. The automatic tests pass, but the latest versio
 
 - **Isolated Isle** and **Lost Province**, with permission from their author, Oppolla.
 - **Alcohol+**, with or without its two 1993 Lore Accurate add-ons, with permission from its author, tropiks. See [what changes](alcohol-plus-changes.md).
+- **[Vanilla Foods Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3577903007)** by JiizzJacuzzii, Aatheom and Tenhats, with their permission, through the separate add-on, which requires their mod. See [what changes](vanilla-foods-expanded-changes.md).
 
 None of their files are included: you still need their mods. Please report weight or nutrition problems here, not to them.
 
@@ -37,6 +39,8 @@ Needs Python 3, the game, and subscriptions to Isolated Isle and Alcohol+. Paths
 python mod-source/make_mod.py
 python nutrition-system-source/make_system.py
 ```
+
+The Vanilla Foods Expanded add-on is not built by these scripts: edit its Lua tables directly.
 
 ## License
 
