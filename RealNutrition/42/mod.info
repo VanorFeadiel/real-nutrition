@@ -1,6 +1,9 @@
 name=Real Nutrition: Fullness and Diet
 id=RealNutrition
 description=Measures how full your stomach is, the calories you really burn, and the quality of your diet, and shows them in a small movable panel (F7). The Food Eaten moodle shows a full stomach; an empty one makes you bored, then sad. The Hungry moodle shows your nutrition, and hunger no longer kills. Thirst is the water your body is short of: you lose it at rest and by sweating, and drinks and food replace it. Below 60 nutrition, or when thirsty, you tire faster, lose more endurance and regain less. Nutrition and protein decide how fast Strength and Fitness grow. Above 70 you heal faster. Body weight follows the calories you eat minus the calories you really burn. Focus drops when you are panicked, tired, in pain, sad or stressed: you read more slowly, can't study below 30, and earn less XP, above all at high skill levels. Vitamin C is a reserve that lasts weeks: without fruit, vegetables or potatoes it runs out, faster if you smoke, and scurvy sets in: wounds stop healing, joints hurt, and in the end it kills. The strength of all this can be set in the sandbox options, and nutrition, thirst and focus can each be switched off.
-modversion=0.36.1
+modversion=0.39.1
 versionMin=42.0
 require=\RealWeightsNutrition
+poster=poster.png
+poster=panels.png
+icon=icon.png

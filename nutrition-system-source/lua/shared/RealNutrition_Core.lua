@@ -44,6 +44,7 @@ RN.T = {
 	fullLevels = { 0.10, 0.40, 1, 1.25 },
 	drinkShare = 0.25, drinkMost = 0.20,   -- water counts this much of its weight, and never fills more than this share of the stomach
 	boredBelow = 0.25, boredPerHour = 12.5, boredMax = 30,   -- boredom can't stay below a value that climbs to 25 (first level) in 2 hours
+	boredomRests = 0.5,    -- hours after a fight before an empty stomach bores you again; during the fight it doesn't either
 	sadBelow = 0.10, sadPerHour = 5, sadMax = 24,            -- sadness reaches 20 (first level) in 4 hours; the second level starts at 45
 	-- Water, in litres.
 	restWater = 0.06,      -- lost per hour, always
@@ -142,7 +143,7 @@ end
 
 -- The moodles we give another meaning have their own texts, only while that part is on. The game's text waits in the same table,
 -- which outlives a reload of the Lua code.
-local MOODLE_TEXTS = { nutritionOn = {}, thirstOn = { "Moodles_Drunk_lvl2", "Moodles_Drunk_desc_lvl2" } };
+local MOODLE_TEXTS = { nutritionOn = {}, thirstOn = {} };
 for level = 1, 4 do
 	for _, name in ipairs({ "Hungry_lvl", "Hungry_desc_lvl", "FoodEaten_lvl", "FoodEaten_desc_lvl" }) do table.insert(MOODLE_TEXTS.nutritionOn, "Moodles_" .. name .. level) end
 	table.insert(MOODLE_TEXTS.thirstOn, "Moodles_Thirst_desc_lvl" .. level);
@@ -711,6 +712,12 @@ function RN.fullnessLevel(full)
 	return level;
 end
 
+-- The game's own rule (its isInCombat is closed to mods): a zombie very close, or three or more after you.
+function RN.inCombat(player)
+	local stats = player:getStats();
+	return stats:getNumVeryCloseZombies() > 0 or stats:getNumChasingZombies() >= 3;
+end
+
 function RN.applyFullness(player, l, d, hours)
 	local body, stats, full = player:getBodyDamage(), player:getStats(), T.nutritionOn and fullness(l, d) or 1;
 	local level = T.nutritionOn and RN.fullnessLevel(full) or 0;
@@ -718,12 +725,14 @@ function RN.applyFullness(player, l, d, hours)
 	-- The moodle also clears poison a bit faster, meant for a short while after a feast. Not for every full stomach.
 	if level > 0 and stats:get(CharacterStat.POISON) > 0 then stats:add(CharacterStat.POISON, 0.00015 * level) end
 	if player:isGodMod() or player:isAsleep() then return end
-	if full < T.boredBelow then
+	local now = RN.now();
+	if RN.inCombat(player) then l.fought = now end
+	if full >= T.boredBelow then
+		d.boredom = nil;
+	elseif not l.fought or now < l.fought or now - l.fought >= T.boredomRests then   -- in and just after a fight the value waits, and the game clears the boredom there is
 		d.boredom = math.min(T.boredMax, (d.boredom or 0) + T.boredPerHour * hours);
 		-- Panic clears boredom in the game: leave it so.
 		if stats:get(CharacterStat.PANIC) <= 5 and stats:get(CharacterStat.BOREDOM) < d.boredom then stats:set(CharacterStat.BOREDOM, d.boredom) end
-	else
-		d.boredom = nil;
 	end
 	local sad = stats:get(CharacterStat.UNHAPPINESS);
 	if (full < T.sadBelow or (l.thirst or 0) >= T.sadFrom) and sad < T.sadMax then stats:set(CharacterStat.UNHAPPINESS, math.min(T.sadMax, sad + T.sadPerHour * hours)) end

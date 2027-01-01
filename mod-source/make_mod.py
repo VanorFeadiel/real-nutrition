@@ -322,7 +322,7 @@ def build():
     sd = os.path.join(OUT, "42", "media", "scripts"); os.makedirs(sd); os.makedirs(os.path.join(OUT, "common"))
     open(os.path.join(OUT, "common", "readme.txt"), "w").write("Required by Build 42 mod loading. Nothing is shared between versions.\n")
     info = f"name={NAME}\nid={MODID}\ndescription=Real calories, carbohydrates, fat and protein for vanilla food and drinks, with 1 weight = 1 kg. Foods get their real weight, from candy bars to whole pumpkins, and foraged plants come as a handful or bunch. Bottles, cans, cartons and food tins have their real empty weight. Home-made food has the calories of its ingredients. Also covers the drinks, cocktails and bottles of Alcohol+, and the berries, fish, seaweed, shellfish and mushrooms of Isolated Isle and Lost Province, when those mods are on. Do not use together with Real Calories.\nmodversion={VERSION}\nversionMin=42.0\nincompatible=\\b42RealCalories\n"
-    open(os.path.join(OUT, "42", "mod.info"), "w", newline="\n").write(info)
+    open(os.path.join(OUT, "42", "mod.info"), "w", newline="\n").write(info.rstrip("\n") + "\nposter=poster.png\nicon=icon.png\n"); [shutil.copy(os.path.join(H, f), os.path.join(OUT, "42")) for f in ("poster.png", "icon.png")]
     L = ["module Base", "{"]
     for i, e in items.items():
         b = []

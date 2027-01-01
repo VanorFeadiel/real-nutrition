@@ -6,7 +6,7 @@ groups.txt, vitamin-c.tsv and vitamin-c.txt become RealNutrition_Foods.lua; the 
 import csv, glob, json, os, re, shutil, sys
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(H)
 PZ = r"C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid\media\scripts"
-MODID, NAME, VERSION = "RealNutrition", "Real Nutrition: Fullness and Diet", "0.36.1"
+MODID, NAME, VERSION = "RealNutrition", "Real Nutrition: Fullness and Diet", "0.39.1"
 OUT = os.path.join(ROOT, MODID)
 
 game, fluids = {}, set()
@@ -156,7 +156,8 @@ sh, cl = (os.path.join(OUT, "42", "media", "lua", x) for x in ("shared", "client
 open(os.path.join(OUT, "common", "readme.txt"), "w").write("Required by Build 42 mod loading. Nothing is shared between versions.\n")
 open(os.path.join(OUT, "42", "mod.info"), "w", newline="\n").write(
     f"name={NAME}\nid={MODID}\ndescription=Measures how full your stomach is, the calories you really burn, and the quality of your diet, and shows them in a small movable panel (F7). The Food Eaten moodle shows a full stomach; an empty one makes you bored, then sad. The Hungry moodle shows your nutrition, and hunger no longer kills. Thirst is the water your body is short of: you lose it at rest and by sweating, and drinks and food replace it. Below 60 nutrition, or when thirsty, you tire faster, lose more endurance and regain less. Nutrition and protein decide how fast Strength and Fitness grow. Above 70 you heal faster. Body weight follows the calories you eat minus the calories you really burn. Focus drops when you are panicked, tired, in pain, sad or stressed: you read more slowly, can't study below 30, and earn less XP, above all at high skill levels. Vitamin C is a reserve that lasts weeks: without fruit, vegetables or potatoes it runs out, faster if you smoke, and scurvy sets in: wounds stop healing, joints hurt, and in the end it kills. The strength of all this can be set in the sandbox options, and nutrition, thirst and focus can each be switched off.\n"
-    f"modversion={VERSION}\nversionMin=42.0\nrequire=\\RealWeightsNutrition\n")
+    f"modversion={VERSION}\nversionMin=42.0\nrequire=\\RealWeightsNutrition\nposter=poster.png\nposter=panels.png\nicon=icon.png\n")
+for f in ("poster.png", "panels.png", "icon.png"): shutil.copy(os.path.join(H, f), os.path.join(OUT, "42"))
 open(os.path.join(sh, "RealNutrition_Foods.lua"), "w", newline="\n").write("\n".join(L) + "\n")
 for f in glob.glob(os.path.join(H, "lua", "shared", "*.lua")): shutil.copy(f, sh)
 for f in glob.glob(os.path.join(H, "lua", "client", "*.lua")): shutil.copy(f, cl)
@@ -165,7 +166,7 @@ used = set(re.findall(r'"(IGUI_RN_\w+)"', "".join(open(f, encoding="utf-8").read
 options = open(os.path.join(H, "sandbox-options.txt"), encoding="utf-8").read()
 core = open(os.path.join(H, "lua", "shared", "RealNutrition_Core.lua"), encoding="utf-8").read()
 for o in re.findall(r"option RealNutrition\.(\w+)", options):
-    used |= {f"Moodles_{n}{i}" for n in ("Hungry_lvl", "Hungry_desc_lvl", "FoodEaten_lvl", "FoodEaten_desc_lvl", "Thirst_desc_lvl") for i in range(1, 5)} | {"Moodles_Drunk_lvl2", "Moodles_Drunk_desc_lvl2", f"Sandbox_RealNutrition_{o}", f"Sandbox_RealNutrition_{o}_tooltip"}
+    used |= {f"Moodles_{n}{i}" for n in ("Hungry_lvl", "Hungry_desc_lvl", "FoodEaten_lvl", "FoodEaten_desc_lvl", "Thirst_desc_lvl") for i in range(1, 5)} | {f"Sandbox_RealNutrition_{o}", f"Sandbox_RealNutrition_{o}_tooltip"}
     if f'"{o}"' not in core: problems.append(f"sandbox option {o} does nothing")
 keys = {}
 for lang in ("EN", "FR"):

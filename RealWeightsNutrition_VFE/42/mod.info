@@ -4,3 +4,6 @@ description=Real weights and nutrition for the food, drinks and dishes of Vanill
 modversion=1.0
 versionMin=42.0
 require=\RealWeightsNutrition,\VanillaFoodsExpanded
+poster=poster.png
+poster=wide.png
+icon=icon.png

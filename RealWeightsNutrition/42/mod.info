@@ -4,3 +4,5 @@ description=Real calories, carbohydrates, fat and protein for vanilla food and d
 modversion=1.34
 versionMin=42.0
 incompatible=\b42RealCalories
+poster=poster.png
+icon=icon.png

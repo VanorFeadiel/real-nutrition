@@ -7,6 +7,8 @@ local options = {};
 if PZAPI and PZAPI.ModOptions then
 	local page = PZAPI.ModOptions:create("RealNutrition", "Real Nutrition");
 	options.toggle = page:addKeyBind("toggle", getText("IGUI_RN_KeyToggle"), Keyboard.KEY_F7, nil);
+	options.focusIcon = page:addTickBox("focusIcon", getText("IGUI_RN_FocusIcon"), true, getText("IGUI_RN_FocusIconTip"));
+	RN.options = options;   -- RealNutrition_Moodles.lua reads the second one
 end
 
 local ACTIVITY = { sleep = "IGUI_RN_Sleep", sit = "IGUI_RN_Sit", stand = "IGUI_RN_Stand", walk = "IGUI_RN_Walk", run = "IGUI_RN_Run", sprint = "IGUI_RN_Sprint", melee = "IGUI_RN_Melee", climb = "IGUI_RN_Climb", work = "IGUI_RN_Work" };
