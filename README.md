@@ -27,13 +27,14 @@ Made for single player on 42.23. The automatic tests pass, but the latest versio
 
 - **Isolated Isle** and **Lost Province**, with permission from their author, Oppolla.
 - **Alcohol+**, with or without its two 1993 Lore Accurate add-ons, with permission from its author, tropiks. See [what changes](alcohol-plus-changes.md).
+- **[Pomp's Items](https://steamcommunity.com/sharedfiles/filedetails/?id=2752664795)** and **[Just the Food](https://steamcommunity.com/sharedfiles/filedetails/?id=2792348686)** by Pompadour Nautice and albion, who allow changes with credit on their mod pages. See [what changes](pomps-items-changes.md).
 - **[Vanilla Foods Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3577903007)** by JiizzJacuzzii, Aatheom and Tenhats, with their permission, through the separate add-on, which requires their mod. See [what changes](vanilla-foods-expanded-changes.md).
 
 None of their files are included: you still need their mods. Please report weight or nutrition problems here, not to them.
 
 ## Build
 
-Needs Python 3, the game, and subscriptions to Isolated Isle and Alcohol+. Paths are at the top of each script.
+Needs Python 3, the game, and subscriptions to Isolated Isle, Alcohol+ and Pomp's Items. Paths are at the top of each script.
 
 ```
 python mod-source/make_mod.py

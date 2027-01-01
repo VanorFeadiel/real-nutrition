@@ -7,7 +7,7 @@ Hunger is only changed for the whole ham.
 import itertools, csv, glob, json, os, re, shutil, sys
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(H)
 PZ = r"C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid\media"
-MODID, NAME, VERSION = "RealWeightsNutrition", "Real Weights and Nutrition", "1.34"
+MODID, NAME, VERSION = "RealWeightsNutrition", "Real Weights and Nutrition", "1.35"
 OUT = os.path.join(ROOT, MODID)
 
 def parse(path):
@@ -188,7 +188,7 @@ def drink_table(fn, known):
             hit = [a for a in usda if re.search(f[1], a[0], re.I)]; assert len(hit) == 1, (fn, n, len(hit), f[1])
             v, desc = [float(x) * float(f[2]) * 10 for x in hit[0][1:5]], f"{hit[0][0]}, {f[2]} kg/L"
         elif kind == "E": v, desc = [float(x) for x in f[2].split()], f[1]
-        elif kind == "A": a, c, l, p = (float(x) for x in f[2].split()); v, desc = [a * 789 * 6.93 + c * 3.87 + l * 9 + p * 4, c, l, p], f"{a:.1%} alcohol; {f[1]}"
+        elif kind == "A": a, c, l, p = (float(x) for x in f[2].split()); v, desc = [a * 789 * 6.93 + c * 3.87 + l * 9 + p * 4, c, l, p], (f"{a:.1%} alcohol; " if a else "") + f[1]
         else:
             assert kind == "R", (fn, n); tot = [0.0] * 4; desc = "sum of the ingredients: " + f[1]
             for part in f[1].split(" + "):
@@ -205,9 +205,9 @@ def drink_table(fn, known):
 
 # Foods from other mods, one file per mod in mods\foods, named after the mod id. The format is explained in FORMAT.md.
 WORKSHOP = r"C:\Program Files (x86)\Steam\steamapps\workshop\content\108600"
-MOD_DIRS = {"Isolated Isle": r"3683274299\mods\Isolated Isle\common", "AlcoholPlus": r"3851705649\mods\AlcoholPlus\42"}
+MOD_DIRS = {"Isolated Isle": r"3683274299\mods\Isolated Isle\common", "AlcoholPlus": r"3851705649\mods\AlcoholPlus\42", "PompsItems": r"2752664795\mods\PompsItems\42.0"}
 ITEM_FILES = {}   # mod id: script files with other names than usual
-TWINS = {"Isolated Isle": ("Lost Province", r"3815128534\mods\Lost Province\common")}   # another mod with the same foods: one table for both
+TWINS = {"Isolated Isle": ("Lost Province", r"3815128534\mods\Lost Province\common"), "PompsItems": ("PompsItemsFood", r"2792348686\mods\PompsItemsFood\42.0")}   # another mod with the same foods: one table for both
 SIZES = {"can": (.35, .3, 2.3), "can4": (.25, .2, 1.7), "can3": (.23, .2, 1.6), "tin": (.08, .05, .7), "jar": (.8, .6, None), "bigjar": (1.2, 1.0, None)}   # weight, food in it, box of 6
 # Foods whose recipe gives them another hunger than their own. The game scales the weight by that, so home-made ones would weigh less than what is in them.
 SAME_HUNGER = {}
@@ -234,7 +234,6 @@ def item_scripts(folder, more=()):
     return d
 def food_table(mod):
     fn = os.path.join("mods", "foods", mod + ".txt"); prefix = ""; theirs, got = item_scripts(MOD_DIRS[mod], ITEM_FILES.get(mod, ())), {}
-    if mod in TWINS and os.path.isdir(os.path.join(WORKSHOP, TWINS[mod][1])): assert item_scripts(TWINS[mod][1]) == theirs, (mod, TWINS[mod][0], "no longer have the same items")
     for ln in open(os.path.join(H, fn), encoding="utf-8"):
         if ln.startswith("#@ module "): prefix = ln.split()[2] + "."
     look = lambda i: {k: float(theirs[i].get(k, 0)) for k in ("weight", "hungerchange", *KEYS)}
@@ -283,6 +282,9 @@ def food_table(mod):
                 assert j not in got, (fn, n, j, "twice")
                 got[j] = dict(w=w, kg=kg, vals=vals, ed=ed, basis=basis, kind=kind, desc=desc, old=theirs.get(j) or van[j[5:]], hunger=SAME_HUNGER.get(mod, {}).get(j) or own, parts=parts)
             if box and i + "_Box" in theirs: got[i + "_Box"] = dict(w=box, kg=None, vals=None, ed=1, basis="box of 6", kind="", desc="", old=theirs[i + "_Box"])
+    if mod in TWINS and os.path.isdir(os.path.join(WORKSHOP, TWINS[mod][1])):
+        twin = item_scripts(TWINS[mod][1]); part_of = lambda d: {i: {k: v for k, v in d[i].items() if k != "displaycategory"} if i in d else None for i in got if i in theirs}
+        assert part_of(twin) == part_of(theirs), (mod, TWINS[mod][0], "no longer have the same items")
     return got
 MOD_FOODS = {os.path.basename(p)[:-4]: food_table(os.path.basename(p)[:-4]) for p in sorted(glob.glob(os.path.join(H, "mods", "foods", "*.txt")))}
 # After the foods: some drinks are sums of them (powders).
@@ -321,7 +323,7 @@ def build():
     if os.path.isdir(OUT): shutil.rmtree(OUT)
     sd = os.path.join(OUT, "42", "media", "scripts"); os.makedirs(sd); os.makedirs(os.path.join(OUT, "common"))
     open(os.path.join(OUT, "common", "readme.txt"), "w").write("Required by Build 42 mod loading. Nothing is shared between versions.\n")
-    info = f"name={NAME}\nid={MODID}\ndescription=Real calories, carbohydrates, fat and protein for vanilla food and drinks, with 1 weight = 1 kg. Foods get their real weight, from candy bars to whole pumpkins, and foraged plants come as a handful or bunch. Bottles, cans, cartons and food tins have their real empty weight. Home-made food has the calories of its ingredients. Also covers the drinks, cocktails and bottles of Alcohol+, and the berries, fish, seaweed, shellfish and mushrooms of Isolated Isle and Lost Province, when those mods are on. Do not use together with Real Calories.\nmodversion={VERSION}\nversionMin=42.0\nincompatible=\\b42RealCalories\n"
+    info = f"name={NAME}\nid={MODID}\ndescription=Real calories, carbohydrates, fat and protein for vanilla food and drinks, with 1 weight = 1 kg. Foods get their real weight, from candy bars to whole pumpkins, and foraged plants come as a handful or bunch. Bottles, cans, cartons and food tins have their real empty weight. Home-made food has the calories of its ingredients. Also covers the drinks, cocktails and bottles of Alcohol+, and the berries, fish, seaweed, shellfish and mushrooms of Isolated Isle and Lost Province, and the food, candy and drinks of Pomp's Items and its food-only version, when those mods are on. Do not use together with Real Calories.\nmodversion={VERSION}\nversionMin=42.0\nincompatible=\\b42RealCalories\n"
     open(os.path.join(OUT, "42", "mod.info"), "w", newline="\n").write(info.rstrip("\n") + "\nposter=poster.png\nicon=icon.png\n"); [shutil.copy(os.path.join(H, f), os.path.join(OUT, "42")) for f in ("poster.png", "icon.png")]
     L = ["module Base", "{"]
     for i, e in items.items():
@@ -441,7 +443,7 @@ local function setAll(id, list, set, what)
 end
 
 for id, drinks in pairs(DRINKS) do
-	if isOn(id) and setAll(id, drinks, setDrink, "drinks") > 0 then
+	if (isOn(id) or TWINS[id] and isOn(TWINS[id])) and setAll(isOn(id) and id or TWINS[id], drinks, setDrink, "drinks") > 0 then
 		Fluid.Init(nil);   -- the game made its drinks from the scripts before Lua: make them again
 	end
 end

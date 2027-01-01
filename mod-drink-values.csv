@@ -45,3 +45,38 @@ AlcoholPlus,Cocktail_SpritzVeneziano,869,67.6,0.0,0.35,sum of the ingredients: A
 AlcoholPlus,Cocktail_Paloma,882,61.5,0.13,0.47,sum of the ingredients: Tequila .06 + TonicWater .12 + Lime 2u
 AlcoholPlus,Cocktail_Grog,1182,82.7,0.13,0.47,sum of the ingredients: Rum .08 + Water .09 + Lime 2u + Sugar 1u
 AlcoholPlus,Cocktail_Yorsh,954,24.9,0.0,3.23,sum of the ingredients: Beer .14 + Vodka .06
+PompsItems,PIStallionStuff,450,64.0,12.0,21.0,"published figures for mare's milk: about 62 g of sugar, 12 g of fat and 21 g of protein per litre"
+PompsItems,PIWildPegasus,2171,0.0,0.0,0.0,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof, 0.940 kg/L"
+PompsItems,PIGin,2171,0.0,0.0,0.0,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof, 0.940 kg/L"
+PompsItems,PIVodka,2171,0.0,0.0,0.0,"Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof, 0.940 kg/L"
+PompsItems,PIBunnBourbon,1640,0.0,0.0,0.0,30.0% alcohol; no sugar
+PompsItems,PIRyeWhiskey,1640,0.0,0.0,0.0,30.0% alcohol; no sugar
+PompsItems,PICinnamonWhiskey,2061,250,0.0,0.0,"20.0% alcohol; 11 g of sugar per 44 ml shot, as on the label of the real one; that mod has 350 g per litre"
+PompsItems,PIAlcopop,529,66.0,0.0,0.0,5.0% alcohol; the mod's 66 g of sugar
+PompsItems,PIBrawndo,651,158,0.0,4.41,"Beverages, Energy Drink with carbonated water and high fructose corn syrup, 1.050 kg/L"
+PompsItems,PIWWPunch,651,158,0.0,4.41,"Beverages, Energy Drink with carbonated water and high fructose corn syrup, 1.050 kg/L"
+PompsItems,PIRootBeer,427,110,0.0,0.0,"Beverages, carbonated, root beer, 1.041 kg/L"
+PompsItems,PICraftRootBeer,427,110,0.0,0.0,"Beverages, carbonated, root beer, 1.041 kg/L"
+PompsItems,PIDrDoctor,426,108,1.04,0.0,"Beverages, carbonated, pepper-type, contains caffeine, 1.038 kg/L"
+PompsItems,PIDiamondCola,436,108,2.6,0.0,"Beverages, carbonated, cola, regular, 1.038 kg/L"
+PompsItems,PIFizzyFazOrange,503,129,0.0,0.0,"Beverages, carbonated, orange, 1.048 kg/L"
+PompsItems,PIFizzyFazGrape,451,117,0.0,0.0,"Beverages, carbonated, grape soda, 1.048 kg/L"
+PompsItems,PIFizzyFazPinkLemonade,427,108,0.0,0.94,"Beverages, carbonated, lemon-lime soda, no caffeine, 1.041 kg/L"
+PompsItems,PIFizzyFazSourLime,427,108,0.0,0.94,"Beverages, carbonated, lemon-lime soda, no caffeine, 1.041 kg/L"
+PompsItems,PISportsDrinkGrape,268,66.3,0.0,0.0,"Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink., 1.031 kg/L"
+PompsItems,PISportsDrinkBlue,268,66.3,0.0,0.0,"Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink., 1.031 kg/L"
+PompsItems,PISportsDrinkFruit,268,66.3,0.0,0.0,"Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink., 1.031 kg/L"
+PompsItems,PISportsDrinkLemonade,268,66.3,0.0,0.0,"Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink., 1.031 kg/L"
+PompsItems,PISportsDrinkLime,268,66.3,0.0,0.0,"Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink., 1.031 kg/L"
+PompsItems,PISportsDrinkOrange,268,66.3,0.0,0.0,"Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink., 1.031 kg/L"
+PompsItems,PIBlueRaspberry,503,125,0.0,0.0,"Beverages, fruit punch drink, without added nutrients, canned, 1.048 kg/L"
+PompsItems,PIKiwiStrawberry,503,125,0.0,0.0,"Beverages, fruit punch drink, without added nutrients, canned, 1.048 kg/L"
+PompsItems,PIUnsweetTea,10.0,3.0,0.0,0.0,"Beverages, tea, black, brewed, prepared with tap water, 1.001 kg/L"
+PompsItems,PISweetTea,325,84.0,0.0,0.0,the mod's 84 g of sugar
+PompsItems,PILemonTea,317,82.0,0.0,0.0,the mod's 82 g of sugar
+PompsItems,PIRaspberryTea,356,92.0,0.0,0.0,the mod's 92 g of sugar
+PompsItems,PIExtraSweetTea,503,130,0.0,0.0,the mod's 130 g of sugar
+PompsItems,PIPeachTea,294,76.0,0.0,0.0,the mod's 76 g of sugar
+PompsItems,PIGreenTea,209,54.0,0.0,0.0,the mod's 54 g of sugar
+PompsItems,PIVeggieDrank,226,39.7,3.18,9.55,"Vegetable juice cocktail, canned, 1.027 kg/L"
+PompsItems,PIStrawberryMilk,930,130,32.8,31.7,"Beverages, Strawberry-flavor beverage mix, powder, prepared with whole milk, 1.057 kg/L"

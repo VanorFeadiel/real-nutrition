@@ -1,7 +1,7 @@
 name=Real Weights and Nutrition
 id=RealWeightsNutrition
-description=Real calories, carbohydrates, fat and protein for vanilla food and drinks, with 1 weight = 1 kg. Foods get their real weight, from candy bars to whole pumpkins, and foraged plants come as a handful or bunch. Bottles, cans, cartons and food tins have their real empty weight. Home-made food has the calories of its ingredients. Also covers the drinks, cocktails and bottles of Alcohol+, and the berries, fish, seaweed, shellfish and mushrooms of Isolated Isle and Lost Province, when those mods are on. Do not use together with Real Calories.
-modversion=1.34
+description=Real calories, carbohydrates, fat and protein for vanilla food and drinks, with 1 weight = 1 kg. Foods get their real weight, from candy bars to whole pumpkins, and foraged plants come as a handful or bunch. Bottles, cans, cartons and food tins have their real empty weight. Home-made food has the calories of its ingredients. Also covers the drinks, cocktails and bottles of Alcohol+, and the berries, fish, seaweed, shellfish and mushrooms of Isolated Isle and Lost Province, and the food, candy and drinks of Pomp's Items and its food-only version, when those mods are on. Do not use together with Real Calories.
+modversion=1.35
 versionMin=42.0
 incompatible=\b42RealCalories
 poster=poster.png

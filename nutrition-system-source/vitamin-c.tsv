@@ -54,6 +54,7 @@ Beef, shank crosscuts, separable lean only, trimmed to 1/4" fat, choice, raw	0
 Beef, variety meats and by-products, brain, raw	10.7
 Beets, raw	4.9
 Beverages, AMBER, hard cider	2.3
+Beverages, Energy Drink with carbonated water and high fructose corn syrup	25
 Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink.	0.4
 Beverages, Protein powder whey based	0
 Beverages, Strawberry-flavor beverage mix, powder, prepared with whole milk	0.9
@@ -62,6 +63,7 @@ Beverages, carbonated, ginger ale	0
 Beverages, carbonated, grape soda	0
 Beverages, carbonated, lemon-lime soda, no caffeine	0
 Beverages, carbonated, orange	0
+Beverages, carbonated, pepper-type, contains caffeine	0
 Beverages, carbonated, root beer	0
 Beverages, carbonated, tonic water	0
 Beverages, coffee, brewed, prepared with tap water	0
@@ -107,18 +109,23 @@ Cake, pudding-type, yellow, dry mix	0
 Cake, snack cakes, creme-filled, chocolate with frosting	1.9
 Cake, snack cakes, creme-filled, sponge	0.1
 Cake, yellow, commercially prepared, with vanilla frosting	0
+Candies, ALMOND JOY Candy Bar	0.7
 Candies, HEATH BITES	0.8
+Candies, HERSHEYS, PAYDAY Bar	0
 Candies, KIT KAT Wafer Bar	0
 Candies, KRACKEL Chocolate Bar	0.8
 Candies, MARS SNACKFOOD US, COCOAVIA Chocolate Covered Almonds	27.3
 Candies, MARS SNACKFOOD US, M&M's Milk Chocolate Candies	0.5
 Candies, MARS SNACKFOOD US, M&M's Peanut Chocolate Candies	0
 Candies, MARS SNACKFOOD US, MILKY WAY Bar	0.7
+Candies, MARS SNACKFOOD US, SKITTLES Original Bite Size Candies	66.8
 Candies, MARS SNACKFOOD US, SNICKERS Bar	0.5
 Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits	58.7
+Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Tropical fruits	59.4
 Candies, MARS SNACKFOOD US, TWIX Caramel Cookie Bars	0.6
 Candies, NESTLE, BUTTERFINGER Bar	0
 Candies, REESE'S Peanut Butter Cups	0.3
+Candies, TOOTSIE ROLL, chocolate-flavor roll	0
 Candies, TWIZZLERS Strawberry Twists Candy	0
 Candies, caramels	0.4
 Candies, chocolate, dark, NFS (45-59% cacao solids 90%; 60-69% cacao solids 5%; 70-85% cacao solids 5%)	0
@@ -165,13 +172,17 @@ Cheese, blue	0
 Cheese, brie	0
 Cheese, camembert	0
 Cheese, cheddar (Includes foods for USDA's Food Distribution Program)	0
+Cheese, cheddar, sharp, sliced	0
 Cheese, cottage, creamed, large or small curd	0
 Cheese, cream	0
 Cheese, feta	0
 Cheese, goat, soft type	0
+Cheese, mozzarella, low moisture, part-skim	0
+Cheese, mozzarella, low moisture, part-skim, shredded	0
 Cheese, mozzarella, whole milk	0
 Cheese, parmesan, hard	0
 Cheese, pasteurized process, American, fortified with vitamin D	0
+Cheese, pasteurized process, American, without added vitamin D	0
 Cheese, swiss	0
 Cheesefurter, cheese smokie, pork, beef	0
 Cherries, sour, red, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)	1.7
@@ -197,6 +208,7 @@ Chives, freeze-dried	660
 Chives, raw	58.1
 Chocolate-flavored hazelnut spread	0
 Chokecherries, raw, pitted (Northern Plains Indians)	5.5
+Cinnamon buns, frosted (includes honey buns)	0.3
 Cloudberries, raw (Alaska Native)	158
 Cocoa, dry powder, unsweetened	0
 Collards, raw	35.3
@@ -204,10 +216,13 @@ Cookie, vanilla with caramel, coconut, and chocolate coating	0.2
 Cookies, brownies, commercially prepared	0
 Cookies, brownies, dry mix, regular	0.3
 Cookies, chocolate chip, dry mix	0
+Cookies, chocolate sandwich, with creme filling, regular	0
+Cookies, fig bars	0.3
 Cookies, gingersnaps	0
 Cookies, graham crackers, plain or honey (includes cinnamon)	0
 Cookies, oatmeal sandwich, with creme filling	0
 Cookies, oatmeal, dry mix	0.1
+Cookies, vanilla sandwich with creme filling	0
 Coriander (cilantro) leaves, raw	27
 Corn dogs, frozen, prepared	0.5
 Corn flour, whole-grain, yellow	0
@@ -249,6 +264,7 @@ Danish pastry, fruit, enriched (includes apple, cinnamon, raisin, lemon, raspber
 Dates, deglet noor	0.4
 Doughnuts, cake-type, plain (includes unsugared, old-fashioned)	0
 Doughnuts, cake-type, plain, chocolate-coated or frosted	1.3
+Doughnuts, cake-type, plain, sugared or glazed	0.1
 Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)	1.2
 Doughnuts, yeast-leavened, with jelly filling	0
 Duck, wild, meat and skin, raw	5.2
@@ -333,6 +349,7 @@ Horseradish, prepared	24.9
 Huckleberries, raw (Alaska Native)	2.8
 Hummus, commercial	0
 Ice cream cones, cake or wafer-type	0
+Ice cream cookie sandwich	0
 Ice cream sandwich	0
 Ice creams, chocolate	0.7
 Ice creams, strawberry	7.7
@@ -360,6 +377,8 @@ Light ice cream, Creamsicle	13.8
 Lime juice, canned or bottled, unsweetened	6.4
 Limes, raw	29.1
 Liverwurst spread	3.5
+Luncheon meat, pork with ham, minced, canned, includes Spam (Hormel)	0
+Macaroni and Cheese, canned entree	0
 Macaroni and cheese dinner with dry sauce mix, boxed, uncooked	0.7
 Macaroni and cheese, frozen entree	0
 Mango, dried, sweetened	42.3
@@ -414,6 +433,7 @@ Oranges, raw, all commercial varieties	53.2
 Pancakes, plain, prepared from recipe	0.3
 Papayas, raw	60.9
 Parsley, fresh	133
+Pasta with tomato sauce, no meat, canned	0
 Pasta, cooked, enriched, without added salt	0
 Pasta, dry, enriched	0
 Pasta, fresh-refrigerated, plain, cooked	0
@@ -457,6 +477,7 @@ Pizza, pepperoni topping, regular crust, frozen, cooked	1.9
 Plums, dried (prunes), uncooked	0.6
 Plums, raw	9.5
 Pomegranates, raw	10.2
+Popcorn, microwave, regular (butter) flavor, made with palm oil	0
 Pork sausage, link/patty, unprepared	0
 Pork, cured, bacon, unprepared	0
 Pork, cured, ham, extra lean and regular, canned, unheated	0
@@ -481,6 +502,7 @@ Puddings, chocolate, dry mix, instant	0
 Puddings, chocolate, ready-to-eat	0.3
 Puddings, vanilla, dry mix, instant	0
 Puddings, vanilla, ready-to-eat	0.2
+Pumpkin pie mix, canned	3.5
 Pumpkin, canned, without salt	4.2
 Pumpkin, raw	9
 Quail, meat and skin, raw	6.1
@@ -492,6 +514,7 @@ Raspberries, raw	26.2
 Ravioli, cheese-filled, canned	0
 Ravioli, meat-filled, with tomato sauce or meat sauce, canned	0
 Refried beans, canned, traditional style	6
+Restaurant, Chinese, chicken chow mein	2
 Restaurant, Chinese, egg rolls, assorted	0
 Restaurant, family style, fried mozzarella sticks	0
 Rice and vermicelli mix, beef flavor, unprepared	1.9
@@ -509,6 +532,7 @@ Rye grain	0
 Salad dressing, caesar dressing, regular	0.3
 Salad dressing, coleslaw	0.6
 Salad dressing, home recipe, vinegar and oil	0
+Salad dressing, honey mustard, regular	0.2
 Salad dressing, mayonnaise, regular	0
 Salad dressing, ranch dressing, regular	0
 Salami, dry or hard, pork	0
@@ -519,6 +543,7 @@ Sauce, cheese, ready-to-serve	0.4
 Sauce, cocktail, ready-to-serve	11.6
 Sauce, pasta, spaghetti/marinara, ready-to-serve	2
 Sauce, pesto, ready-to-serve, shelf stable	0.1
+Sauce, pizza, canned, ready-to-serve	11.3
 Sauce, ready-to-serve, pepper or hot	74.8
 Sauce, salsa, ready-to-serve	1.9
 Sauce, tartar, ready-to-serve	2.3
@@ -538,15 +563,19 @@ Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS Squares	0
 Snacks, banana chips	6.3
 Snacks, beef jerky, chopped and formed	0
 Snacks, beef sticks, smoked	6.8
+Snacks, corn-based, extruded, puffs or twists, cheese-flavor	0.1
+Snacks, fruit leather, pieces	56
 Snacks, granola bar, GENERAL MILLS NATURE VALLEY, SWEET&SALTY NUT, peanut	0.3
 Snacks, granola bars, hard, almond	0
 Snacks, granola bars, hard, chocolate chip	0.1
 Snacks, granola bars, hard, plain	0.9
 Snacks, popcorn, air-popped	0
+Snacks, popcorn, cheese-flavor	0.5
 Snacks, pork skins, plain	0.5
 Snacks, potato chips, barbecue-flavor	62.4
 Snacks, potato chips, cheese-flavor	54.1
 Snacks, potato chips, plain, salted	21.6
+Snacks, potato sticks	47.3
 Snacks, pretzels, hard, confectioner's coating, chocolate-flavor	0.5
 Snacks, pretzels, hard, plain, salted	2.1
 Snacks, rice cakes, brown rice, plain, unsalted	0
@@ -622,6 +651,7 @@ Taco shells, baked	0
 Tangerines, (mandarin oranges), canned, light syrup pack	19.8
 Tangerines, (mandarin oranges), raw	26.7
 Thyme, fresh	160.1
+Toaster Pastries, fruit, frosted (include apples, blueberry, cherry, strawberry)	0
 Tofu, fried	0
 Tofu, raw, regular, prepared with calcium sulfate	0.1
 Tomato juice, canned, with salt added	70.1
@@ -631,6 +661,7 @@ Tomatoes, red, ripe, raw, year round average	13.7
 Tomatoes, sun-dried, packed in oil, drained	101.8
 Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased	0
 Tortillas, ready-to-bake or -fry, flour, shelf stable	0
+Turkey breast, sliced, prepackaged	0
 Turkey, Ground, raw	0
 Turkey, all classes, leg, meat and skin, raw	0
 Turkey, all classes, wing, meat and skin, raw	0
@@ -639,10 +670,12 @@ Turkey, stuffing, mashed potatoes w/gravy, assorted vegetables, frozen, microwav
 Turkey, whole, meat and skin, raw	0
 Turnips, raw	21
 Vanilla extract, imitation, no alcohol	0
+Vegetable juice cocktail, canned	54.3
 Vegetables, mixed, canned, solids and liquids	3.8
 Vegetables, mixed, frozen, unprepared	10.4
 Vinegar, balsamic	0
 Vinegar, distilled	0
+Waffles, plain, frozen, ready-to-heat	0
 Waffles, plain, prepared from recipe	0.4
 Wasabi, root, raw	41.9
 Watermelon, raw	8.1

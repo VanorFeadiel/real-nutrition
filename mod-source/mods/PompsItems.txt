@@ -1,0 +1,25 @@
+# Pomp's Items (Workshop 2752664795, mod id PompsItems) and its food-only version (2792348686, PompsItemsFood): both have the same drinks. Its other bottles hold the game's own.
+# The format is explained in AlcoholPlus.txt. Alcohol strengths are the mod's own, and so is the sugar of its teas: it fits what labels of bottled tea say.
+PIStallionStuff = Stallion milk, taken as horse milk | published figures for mare's milk: about 62 g of sugar, 12 g of fat and 21 g of protein per litre | 450 64 12 21 | E
+PIWildPegasus PIGin PIVodka = Spirits, 40% | ^Alcoholic beverage, distilled, all .* 80 proof$ | 0.940 | U
+PIBunnBourbon PIRyeWhiskey = Whiskey, 30% | no sugar | 0.30 0 0 0 | A
+PICinnamonWhiskey = Cinnamon whiskey liqueur, 20% | 11 g of sugar per 44 ml shot, as on the label of the real one; that mod has 350 g per litre | 0.20 250 0 0 | A
+PIAlcopop = Rum cooler, 5% | the mod's 66 g of sugar | 0.05 66 0 0 | A
+PIBrawndo PIWWPunch = Energy drink | ^Beverages, Energy Drink with carbonated water and high fructose corn syrup$ | 1.050 | U
+PIRootBeer PICraftRootBeer = Root beer | ^Beverages, carbonated, root beer$ | 1.041 | U
+PIDrDoctor = Pepper-type soda | ^Beverages, carbonated, pepper-type, contains caffeine$ | 1.038 | U
+PIDiamondCola = Cola | ^Beverages, carbonated, cola, regular$ | 1.038 | U
+PIFizzyFazOrange = Orange soda | ^Beverages, carbonated, orange$ | 1.048 | U
+PIFizzyFazGrape = Grape soda | ^Beverages, carbonated, grape soda$ | 1.048 | U
+PIFizzyFazPinkLemonade PIFizzyFazSourLime = Lemon-lime soda | ^Beverages, carbonated, lemon-lime soda, no caffeine$ | 1.041 | U
+PISportsDrinkGrape PISportsDrinkBlue PISportsDrinkFruit PISportsDrinkLemonade PISportsDrinkLime PISportsDrinkOrange = Sports drink (Gatorade) | ^Beverages, PEPSICO QUAKER, Gatorade, G performance O 2, ready-to-drink.$ | 1.031 | U
+PIBlueRaspberry PIKiwiStrawberry = Fruit drink, as the game's fruit punch: that mod has no calories in these two, and real juice in the same bottles' other two flavours | ^Beverages, fruit punch drink, without added nutrients, canned$ | 1.048 | U
+PIUnsweetTea = Brewed tea | ^Beverages, tea, black, brewed, prepared with tap water$ | 1.001 | U
+PISweetTea = Sweet tea | the mod's 84 g of sugar | 0 84 0 0 | A
+PILemonTea = Lemon tea | the mod's 82 g of sugar | 0 82 0 0 | A
+PIRaspberryTea = Raspberry tea | the mod's 92 g of sugar | 0 92 0 0 | A
+PIExtraSweetTea = Extra sweet tea | the mod's 130 g of sugar | 0 130 0 0 | A
+PIPeachTea = Peach tea | the mod's 76 g of sugar | 0 76 0 0 | A
+PIGreenTea = Sweetened green tea | the mod's 54 g of sugar | 0 54 0 0 | A
+PIVeggieDrank = Vegetable juice | ^Vegetable juice cocktail, canned$ | 1.027 | U
+PIStrawberryMilk = Whole milk with strawberry flavour | ^Beverages, Strawberry-flavor beverage mix, powder, prepared with whole milk$ | 1.057 | U

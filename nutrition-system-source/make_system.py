@@ -6,7 +6,7 @@ groups.txt, vitamin-c.tsv and vitamin-c.txt become RealNutrition_Foods.lua; the 
 import csv, glob, json, os, re, shutil, sys
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(H)
 PZ = r"C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid\media\scripts"
-MODID, NAME, VERSION = "RealNutrition", "Real Nutrition: Fullness and Diet", "0.39.1"
+MODID, NAME, VERSION = "RealNutrition", "Real Nutrition: Fullness and Diet", "0.40"
 OUT = os.path.join(ROOT, MODID)
 
 game, fluids = {}, set()

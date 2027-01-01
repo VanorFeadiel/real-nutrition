@@ -1,0 +1,222 @@
+# Foods of Pomp's Items (Workshop 2752664795, mod id PompsItems) and its food-only version (2792348686, PompsItemsFood): both have the same ones, in the module PompsItems.
+# The format is explained in FORMAT.md. The drinks are in the file of the same name one folder up.
+# Most of its foods are well-known products under another name: sizes are those of the product, and the count per box is that mod's own. Its recipes give no nutrition to what they make, so a box holds exactly its pieces.
+#@ module PompsItems
+
+# --- candy: chocolate
+PBCup = Peanut butter cup | ~^Candies, REESE'S Peanut Butter Cups$ | 1 | U | 0.021
+Pomps = Pack of 2, 1.5 oz | PBCup 2 | 1 | R | auto 0.002
+PBCupBig = Large peanut butter cup | ~^Candies, REESE'S Peanut Butter Cups$ | 1 | U | 0.039
+PIPompsBig = Pack of 2, 2.8 oz | PBCupBig 2 | 1 | R | auto 0.002
+BittersBar = Peanut, caramel and nougat bar, 1.86 oz | ~^Candies, MARS SNACKFOOD US, SNICKERS Bar$ | 1 | U | 0.053
+BittersBrownie = The same with brownie, smaller | 470 58 22 6 | 1 | E | 0.038
+UtahWafers = Half a pack of chocolate wafers | ~^Candies, KIT KAT Wafer Bar$ | 1 | U | 0.021
+UtahWaferPack = Pack of 2, 1.5 oz | UtahWafers 2 | 1 | R | auto 0.002
+WasabiWafers = Half a mini pack, white chocolate wafers (that mod counts 69 kcal a pack) | 530 60 30 6 | 1 | E | 0.0065
+WasabiWaferPack = Mini pack of 2 | WasabiWafers 2 | 1 | R | auto 0.001
+Buckeyes = Peanut butter fudge dipped in chocolate, one ball | 500 55 28 8 | 1 | E | 0.018
+BuckeyesPack = Tub of 8 | Buckeyes 8 | 1 | R | auto 0.02
+CocoGlee = Coconut and almond chocolate bar, 1.6 oz | ~^Candies, ALMOND JOY Candy Bar$ | 1 | U | 0.046
+GooberBar = Peanut caramel bar, 1.8 oz | ~^Candies, HERSHEYS, PAYDAY Bar$ | 1 | U | 0.052
+ChoccDark = Large bar, 3.5 oz | ~^Candies, chocolate, dark, NFS | 1 | U | 0.1
+ChoccWhite = Large bar, 3.5 oz | ~^Candies, white chocolate$ | 1 | U | 0.1
+MoneyChoc = Large bar, 3.5 oz | ~^Candies, milk chocolate$ | 1 | U | 0.1
+PIJavaCrunch = Coffee wafer bar, 1.8 oz | ~^Candies, KIT KAT Wafer Bar$ | 1 | U | 0.05
+PITix = Caramel cookie bars, 1.8 oz | ~^Candies, MARS SNACKFOOD US, TWIX Caramel Cookie Bars$ | 1 | U | 0.05
+PIBonnieBites PIPiratePlunderbar PILemonChica PIFreddyFudgebar PIFazbar = Filled chocolate bar; 250 kcal as in that mod | 490 60 25 6 | 1 | E | 0.051
+ChocolateCross = Hollow milk chocolate; 250 kcal as in that mod | ~^Candies, milk chocolate$ | 1 | U | 0.047
+ChocolateCrossBox = One in its box | ChocolateCross 1 | 1 | R | auto 0.03
+ChocolateRabbit = Small hollow milk chocolate; 140 kcal as in that mod | ~^Candies, milk chocolate$ | 1 | U | 0.026
+ChocolateRabbitBox = One in its box | ChocolateRabbit 1 | 1 | R | auto 0.03
+# --- candy: chewy
+Tartsies = Pack of small fruit candy, 2.2 oz | ~^Candies, MARS SNACKFOOD US, SKITTLES Original Bite Size Candies$ | 1 | U | 0.062
+Sunbooms = Pack of fruit chews, 2.1 oz | ~^Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits$ | 1 | U | 0.059
+SunboomsTropical = Pack of fruit chews, 2.1 oz | ~^Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Tropical fruits$ | 1 | U | 0.059
+PISpiffoSquish = Pack of fruit chews; 230 kcal as in that mod | ~^Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits$ | 1 | U | 0.056
+SourGummies = Bag, 2 oz | ~^Candies, gumdrops, starch jelly pieces$ | 1 | U | 0.056
+Dabs = Box of gum drops, 2.25 oz | ~^Candies, gumdrops, starch jelly pieces$ | 1 | U | 0.064
+GummyBearsPacket PIGummyWorms GummySharks PIGummyFrogs = Gummies, same bag as the game's | ~^Candies, gumdrops, starch jelly pieces$ | 1 | U | 0.1
+PIJellyBeans = Same bag as the game's | ~^Candies, jellybeans$ | 1 | U | 0.1
+CircusPeanuts = Bag of peanut-shaped marshmallow candy | 390 97 0 0.5 | 1 | E | 0.1
+TwistysRed TwistysBlack = Licorice, same pack as the game's | ~^Candies, TWIZZLERS Strawberry Twists Candy$ | 1 | U | 0.07
+PISkyDullards = Taffy, 2 oz | ~^Candies, taffy, prepared-from-recipe$ | 1 | U | 0.057
+PIHeadHonchoChew = Pouch of shredded bubble gum, 2.1 oz; 200 kcal as in that mod | ~^Chewing gum$ | 1 | U | 0.06
+PIStonewallChew = Pouch of shredded chocolate chew, 2.1 oz | ~^Candies, TOOTSIE ROLL, chocolate-flavor roll$ | 1 | U | 0.06
+PIHotChachas = Box of cinnamon chews | ~^Candies, jellybeans$ | 1 | U | 0.1
+PIFruitSpillers = One pouch, 0.9 oz | ~^Snacks, fruit leather, pieces$ | 1 | U | 0.026
+PIFruitSpillersBox = Box of 6 | PIFruitSpillers 6 | 1 | R | auto 0.03
+# --- candy: hard
+Tangsy = Bag, 2 oz | ~^Candies, hard$ | 1 | U | 0.056
+TastyTarts = Roll, 1.8 oz | ~^Candies, hard$ | 1 | U | 0.051
+PIGeeks = Large box, 5 oz; 540 kcal as in that mod | ~^Candies, hard$ | 1 | U | 0.15 0.138
+PICandyCigarettes PICandyCigarettes2 = Box of sugar sticks; 80 kcal as in that mod | ~^Candies, hard$ | 1 | U | 0.025 0.02
+PIPushPop{Blue,Red} = 14 g of hard candy in a plastic tube | ~^Candies, hard$ | 0.7 | U | 0.02
+PIRingPop{Blue,Red,Purple,Green,Fancy} = 14 g of hard candy on a plastic ring | ~^Candies, hard$ | 0.7 | U | 0.02
+PIWhizzyPops = Bag of 5 | PIRingPopBlue 1 + PIRingPopRed 1 + PIRingPopPurple 1 + PIRingPopGreen 1 + PIRingPopFancy 1 | 1 | R | auto 0.005
+PIPopRocks{Blue,Green,Red} = Pouch of popping candy; 40 kcal as in that mod | ~^Candies, hard$ | 1 | U | 0.01
+PIMilkMolars = Candy in a glass jar; 550 kcal as in that mod | ~^Candies, hard$ | 1 | U | 0.34 0.14
+PIJawbreaker = One ball, 2.5 cm | ~^Candies, hard$ | 1 | U | 0.012
+PIWormholes = Sour candy in a plastic rocket; 468 kcal as in that mod | ~^Candies, hard$ | 1 | U | 0.16 0.119
+PIIceCaps = Box of mints, 1.3 oz; 130 kcal as in that mod | ~^Candies, hard$ | 1 | U | 0.04 0.033
+
+# --- canned: the product's usual net weight and the game's empty tin (0.05 kg)
+PICherryPieFilling{,Open} = Cherry pie filling, 21 oz | ~^Pie fillings, canned, cherry$ | 1 | U | 0.645 0.595
+PIApplePieFilling{,Open} = Apple pie filling, 21 oz | ~^Pie fillings, apple, canned$ | 1 | U | 0.645 0.595
+PIBlueberryPieFilling{,Open} = Blueberry pie filling, 21 oz | ~^Pie fillings, blueberry, canned$ | 1 | U | 0.645 0.595
+PI{Berry,Raspberry,Blackberry,Peach}PieFilling{,Open} = Fruit pie filling, 21 oz | 112 27.5 0.1 0.4 | 1 | E | 0.645 0.595
+PILemonPieFilling{,Open} = Lemon filling, 21 oz; 840 kcal as in that mod | 141 31.8 1.8 0 | 1 | E | 0.645 0.595
+PIPumpkinPieFilling{,Open} = Sweetened pumpkin, same can | ~^Pumpkin pie mix, canned$ | 1 | U | 0.645 0.595
+PISpam{,Open} = Canned chopped pork and ham, 12 oz | ~^Luncheon meat, pork with ham, minced, canned, includes Spam | 1 | U | 0.39 0.34
+PICannedRavioli{,Open} = Canned meat ravioli, 15 oz | ~^Ravioli, meat-filled, with tomato sauce or meat sauce, canned$ | 1 | U | 0.475 0.425
+PISpaghettiOs{,Open} = Pasta rings in tomato sauce, 15.8 oz | ~^Pasta with tomato sauce, no meat, canned$ | 1 | U | 0.495 0.445
+PIMacBeef{,Open} = Macaroni and beef in tomato sauce, 15 oz; 500 kcal as in that mod | 118 16 4.2 4.2 | 1 | E | 0.475 0.425
+PICannedMacCheese{,Open} = Canned macaroni and cheese, 15 oz | ~^Macaroni and Cheese, canned entree$ | 1 | U | 0.475 0.425
+PIABCSoup{,Open} = Vegetable soup with letter pasta, condensed, 10.75 oz | ~^Soup, vegetarian vegetable, canned, condensed$ | 1 | U | 0.355 0.305
+PIClamChowder{,Open} = Clam chowder, condensed, 10.75 oz | ~^Soup, clam chowder, new england, canned, condensed$ | 1 | U | 0.355 0.305
+PIChickenStars{,Open} = Chicken soup with star pasta, condensed, 10.5 oz | ~^Soup, chicken noodle, canned, condensed$ | 1 | U | 0.35 0.3
+StallionMilk = Tin of 0.3 L, taken as horse milk: the same drink as in the opened tin | [135 19.2 3.6 6.3] | 1 | R | 0.35 0.31
+
+# --- frozen treats
+PIFreezePop{Purple,Orange,Blue,White,Yellow,Green,Nougat,Pink,Red,Mango} = Tube of flavoured ice, 1.5 oz | ~^Frozen novelties, ice type, pop$ | 1 | U | 0.043
+PIFreezePops = Box of 40 | PIFreezePopPurple 40 | 1 | R | auto 0.08
+PIIceCreamSandwich{,Rotten} = As the game's ice cream sandwich | ~^Ice cream sandwich$ | 1 | U | 0.07
+PIIceCreamSandwichBox = Box of 12 | PIIceCreamSandwich 12 | 1 | R | auto 0.05
+PIIceCreamCookie{,Choc,Mint}{,Rotten} = Ice cream between two cookies; 240 kcal as in that mod | ~^Ice cream cookie sandwich$ | 1 | U | 0.1
+PIIceCreamCookie{,Choc,Mint}Box = Box of 4 | PIIceCreamCookie{1} 4 | 1 | R | auto 0.03
+
+# --- meals
+FrozenWafflez = One round waffle | ~^Waffles, plain, frozen, ready-to-heat$ | 1 | U | 0.035
+WafflezBox = Box of 6 | FrozenWafflez 6 | 1 | R | auto 0.03
+VermontWaffles = 3 waffles, 14 g of butter and 80 g of maple syrup | FrozenWafflez 3 + [308 53.6 11.4 0.1] | 1 | R | 0.2 0.199
+MoxxStick = One breaded mozzarella stick | ~^Restaurant, family style, fried mozzarella sticks$ | 1 | U | 0.028
+MoxxBox = Box of 8 | MoxxStick 8 | 1 | R | auto 0.03
+KFMarley = Bucket of 6 of the game's fried chicken | ChickenFried 6 | 0.75 | R | auto 0.05
+DinoNug = Portion of 3 nuggets | ~^Chicken, nuggets, dark and white meat, precooked, frozen, not reheated$ | 1 | U | 0.06
+DinoNugBox = Box of 12 portions | DinoNug 12 | 1 | R | auto 0.04
+PIOyster = One breaded, fried slice of bull testicle | 190 14 8 15 | 1 | E | 0.05
+PIRMOysters = Box of 8 | PIOyster 8 | 1 | R | auto 0.03
+JiangLi{1,7} = Beef and vegetables (USDA's restaurant dish) with 40% rice | 116 16.3 3.2 5.2 | 1 | E | 0.38 0.35
+JiangLi2 = Fried rice with 15% chicken | 173 27.9 3.1 8.1 | 1 | E | 0.38 0.35
+JiangLi3 = Chicken chow mein | ~^Restaurant, Chinese, chicken chow mein$ | 1 | U | 0.38 0.35
+JiangLi4 = Fried rice with chicken, pork and shrimp | 175 27.9 3.7 7.5 | 1 | E | 0.38 0.35
+JiangLi5 = Half General Tso's chicken (USDA's restaurant dish), half rice | 212 26.1 8.3 7.8 | 1 | E | 0.38 0.35
+JiangLi6 = Half orange chicken (USDA's restaurant dish), half rice | 196 25.3 6.5 8.6 | 1 | E | 0.38 0.35
+JiangLi8 = Fried rice with 15% shrimp | 163 27.9 2.6 7 | 1 | E | 0.38 0.35
+JiangLi9 = Chicken in teriyaki sauce with rice | 151 22 3 9 | 1 | E | 0.38 0.35
+PIKidCuisinePizza = Small pizza, corn and peaches; that mod's calories in a 9 oz tray | 177 24.8 5.6 6 | 1 | E | 0.28 0.25
+PIKidCuisineSpaghetti = Spaghetti and meatballs, corn, cookies; that mod's calories in a 9 oz tray | 156 22.4 4.8 5.6 | 1 | E | 0.28 0.25
+PIKidCuisineNuggets = Nuggets, fries, macaroni and cheese, brownie; that mod's calories in a 9 oz tray | 177 22.4 7.2 5.6 | 1 | E | 0.28 0.25
+PIKidCuisineCornDogs = Mini corn dogs, fries, corn, brownie; that mod's calories in a 9 oz tray | 186 27.2 6.4 4.8 | 1 | E | 0.28 0.25
+PIKidCuisinePopcornChicken = Popcorn chicken, fries, macaroni and cheese, brownie; that mod's calories in a 9 oz tray | 190 26 7.2 5.2 | 1 | E | 0.28 0.25
+PIFrozenPizzaPepperoni = Pepperoni pizza, 21 oz | ~^Pizza, pepperoni topping, regular crust, frozen, cooked$ | 1 | U | 0.6
+PIFrozenPizzaCheese = Cheese pizza, 21 oz | ~^Pizza, cheese topping, regular crust, frozen, cooked$ | 1 | U | 0.6
+PIFrozenPizzaSupreme = Pizza with meat and vegetables, 21 oz | ~^Pizza, meat and vegetable topping, regular crust, frozen, cooked$ | 1 | U | 0.6
+PIFrozenPizzaMeat = Pizza with meat, 21 oz | ~^Pizza, meat topping, thick crust, frozen, cooked$ | 1 | U | 0.6
+PIFrozenPizza{Pepperoni,Cheese,Supreme,Meat}Box = One in its box | PIFrozenPizza{1} 1 | 1 | R | auto 0.05
+PIPizzaSlice{Pepperoni,Cheese,Supreme,Meat} = 1/8 of the pizza | PIFrozenPizza{1} 0.125 | 1 | R | auto
+# --- meals: lunch kits. Pieces weigh what they do in a real kit of 4 oz.
+PIRitz = One cracker | ~^Crackers, standard snack-type, regular$ | 1 | U | 0.004
+PIHam = One small slice | ~^Ham, sliced, regular \(approximately 11% fat\)$ | 1 | U | 0.007
+PITurkey = One small slice | ~^Turkey breast, sliced, prepackaged$ | 1 | U | 0.007
+PIBologna = One small slice | ~^Bologna, beef and pork$ | 1 | U | 0.007
+PIPepperoni = One slice of large pepperoni | ~^Pepperoni, beef and pork, sliced$ | 1 | U | 0.005
+PICheddar = One small slice | ~^Cheese, cheddar, sharp, sliced$ | 1 | U | 0.007
+PIAmerican = One small slice | ~^Cheese, pasteurized process, American, without added vitamin D$ | 1 | U | 0.007
+PISwissCheese = One small slice | ~^Cheese, swiss$ | 1 | U | 0.007
+PIMozzarella = One small slice | ~^Cheese, mozzarella, low moisture, part-skim$ | 1 | U | 0.007
+PISnackableHamCracker = Recipe: 2 slices of meat, 1 of cheese | PIRitz 1 + PIHam 2 + PICheddar 1 | 1 | R | auto
+PISnackablePepperoniCracker = Recipe: 2 slices of meat, 1 of cheese | PIRitz 1 + PIPepperoni 2 + PIMozzarella 1 | 1 | R | auto
+PISnackableHamSwissCracker = Recipe: 2 slices of meat, 1 of cheese | PIRitz 1 + PIHam 2 + PISwissCheese 1 | 1 | R | auto
+PISnackableTurkeyCheddarCracker = Recipe: 2 slices of meat, 1 of cheese | PIRitz 1 + PITurkey 2 + PICheddar 1 | 1 | R | auto
+PISnackableBolognaCracker = Recipe: 2 slices of meat, 1 of cheese | PIRitz 1 + PIBologna 2 + PIAmerican 1 | 1 | R | auto
+PISnackableHamAmericanCracker = Recipe: 2 slices of meat, 1 of cheese | PIRitz 1 + PIHam 2 + PIAmerican 1 | 1 | R | auto
+PISnackCheese = Shredded mozzarella for one small pizza | ~^Cheese, mozzarella, low moisture, part-skim, shredded$ | 1 | U | 0.01
+PIPizzaMarinara = Pouch of pizza sauce for three small pizzas | ~^Sauce, pizza, canned, ready-to-serve$ | 1 | U | 0.035
+PIPizzaBlank = Small flat bread | ~^Bread, white, commercially prepared \(includes soft bread crumbs\)$ | 1 | U | 0.022
+PISnackNuggs = Small pieces of chicken for one pizza | ~^Chicken, nuggets, dark and white meat, precooked, frozen, not reheated$ | 1 | U | 0.015
+PISnackablePizzaRecipe = The bread; the game adds what you put on it | PIPizzaBlank 1 | 1 | R | auto same
+POreo = One cookie | ~^Cookies, chocolate sandwich, with creme filling, regular$ | 1 | U | 0.0115
+POreoVanilla = One cookie | ~^Cookies, vanilla sandwich with creme filling$ | 1 | U | 0.0115
+{C,V}OreoPackage = Package of 10, by that mod's recipe | POreo 10 | 1 | R | auto 0.01
+LunchableHamCheddarSmall = Its 17 pieces, on a tray | PIRitz 5 + PIHam 5 + PICheddar 5 + POreoVanilla 2 | 1 | R | auto 0.025
+LunchablePepperoniMoxSmall = Its 15 pieces, on a tray | PIRitz 5 + PIPepperoni 5 + PIMozzarella 5 | 1 | R | auto 0.025
+LunchableHamSwissSmall = Its 15 pieces, on a tray | PIRitz 5 + PIHam 5 + PISwissCheese 5 | 1 | R | auto 0.025
+LunchableTurkeyCheddarSmall = Its 15 pieces, on a tray | PIRitz 5 + PITurkey 5 + PICheddar 5 | 1 | R | auto 0.025
+LunchableBolognaSmall = Its 17 pieces, on a tray; the cookies are the game's | PIRitz 5 + PIBologna 5 + PIAmerican 5 + CookieChocolateChip 2 | 1 | R | auto 0.025
+LunchableHamAmericanSmall = Its 17 pieces, on a tray | PIRitz 5 + PIHam 5 + PIAmerican 5 + POreo 2 | 1 | R | auto 0.025
+LunchableExtraCheesePizzaSmall = Its 7 pieces, on a tray | PIPizzaMarinara 1 + PISnackCheese 3 + PIPizzaBlank 3 | 1 | R | auto 0.025
+LunchablePepperoniPizzaSmall = Its 10 pieces, on a tray | PIPizzaMarinara 1 + PISnackCheese 3 + PIPepperoni 3 + PIPizzaBlank 3 | 1 | R | auto 0.025
+LunchableNuggetPizzaSmall = Its 10 pieces, on a tray | PIPizzaMarinara 1 + PISnackCheese 3 + PISnackNuggs 3 + PIPizzaBlank 3 | 1 | R | auto 0.025
+LunchableNachosSmall = Tortilla chips, cheese dip and salsa, 4.4 oz; 370 kcal as in that mod | 300 34 16 5.5 | 1 | E | 0.15 0.125
+
+# --- snacks
+KFCheese = Side cup of macaroni and cheese, 5 oz | ~^Macaroni and cheese, box mix with cheese sauce, prepared$ | 1 | U | 0.15 0.14
+TaterSticks = Small bag, 1.75 oz | ~^Snacks, potato sticks$ | 1 | U | 0.05
+PIFigBar = Pack of fig bars, 1.6 oz; 160 kcal as in that mod | ~^Cookies, fig bars$ | 1 | U | 0.046
+PIFigBox = Box of 8 | PIFigBar 8 | 1 | R | auto 0.03
+PICheeseBallsSmall = Can, 2.75 oz | ~^Snacks, corn-based, extruded, puffs or twists, cheese-flavor$ | 1 | U | 0.12 0.078
+PICheeseBalls = Plastic barrel, 35 oz | ~^Snacks, corn-based, extruded, puffs or twists, cheese-flavor$ | 1 | U | 1.14 0.99
+PICheesyPoofs = Box, 5.5 oz; 888 kcal as in that mod | ~^Snacks, corn-based, extruded, puffs or twists, cheese-flavor$ | 1 | U | 0.19 0.157
+PIJaguars{Poofy,Crunchy,Flaming} = Bag of cheese puffs, 3 oz | ~^Snacks, corn-based, extruded, puffs or twists, cheese-flavor$ | 1 | U | 0.085
+PIFishSnackems = Bag of crisp dried fish, 3 oz; that mod's share of fat and protein | 489 0 29 57 | 1 | E | 0.085
+PIPopcornButter = Microwave bag, 3.3 oz, as the game's | ~^Popcorn, microwave, regular \(butter\) flavor, made with palm oil$ | 1 | U | 0.094
+PIPopcornCheddar = Microwave bag, 3.3 oz, as the game's | ~^Snacks, popcorn, cheese-flavor$ | 1 | U | 0.094
+PIElChips = Tortilla chips, same bag as the game's | ~^Snacks, tortilla chips, plain, white corn, salted$ | 1 | U | 0.17
+PIIslandChips = Potato chips, same bag as the game's | ~^Snacks, potato chips, plain, salted$ | 1 | U | 0.17
+PIBagOfDisappointment = Fat and no carbs in that mod, so pork rinds: same bag as the game's | ~^Snacks, pork skins, plain$ | 1 | U | 0.085
+PIHoneyBun = One, 1.75 oz | ~^Cinnamon buns, frosted \(includes honey buns\)$ | 1 | U | 0.05
+PIHoneyBunBox = Box of 6 | PIHoneyBun 6 | 1 | R | auto 0.03
+PIPopTartBS = Toaster pastry | ~^Toaster pastries, brown-sugar-cinnamon$ | 1 | U | 0.05
+PIPopTart{SW,SM,CC,WB,CH,BB} = Toaster pastry with icing | ~^Toaster Pastries, fruit, frosted \(include apples, blueberry, cherry, strawberry\)$ | 1 | U | 0.05
+PIPopTart{BS,SW,SM,CC,WB,CH,BB}Box = Box of 8 | PIPopTart{1} 8 | 1 | R | auto 0.04
+PI{Powder,SW}Donut = One mini donut with sugar | ~^Doughnuts, cake-type, plain, sugared or glazed$ | 1 | U | 0.016
+PIGlazeDonut = One mini donut | ~^Doughnuts, cake-type, plain, sugared or glazed$ | 1 | U | 0.018
+PIChocDonut = One mini donut with chocolate | ~^Doughnuts, cake-type, plain, chocolate-coated or frosted$ | 1 | U | 0.019
+PI{Powder,SW,Glaze,Choc}DonutBag = Bag of 10 | PI{1}Donut 10 | 1 | R | auto 0.01
+PICheeseStickDip = 12 g of breadsticks and 19 g of cheese spread | 335 32 16.5 14.5 | 1 | E | 0.036 0.031
+PICheeseStickDipPack = Pack of 5, each in its own small tray | PICheeseStickDip 5 | 1 | R | 0.19 0.155
+
+# --- spices and sauces
+MaplesSyrup = Maple syrup, 8.5 fl oz, in that mod's glass bottle; its 878 kcal | ~^Syrups, maple$ | 1 | U | 0.63 0.33
+CzechCoffee = Bag of ground coffee, 12 oz; only what ends up in the cup | 17 2 0.3 1.6 | 1 | E | 0.36 0.34
+PIWingSauceBuffalo = Hot sauce and butter, 12 fl oz in a plastic bottle | 250 5 25 0.5 | 1 | E | 0.41 0.38
+PIWingSauceBBQ = Barbecue sauce, 12 fl oz in a plastic bottle | ~^Sauce, barbecue$ | 1 | U | 0.41 0.38
+PIWingSauceGarlicParm = Creamy garlic and parmesan, 12 fl oz in a plastic bottle | 335 8 33 1.5 | 1 | E | 0.41 0.38
+PIWingSauceSRC = Sweet chili sauce, 12 fl oz in a plastic bottle | 230 56 0.3 0.5 | 1 | E | 0.41 0.38
+PIWingSauceTeriyaki = Sweet teriyaki, 12 fl oz in a plastic bottle | 190 44 0.3 3 | 1 | E | 0.41 0.38
+PIWingSauceHoneyMustard = Honey mustard, 12 fl oz in a plastic bottle | ~^Salad dressing, honey mustard, regular$ | 1 | U | 0.41 0.38
+PIWingSauceHoneyBBQ = Barbecue sauce with honey, 12 fl oz in a plastic bottle | 185 45 0.4 0.7 | 1 | E | 0.41 0.38
+PIHotSauce{Red,Green,Black,Caribbean,XtraHot,Chipotle} = Hot sauce, same bottle as the game's | ~^Sauce, ready-to-serve, pepper or hot$ | 1 | U | 0.15
+
+# --- boxes of drinks: the drinks, their cans or bottles and the box
+RootBeerBox LugRootBeerBox = 12 cans of 0.3 L | ~^Beverages, carbonated, root beer$ | 1 | U | 3.83 3.75
+PIFruitBarrelBox = 30 bottles of 0.23 L, a quarter of them grape juice | JuiceGrape 1.725 + JuiceFruitpunch 5.175 | 1 | R | 7.5 7.11
+# --- empty weight of cans and bottles; the game adds 1 kg for each litre in them
+StallionMilkOpen = Steel tin, as the game's | 0 0 0 0 | 1 | W | 0.05
+PIChocMilk PISweetTea = Plastic jug, 1 gallon | 0 0 0 0 | 1 | W | 0.065
+PISchoolMilk{Chocolate,Strawberry,Regular} = Small carton, as the game's | 0 0 0 0 | 1 | W | 0.01
+Brawndo = Large aluminium can | 0 0 0 0 | 1 | W | 0.022
+PIRootBeer LugRootBeer RMRootBeer PISparklingWater PIFizzyFaz{Orange,PinkLemonade,SourLime,Grape} PIWillysWonderlandPunch PIDrDoctor PIVeggieDrank PIDiamondCola = Aluminium can | 0 0 0 0 | 1 | W | 0.015
+PISportsDrink{Grape,Blue,Fruit,Lemonade,Lime,Orange} = Small plastic bottle | 0 0 0 0 | 1 | W | 0.025
+PIFruitBarrel = Small plastic barrel | 0 0 0 0 | 1 | W | 0.015
+PIBottledUnsweetTea PIBottledTea{Sweet,Lemon,Raspberry,ExtraSweet,Peach,GreenTea} = Plastic bottle | 0 0 0 0 | 1 | W | 0.03
+PIWingSauce{Buffalo,BBQ,GarlicParm,SRC,Teriyaki,HoneyMustard,HoneyBBQ}Water = Plastic bottle | 0 0 0 0 | 1 | W | 0.03
+MaplesSyrupEmpty = Glass bottle, 0.5 L | 0 0 0 0 | 1 | W | 0.3
+WildPegasus PIRyeWhiskey = Glass bottle, 1.6 L | 0 0 0 0 | 1 | W | 0.85
+VodkaAus = Glass bottle, 1 L, as the game's | 0 0 0 0 | 1 | W | 0.6
+SbeveGin PIBunnBourbon = Glass bottle, 0.7 or 0.8 L | 0 0 0 0 | 1 | W | 0.55
+PIAlcopop = Glass bottle, as the game's beer | 0 0 0 0 | 1 | W | 0.2
+PIFireball = Plastic miniature | 0 0 0 0 | 1 | W | 0.012
+# --- empty packages: that mod's own weigh more than the candy they held
+PompsWrapper {Tartsies,SourGummies,GummyBears,GummyWorms,BittersBar,BittersBrownie,Tangsy,GummySharks,UtahWaferPack,WasabiWaferPack,TwistysRed,TwistysBlack,JellyBeans,CircusPeanuts,TastyTarts}Empty = Candy wrapper | 0 0 0 0 | 1 | W | 0.002
+{Sunbooms,SunboomsTropical,CocoGlee,GooberBar,PISpiffoSquish,PIWhizzyPops,PIJavaCrunch,PITix,PISkyDullards,PIBonnieBites,PIPiratePlunderbar,PILemonChica,PIFreddyFudgebar,PIFazbar,PIGummyFrogs}Empty = Candy wrapper | 0 0 0 0 | 1 | W | 0.002
+{ChoccDark,ChoccWhite,MoneyChoc,PIHeadHonchoChew,PIStonewallChew,PICandyCigarettes,PICandyCigarettes2,PIPushPopBlue,PIPushPopRed,PIIceCaps}Empty = Foil and paper, pouch, small box or tube | 0 0 0 0 | 1 | W | 0.005
+{TaterSticks,PIFishSnackems,PIElChips,PIIslandChips,PIJaguarsPoofy,PIJaguarsCrunchy,PIJaguarsFlaming,PIBagOfDisappointment,PICheeseStickDip,PIPowderDonutBag,PIChocDonutBag,PISWDonutBag,PIGlazeDonutBag}Empty = Empty bag | 0 0 0 0 | 1 | W | 0.005
+{Dabs,PIGeeks,PIHotChachas,COreoPackage,VOreoPackage}Empty KFCheeseOpen = Small box, cookie tray or cup | 0 0 0 0 | 1 | W | 0.01
+{Buckeyes,JiangLi1,JiangLi2,JiangLi3,JiangLi4,JiangLi5,JiangLi6,JiangLi7,JiangLi8,JiangLi9,LunchableSmall,PIKidCuisine,CzechCoffee}Empty = Tub, tray or coffee bag | 0 0 0 0 | 1 | W | 0.02
+{ChocolateCrossBox,ChocolateRabbitBox,PIFruitSpillersBox,PIFigBox,PICheesyPoofs,PIHoneyBunBox,PIRMOysters,PIIceCreamSandwichBox}Empty WafflezBoxDestroyed MoxxBoxDestroyed = Cardboard box | 0 0 0 0 | 1 | W | 0.03
+{PIWormholes,PICheeseBallsSmall,DinoNugBox}Empty = Plastic rocket, tin or box | 0 0 0 0 | 1 | W | 0.04
+{PIFrozenPizzaPepperoniBox,PIFrozenPizzaCheeseBox,PIFrozenPizzaSupremeBox,PIFrozenPizzaMeatBox}Empty KFMarleyTrash = Pizza box or bucket | 0 0 0 0 | 1 | W | 0.05
+EmptyRootBeerBox LugRootBeerBoxEmpty = Cardboard around 12 cans | 0 0 0 0 | 1 | W | 0.05
+PIFreezePopsEmpty = Cardboard box for 40 pops | 0 0 0 0 | 1 | W | 0.08
+PIFruitBarrelBoxEmpty PICheeseBallsEmpty = Large box, plastic barrel | 0 0 0 0 | 1 | W | 0.15
