@@ -8,6 +8,8 @@ if PZAPI and PZAPI.ModOptions then
 	local page = PZAPI.ModOptions:create("RealNutrition", "Real Nutrition");
 	options.toggle = page:addKeyBind("toggle", getText("IGUI_RN_KeyToggle"), Keyboard.KEY_F7, nil);
 	options.focusIcon = page:addTickBox("focusIcon", getText("IGUI_RN_FocusIcon"), true, getText("IGUI_RN_FocusIconTip"));
+	options.frame = page:addTickBox("frame", getText("IGUI_RN_Frame"), true, getText("IGUI_RN_FrameTip"));
+	options.clear = page:addSlider("transparency", getText("IGUI_RN_Transparency"), 0, 100, 5, 50);   -- the game shows no help text for a slider
 	RN.options = options;   -- RealNutrition_Moodles.lua reads the second one
 end
 
@@ -140,7 +142,7 @@ function Panel:new(player, config)
 	o.config = config;
 	o.moveWithMouse = not config.locked;
 	o.backgroundColor = { r = 0, g = 0, b = 0, a = 0.45 };
-	o.borderColor = { r = 0.4, g = 0.4, b = 0.4, a = 0.6 };
+	o.borderColor = { r = 0, g = 0, b = 0, a = 0.6 };
 	o.rows = {};
 	o.frames = 0;
 	return o;
@@ -179,17 +181,30 @@ function Panel:label(text, x, y)
 	self:drawText(text, x, y, 1, 1, 1, 1, self.font);
 end
 
+-- The transparency slider: at 50 everything is as designed, at 0 solid, at 100 only the text is left.
+local function see(alpha)
+	local clear = RN.clamp(options.clear and options.clear:getValue() or 50, 0, 100) / 50;
+	if clear <= 1 then return 1 - (1 - alpha) * clear end
+	return alpha * (2 - clear);
+end
+
 function Panel:prerender()
 	if self.frames % 15 == 0 then self:refresh() end
 	self.frames = self.frames + 1;
 	if self.off then return end
+	local framed = not options.frame or options.frame:getValue();
+	local edge = framed and 0 or 0.4;   -- without the frame: one thin grey line
+	self.backgroundColor.a = see(0.45);
+	self.borderColor.r, self.borderColor.g, self.borderColor.b, self.borderColor.a = edge, edge, edge, see(framed and 0.9 or 0.6);
 	ISPanel.prerender(self);
+	if framed then self:drawRectBorder(1, 1, self.width - 2, self.height - 2, see(0.85), 0.72, 0.70, 0.64) end
 	if self.openMenu then self.openMenu = false; self:showMenu() end
 	local h = self.rowHeight;
 	for i, r in ipairs(self.rows) do
 		local y = 3 + (i - 1) * (h + 2);
-		self:drawRect(3, y, self.wide, h, 0.35, 0.15, 0.15, 0.15);
-		self:drawRect(3, y, math.floor(self.wide * r.part + 0.5), h, 0.65, r.r, r.g, r.b);
+		self:drawRect(3, y, self.wide, h, see(0.35), 0.15, 0.15, 0.15);
+		self:drawRect(3, y, math.floor(self.wide * r.part + 0.5), h, see(0.65), r.r, r.g, r.b);
+		if framed then self:drawRectBorder(3, y, self.wide, h, see(0.75), 0, 0, 0) end
 		self:label(r.title, 8, y + 1);
 		self:label(r.text, 3 + self.wide - width(self.font, r.text) - 5, y + 1);
 	end
